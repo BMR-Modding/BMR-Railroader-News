@@ -44,6 +44,794 @@
             "The map download and the Bepis Main asset package work together. The reefers also require the author’s truck pack. The Nexus listing gives the file details for both parts of the installation.",
             "The plant ships bottled soda and syrup. At the highest contract tier, the authors estimate that the plant will handle about 20 cars in and out. The dry ice cars also come in a conventional refrigerated variant for other assignments."
           ]
+        },
+        {
+          "category": "Mod Updates",
+          "title": "Tetz's Game Fixes",
+          "summary": "Tetz's Game Fixes released an update for Railroader 0.6 on December 23; the changes are not documented.",
+          "date": "2026-12-23",
+          "url": "https://nexusmods.com/railroader/mods/1817",
+          "id": "tetz-s-game-fixes-d2544a57c2386d2e",
+          "creator": "Tetz95",
+          "version": "2.13.1",
+          "image": {
+            "url": "https://staticdelivery.nexusmods.com/mods/5982/images/1817/1817-1791497506-1977659885.png",
+            "alt": "Tetz's Game Fixes – mod thumbnail",
+            "credit": "Image via Nexus Mods · Mod by Tetz95"
+          },
+          "body": [
+            "Nexus file versions for the latest release day: Tetz's Game Fixes (MAIN): 2.13.1.",
+            "The main download targets the experimental Maintenance of Way branch. A separate optional file is available for the legacy game branch."
+          ]
+        },
+        {
+          "category": "Mod Updates",
+          "title": "Tetz's Auto Classification",
+          "summary": "Tetz's Auto Classification released an optional yard file for East Whittier Works alongside a main-file update on December 22.",
+          "date": "2026-12-22",
+          "url": "https://nexusmods.com/railroader/mods/1819",
+          "id": "tetz-s-auto-classification-5fbfa0b4fa8dd76d",
+          "creator": "Tetz95",
+          "version": "0.1.0 / 2.4.0",
+          "image": {
+            "url": "https://staticdelivery.nexusmods.com/mods/5982/images/1819/1819-1791689416-1246695731.png",
+            "alt": "Tetz's Auto Classification – mod thumbnail",
+            "credit": "Image via Nexus Mods · Mod by Tetz95"
+          },
+          "body": [
+            "Nexus file versions for the latest release day: Auto Classification - East Whittier Works (OPTIONAL): 0.1.0; Tetz's Auto Classification (MAIN): 2.4.0.",
+            "The optional file sorts the 13 interchange tracks from the east and the Maintenance of Way yard from the west. It requires East Whittier Works and replaces the BMR East Whittier Yard file rather than running alongside it.",
+            "The main download supports Railroader 0.6 on the experimental Maintenance of Way branch. Changes to the main file are not documented."
+          ]
+        },
+        {
+          "category": "Mod Updates",
+          "title": "Tetz's Locomotive Traction",
+          "summary": "Tetz's Locomotive Traction released an update for Railroader 0.6 on December 23; the changes are not documented.",
+          "date": "2026-12-23",
+          "url": "https://nexusmods.com/railroader/mods/1862",
+          "id": "tetz-s-locomotive-traction-765da040fb828182",
+          "creator": "Tetz95",
+          "version": "2.22.1",
+          "image": {
+            "url": "https://staticdelivery.nexusmods.com/mods/5982/images/1862/1862-1792541053-876655643.png",
+            "alt": "Tetz's Locomotive Traction – mod thumbnail",
+            "credit": "Image via Nexus Mods · Mod by Tetz95"
+          },
+          "body": [
+            "Nexus file versions for the latest release day: Tetz's Locomotive Traction (MAIN): 2.22.1.",
+            "The main download targets the experimental Maintenance of Way branch. The older game branch has a separate optional download under the mod's former name, Tetz's Diesel Traction."
+          ]
+        },
+        {
+          "category": "Mod Updates",
+          "title": "Tetz's Beta Yard",
+          "summary": "Tetz's Beta Yard added a crossover between receiving tracks R6 and R5 at the west end of the yard in its December 23 update.",
+          "date": "2026-12-23",
+          "url": "https://nexusmods.com/railroader/mods/1928",
+          "id": "tetz-s-beta-yard-94fae7639ec59af9",
+          "creator": "Tetz95",
+          "version": "0.7.15",
+          "image": {
+            "url": "https://staticdelivery.nexusmods.com/mods/5982/images/1928/1928-1794267837-1587661058.jpg",
+            "alt": "Tetz's Beta Yard – mod thumbnail",
+            "credit": "Image via Nexus Mods · Mod by Tetz95"
+          },
+          "body": [
+            "Nexus file versions for the latest release day: Tetz's Beta Yard (MAIN): 0.7.15.",
+            "Interchange cars standing at the west end of R5 can block the new crossover.",
+            "Beta Yard requires Tetz's Beta Main and runs only on Railroader's experimental Maintenance of Way branch in the 0.6 series."
+          ]
+        },
+        {
+          "category": "Mod Updates",
+          "title": "MH Train Lights",
+          "summary": "MH Train Lights released an update on December 23; the changes are not documented.",
+          "date": "2026-12-23",
+          "url": "https://nexusmods.com/railroader/mods/2205",
+          "id": "mh-train-lights-2a30a290e829280c",
+          "creator": "MuerteHorrible",
+          "version": "2.7.1",
+          "image": {
+            "url": "https://staticdelivery.nexusmods.com/mods/5982/images/2205/2205-1795182903-417289587.png",
+            "alt": "MH Train Lights – mod thumbnail",
+            "credit": "Image via Nexus Mods · Mod by MuerteHorrible"
+          },
+          "body": [
+            "Nexus file versions for the latest release day: MH Train Lights (MAIN): 2.7.1.",
+            "The listing specifies a single supported game build within the Railroader 0.6 series. The game turns the mod off on other builds."
+          ]
+        },
+        {
+          "category": "Mod Updates",
+          "title": "MH Quiet Crossings",
+          "summary": "MH Quiet Crossings released an update on December 22; the changes are not documented.",
+          "date": "2026-12-22",
+          "url": "https://nexusmods.com/railroader/mods/2234",
+          "id": "mh-quiet-crossings-194be37f1bfa6526",
+          "creator": "MuerteHorrible",
+          "version": "1.3.2",
+          "image": {
+            "url": "https://staticdelivery.nexusmods.com/mods/5982/images/2234/2234-1794578338-473012097.png",
+            "alt": "MH Quiet Crossings – mod thumbnail",
+            "credit": "Image via Nexus Mods · Mod by MuerteHorrible"
+          },
+          "body": [
+            "Nexus file versions for the latest release day: MH Quiet Crossings (MAIN): 1.3.2.",
+            "The listing sets a minimum game build within the Railroader 0.6 series, so it does not document support for the earliest builds in that series."
+          ]
+        },
+        {
+          "category": "Mod Updates",
+          "title": "Epps Springs Interchange (MOW)",
+          "summary": "Epps Springs Interchange received a file update on December 22, but the changes are not documented.",
+          "date": "2026-12-22",
+          "url": "https://nexusmods.com/railroader/mods/2348",
+          "id": "epps-springs-interchange-mow-08a79a4f41ce565d",
+          "creator": "DSP8754",
+          "version": "0.9.0",
+          "image": {
+            "url": "https://staticdelivery.nexusmods.com/mods/5982/images/2348/2348-1795042952-1506991243.jpg",
+            "alt": "Epps Springs Interchange (MOW) – mod thumbnail",
+            "credit": "Image via Nexus Mods · Mod by DSP8754"
+          },
+          "body": [
+            "Nexus file versions for the latest release day: Epps Springs Interchange (MAIN): 0.9.0.",
+            "The map mod includes a seven-track interchange, engine service and repair tracks, and a passenger stop with a timetable. Access is gated by the Ela track and bridge repair milestone."
+          ]
+        },
+        {
+          "category": "Mod Updates",
+          "title": "MH Interchange Orders",
+          "summary": "MH Interchange Orders received a file update on December 22, but the changes are not documented.",
+          "date": "2026-12-22",
+          "url": "https://nexusmods.com/railroader/mods/2356",
+          "id": "mh-interchange-orders-1dfdd5913c140e44",
+          "creator": "MuerteHorrible",
+          "version": "1.9.3",
+          "image": {
+            "url": "https://staticdelivery.nexusmods.com/mods/5982/images/2356/2356-1795120500-1781839192.png",
+            "alt": "MH Interchange Orders – mod thumbnail",
+            "credit": "Image via Nexus Mods · Mod by MuerteHorrible"
+          },
+          "body": [
+            "Nexus file versions for the latest release day: MH Interchange Orders (MAIN): 1.9.3.",
+            "The mod lets players order up to 30 cars of maintenance-of-way materials at a time. The connecting railroad delivers the loaded cars and collects the empties. In multiplayer, only the host can place orders or change destinations."
+          ]
+        },
+        {
+          "category": "Mod Updates",
+          "title": "MH Performance Analyzer",
+          "summary": "MH Performance Analyzer received a file update on December 22, but the changes are not documented.",
+          "date": "2026-12-22",
+          "url": "https://nexusmods.com/railroader/mods/2360",
+          "id": "mh-performance-analyzer-db190c6f8f2d8380",
+          "creator": "MuerteHorrible",
+          "version": "1.5.0",
+          "image": {
+            "url": "https://staticdelivery.nexusmods.com/mods/5982/images/2360/2360-1795157377-2040890166.png",
+            "alt": "MH Performance Analyzer – mod thumbnail",
+            "credit": "Image via Nexus Mods · Mod by MuerteHorrible"
+          },
+          "body": [
+            "Nexus file versions for the latest release day: MH Performance Analyzer (MAIN): 1.5.0.",
+            "The mod records frame times, lag spikes, memory use, and main-thread time by mod. It produces a report that opens offline in a browser and requires no other mods."
+          ]
+        },
+        {
+          "category": "Mod Updates",
+          "title": "MH Exterior Gantry Crane 25 t",
+          "summary": "MH Exterior Gantry Crane 25 t received a file update on December 23, but the changes are not documented.",
+          "date": "2026-12-23",
+          "url": "https://nexusmods.com/railroader/mods/2404",
+          "id": "mh-exterior-gantry-crane-25-t-b6350952d4fc9f37",
+          "creator": "MuerteHorrible",
+          "version": "1.10.0",
+          "image": {
+            "url": "https://staticdelivery.nexusmods.com/mods/5982/images/2404/2404-1795449272-1806596271.png",
+            "alt": "MH Exterior Gantry Crane 25 t – mod thumbnail",
+            "credit": "Image via Nexus Mods · Mod by MuerteHorrible"
+          },
+          "body": [
+            "Nexus file versions for the latest release day: MH Exterior Gantry Crane 25 t (MAIN): 1.10.0.",
+            "The modular crane can be built during play or placed in the Map Editor. On a runway over an industry siding, it travels to cars being loaded or unloaded. Players can also operate it from the cab."
+          ]
+        },
+        {
+          "category": "Mod Updates",
+          "title": "The Cloud Climbing Railroad (MOW)",
+          "summary": "The Cloud Climbing Railroad’s December 22 update brings most of the Alamogordo and Sacramento Mountain Railway into operation, with working passenger and freight service.",
+          "date": "2026-12-22",
+          "url": "https://nexusmods.com/railroader/mods/2421",
+          "id": "the-cloud-climbing-railroad-mow-972972289652a338",
+          "creator": "Anidiotlagomorph",
+          "version": "4",
+          "image": {
+            "url": "https://staticdelivery.nexusmods.com/mods/5982/images/2421/2421-1795548418-403955716.jpg",
+            "alt": "The Cloud Climbing Railroad (MOW) – mod thumbnail",
+            "credit": "Image via Nexus Mods · Mod by Anidiotlagomorph"
+          },
+          "body": [
+            "Nexus file versions for the latest release day: Asmrr (MAIN): 4. The creator identifies this mod as intended for the Railroader MoW update. The designation does not establish testing on a specific game patch.",
+            "The map targets the Maintenance of Way update and supports both Sandbox and Career play. The author says some logging branches still need to be modeled."
+          ]
+        },
+        {
+          "category": "Mod Updates",
+          "title": "Team Track Shenanigans (MOW edition)",
+          "summary": "Team Track Shenanigans received a MoW file update with a note confirming that refrigerator cars loaded at team tracks can be rebilled; specific changes are not documented.",
+          "date": "2026-12-22",
+          "url": "https://nexusmods.com/railroader/mods/2455",
+          "id": "team-track-shenanigans-mow-edition-c348dc6aced950f0",
+          "creator": "RoofAsian",
+          "version": "1",
+          "image": {
+            "url": "https://staticdelivery.nexusmods.com/mods/5982/images/2455/2455-1795801143-1621165949.png",
+            "alt": "Team Track Shenanigans (MOW edition) – mod thumbnail",
+            "credit": "Image via Nexus Mods · Mod by RoofAsian"
+          },
+          "body": [
+            "Nexus file versions for the latest release day: Team Track Shenanigans (Bushnell Distributor) (MAIN): 1. The creator identifies this mod as intended for the Railroader MoW update. The designation does not establish testing on a specific game patch.",
+            "The mod requires Aspen’s private-owner refrigerator cars."
+          ]
+        },
+        {
+          "category": "Mod Updates",
+          "title": "Tetz's Waybill Desk",
+          "summary": "Tetz's Waybill Desk received a file update on December 23, but the changes are not documented.",
+          "date": "2026-12-23",
+          "url": "https://nexusmods.com/railroader/mods/2463",
+          "id": "tetz-s-waybill-desk-ef84389ea5981d79",
+          "creator": "Tetz95",
+          "version": "0.2.3",
+          "image": {
+            "url": "https://staticdelivery.nexusmods.com/mods/5982/images/2463/2463-1795819783-222135915.png",
+            "alt": "Tetz's Waybill Desk – mod thumbnail",
+            "credit": "Image via Nexus Mods · Mod by Tetz95"
+          },
+          "body": [
+            "Nexus file versions for the latest release day: Tetz's Waybill Desk (MAIN): 0.2.3.",
+            "The interface brings searchable waybills and the crew's switch list into one window. Separate tabs show the selected train's cars and passenger car occupancy. The author reports testing only in single-player."
+          ]
+        },
+        {
+          "category": "Mod Updates",
+          "title": "MH Hub",
+          "summary": "MH Hub received a file update for Railroader 0.6.x, but the changes are not documented.",
+          "date": "2026-12-22",
+          "url": "https://nexusmods.com/railroader/mods/2474",
+          "id": "mh-hub-305880f081700c3b",
+          "creator": "MuerteHorrible",
+          "version": "1.4.2",
+          "image": {
+            "url": "https://staticdelivery.nexusmods.com/mods/5982/images/2474/2474-1795913156-1666459366.png",
+            "alt": "MH Hub – mod thumbnail",
+            "credit": "Image via Nexus Mods · Mod by MuerteHorrible"
+          },
+          "body": [
+            "Nexus file versions for the latest release day: MH Hub (MAIN): 1.4.2.",
+            "The hub requires at least one participating MH mod. It brings those mods’ tools and supported settings into a single window that also works in the Map Editor."
+          ]
+        },
+        {
+          "category": "Mod Updates",
+          "title": "MH Lights",
+          "summary": "MH Lights received a file update for Railroader 0.6.x, but the changes are not documented.",
+          "date": "2026-12-23",
+          "url": "https://nexusmods.com/railroader/mods/2476",
+          "id": "mh-lights-b27595edb5dec30c",
+          "creator": "MuerteHorrible",
+          "version": "2.5.0",
+          "image": {
+            "url": "https://staticdelivery.nexusmods.com/mods/5982/images/2476/2476-1795914564-895505534.png",
+            "alt": "MH Lights – mod thumbnail",
+            "credit": "Image via Nexus Mods · Mod by MuerteHorrible"
+          },
+          "body": [
+            "Nexus file versions for the latest release day: MH Lights (MAIN): 2.5.0.",
+            "MH Lights requires MH Hub for placing fixtures and adjusting settings. Placed lights are saved with the game and shared in multiplayer."
+          ]
+        },
+        {
+          "category": "Mod Updates",
+          "title": "MH Dragline",
+          "summary": "MH Dragline received a file update for Railroader 0.6.x, but the changes are not documented.",
+          "date": "2026-12-23",
+          "url": "https://nexusmods.com/railroader/mods/2480",
+          "id": "mh-dragline-985a4910c80d5dcc",
+          "creator": "MuerteHorrible",
+          "version": "1.8.0",
+          "image": {
+            "url": "https://staticdelivery.nexusmods.com/mods/5982/images/2480/2480-1795917614-495315873.png",
+            "alt": "MH Dragline – mod thumbnail",
+            "credit": "Image via Nexus Mods · Mod by MuerteHorrible"
+          },
+          "body": [
+            "Nexus file versions for the latest release day: MH Dragline (MAIN): 1.8.0.",
+            "The walking dragline can be placed during play or used as a Map Editor prop. MH Hub is optional; without it, the placement controls are in the game's mod preferences."
+          ]
+        },
+        {
+          "category": "Mod Updates",
+          "title": "Fast Forward Replace (MOW)",
+          "summary": "Fast Forward Replace received a file update for Railroader 0.6.x on Windows, but the changes are not documented.",
+          "date": "2026-12-23",
+          "url": "https://nexusmods.com/railroader/mods/2484",
+          "id": "fast-forward-replace-mow-8892c5c93b250a3a",
+          "creator": "caspergmaing",
+          "version": "2.0.0",
+          "image": {
+            "url": "https://staticdelivery.nexusmods.com/mods/5982/images/2484/2484-1798050840-871984026.png",
+            "alt": "Fast Forward Replace (MOW) – mod thumbnail",
+            "credit": "Image via Nexus Mods · Mod by caspergmaing"
+          },
+          "body": [
+            "Nexus file versions for the latest release day: Fast Forward Replace 2.0.0 (MAIN): 2.0.0.",
+            "The mod displays background images and can show a live train map during fast-forward. Its settings are built in, and it does not require another mod."
+          ]
+        },
+        {
+          "category": "Mod Updates",
+          "title": "MH Split Deliveries",
+          "summary": "MH Split Deliveries received a file update for Railroader 0.6.x, but the changes are not documented.",
+          "date": "2026-12-22",
+          "url": "https://nexusmods.com/railroader/mods/2509",
+          "id": "mh-split-deliveries-e64cc512e0656b72",
+          "creator": "MuerteHorrible",
+          "version": "1.0.2",
+          "image": {
+            "url": "https://staticdelivery.nexusmods.com/mods/5982/images/2509/2509-1796165498-1434675984.png",
+            "alt": "MH Split Deliveries – mod thumbnail",
+            "credit": "Image via Nexus Mods · Mod by MuerteHorrible"
+          },
+          "body": [
+            "Nexus file versions for the latest release day: MH Split Deliveries (MAIN): 1.0.2.",
+            "The mod lets a freight car unload part of its cargo at each stop and advances its waybill after unloading. In multiplayer, only the host can edit stops and purchase quantities."
+          ]
+        },
+        {
+          "category": "Mod Updates",
+          "title": "MH Contour Lines",
+          "summary": "MH Contour Lines received a file update for Railroader 0.6.x, but the changes are not documented.",
+          "date": "2026-12-22",
+          "url": "https://nexusmods.com/railroader/mods/2524",
+          "id": "mh-contour-lines-3c497a0d8653a78d",
+          "creator": "MuerteHorrible",
+          "version": "1.2.2",
+          "image": {
+            "url": "https://staticdelivery.nexusmods.com/mods/5982/images/2524/2524-1796259035-1772691643.png",
+            "alt": "MH Contour Lines – mod thumbnail",
+            "credit": "Image via Nexus Mods · Mod by MuerteHorrible"
+          },
+          "body": [
+            "Nexus file versions for the latest release day: MH Contour Lines (MAIN): 1.2.2.",
+            "The terrain overlay works in normal play and in the Map Editor without changing the map or save. It is drawn locally in multiplayer, and MH Hub is optional."
+          ]
+        },
+        {
+          "category": "Mod Updates",
+          "title": "WHITTIER SCRAP AND PARTS (MOW)",
+          "summary": "Whittier Scrap and Parts received a file update for Railroader 0.6.x, but the changes are not documented.",
+          "date": "2026-12-23",
+          "url": "https://nexusmods.com/railroader/mods/2606",
+          "id": "whittier-scrap-and-parts-mow-26cf246c802832e9",
+          "creator": "caspergmaing",
+          "version": "2.0.2",
+          "image": {
+            "url": "https://staticdelivery.nexusmods.com/mods/5982/images/2606/2606-1798055902-1238906506.png",
+            "alt": "WHITTIER SCRAP AND PARTS (MOW) – mod thumbnail",
+            "credit": "Image via Nexus Mods · Mod by caspergmaing"
+          },
+          "body": [
+            "Nexus file versions for the latest release day: Whittier Scrap And Parts 2.0.2 (MAIN): 2.0.2.",
+            "The mod adds a scrap line east of Whittier where players can sell rolling stock by weight. It requires SCOLD and four asset packs, and every player in a multiplayer session needs the mod because it adds track."
+          ]
+        },
+        {
+          "category": "Mod Updates",
+          "title": "Smart Switch List (MOW",
+          "summary": "Smart Switch List received a file update for Railroader’s MoW branch, but the changes are not documented.",
+          "date": "2026-12-22",
+          "url": "https://nexusmods.com/railroader/mods/2618",
+          "id": "smart-switch-list-mow-c2a83aac3e090a8a",
+          "creator": "caspergmaing",
+          "version": "1.1.0",
+          "image": {
+            "url": "https://staticdelivery.nexusmods.com/mods/5982/images/2618/2618-1797871271-1783201585.png",
+            "alt": "Smart Switch List (MOW – mod thumbnail",
+            "credit": "Image via Nexus Mods · Mod by caspergmaing"
+          },
+          "body": [
+            "Nexus file versions for the latest release day: Smart Switch List 1.1.0 (MAIN): 1.1.0. The creator identifies this mod as intended for the Railroader MoW update. The designation does not establish testing on a specific game patch.",
+            "The mod lets players queue orders for individual locomotives. The author lists it for single-player use and says multiplayer is untested."
+          ]
+        },
+        {
+          "category": "Mod Updates",
+          "title": "Bushnell Distributors (MOW)",
+          "summary": "Bushnell Distributors received a main-file update on December 22; the changes are not documented.",
+          "date": "2026-12-22",
+          "url": "https://nexusmods.com/railroader/mods/2621",
+          "id": "bushnell-distributors-mow-455b0010b8c28de4",
+          "creator": "Ribird",
+          "version": "1.0.3",
+          "image": {
+            "url": "https://staticdelivery.nexusmods.com/mods/5982/images/2621/2621-1797907993-1245695932.png",
+            "alt": "Bushnell Distributors (MOW) – mod thumbnail",
+            "credit": "Image via Nexus Mods · Mod by Ribird"
+          },
+          "body": [
+            "Nexus file versions for the latest release day: Bushnell Distributors (MAIN): 1.0.3. The creator identifies this mod as intended for the Railroader MoW update. The designation does not establish testing on a specific game patch.",
+            "The MoW edition adds refrigerated freight service at six locations on the base-game map, from Andrews to Sylva. It requires Aspen's Private Owner Reefers, BMR Building Assets, the BMR Vehicle Assets Pack, and Katers Lights."
+          ]
+        },
+        {
+          "category": "Mod Updates",
+          "title": "MH Interior Gantry Crane",
+          "summary": "MH Interior Gantry Crane received a file update for Railroader 0.6.x, but the changes are not documented.",
+          "date": "2026-12-22",
+          "url": "https://nexusmods.com/railroader/mods/2622",
+          "id": "mh-interior-gantry-crane-aa85e950748d07e1",
+          "creator": "MuerteHorrible",
+          "version": "1.4.2",
+          "image": {
+            "url": "https://staticdelivery.nexusmods.com/mods/5982/images/2622/2622-1797036135-498159856.png",
+            "alt": "MH Interior Gantry Crane – mod thumbnail",
+            "credit": "Image via Nexus Mods · Mod by MuerteHorrible"
+          },
+          "body": [
+            "Nexus file versions for the latest release day: MH Interior Gantry Crane (MAIN): 1.4.2.",
+            "The mod requires MH Hub and provides indoor travelling cranes that can work industry sidings or be operated from the cab."
+          ]
+        },
+        {
+          "category": "Mod Updates",
+          "title": "Katers Rock Products Revamped (MOW)",
+          "summary": "Katers Rock Products Revamped received a main-file update on December 23; the changes are not documented.",
+          "date": "2026-12-23",
+          "url": "https://nexusmods.com/railroader/mods/2637",
+          "id": "katers-rock-products-revamped-mow-99e31e0980a66abd",
+          "creator": "Katertje",
+          "version": "0.6.3",
+          "image": {
+            "url": "https://staticdelivery.nexusmods.com/mods/5982/images/2637/2637-1797779698-1256799382.png",
+            "alt": "Katers Rock Products Revamped (MOW) – mod thumbnail",
+            "credit": "Image via Nexus Mods · Mod by Katertje"
+          },
+          "body": [
+            "Nexus file versions for the latest release day: Katers RockRevamped (MAIN): 0.6.3. The creator identifies this mod as intended for the Railroader MoW update. The designation does not establish testing on a specific game patch.",
+            "The MoW edition replaces Dillsboro's Rock Products industry with one that has no progression stages. The author notes that players with an active contract need to reactivate it and swap out their cars."
+          ]
+        },
+        {
+          "category": "Mod Updates",
+          "title": "BZ Regional weather (MOW)",
+          "summary": "BZ Regional Weather adds moving thunderstorms, storm-driven nighttime dimming, and variable regional wind.",
+          "date": "2026-12-22",
+          "url": "https://nexusmods.com/railroader/mods/2650",
+          "id": "bz-regional-weather-mow-dfb0be6ee0aeed63",
+          "creator": "bzzero",
+          "version": "0.6.0",
+          "image": {
+            "url": "https://staticdelivery.nexusmods.com/mods/5982/images/2650/2650-1797973847-344685550.png",
+            "alt": "BZ Regional weather (MOW) – mod thumbnail",
+            "credit": "Image via Nexus Mods · Mod by bzzero"
+          },
+          "body": [
+            "Nexus file versions for the latest release day: BZ Regional Weather 0.6.0 (MAIN): 0.6.0.",
+            "Thunder arrives later after more distant lightning strikes. Approaching storms dim the nighttime scene without reducing the brightness of yard lamps or headlights.",
+            "The map now shows estimated local wind shaped by ridges and valleys, and weather shading fades along the rails to keep tracks and switches visible. The release supports Railroader 0.6.x and requires no additional mods."
+          ]
+        },
+        {
+          "category": "Mod Updates",
+          "title": "Draw Distance Control (MOW) BETA",
+          "summary": "Draw Distance Control received a beta file update on December 22; the changes are not documented.",
+          "date": "2026-12-22",
+          "url": "https://nexusmods.com/railroader/mods/2657",
+          "id": "draw-distance-control-mow-beta-584f867597864462",
+          "creator": "caspergaming",
+          "version": "0.1.3",
+          "image": {
+            "url": "https://staticdelivery.nexusmods.com/mods/5982/images/2657/2657-1797873392-974422909.png",
+            "alt": "Draw Distance Control (MOW) BETA – mod thumbnail",
+            "credit": "Image via Nexus Mods · Mod by caspergaming"
+          },
+          "body": [
+            "Nexus file versions for the latest release day: Draw Distance Control 0.1.3 Beta (MAIN): 0.1.3.",
+            "The beta targets Railroader 0.6.3 and keeps terrain, track, and buildings loaded around recently driven trains. Players can configure how many trains to keep loaded and how far around them to retain each type of scenery."
+          ]
+        },
+        {
+          "category": "Mod Updates",
+          "title": "StrasburgFan's Small Whistle Pack (MOW Branch)",
+          "summary": "StrasburgFan's Small Whistle Pack received a file update for Railroader 0.6.x, but the changes are not documented.",
+          "date": "2026-12-23",
+          "url": "https://nexusmods.com/railroader/mods/2659",
+          "id": "strasburgfan-s-small-whistle-pack-mow-branch-6b8eada48703707f",
+          "creator": "StrasburgFan",
+          "version": "2",
+          "image": {
+            "url": "https://staticdelivery.nexusmods.com/mods/5982/images/2659/2659-1797209025-2012378663.jpg",
+            "alt": "StrasburgFan's Small Whistle Pack (MOW Branch) – mod thumbnail",
+            "credit": "Image via Nexus Mods · Mod by StrasburgFan"
+          },
+          "body": [
+            "Nexus file versions for the latest release day: StrasburgFan'S Small Whistle Pack (MOW Branch) (3) (MAIN): 2.",
+            "The pack includes twelve whistle sounds, and the mod page lists the in-game whistle model paired with each sound."
+          ]
+        },
+        {
+          "category": "Mod Updates",
+          "title": "Katers Dillsboro MOW Depot (MOW)",
+          "summary": "The December 23 update to Katers Dillsboro MOW Depot corrects track visibility and removes a stray letter.",
+          "date": "2026-12-23",
+          "url": "https://nexusmods.com/railroader/mods/2665",
+          "id": "katers-dillsboro-mow-depot-mow-d2f33755bdff3151",
+          "creator": "Katertje",
+          "version": "0.6.6",
+          "image": {
+            "url": "https://staticdelivery.nexusmods.com/mods/5982/images/2665/2665-1797461800-1164092381.png",
+            "alt": "Katers Dillsboro MOW Depot (MOW) – mod thumbnail",
+            "credit": "Image via Nexus Mods · Mod by Katertje"
+          },
+          "body": [
+            "Nexus file versions for the latest release day: Katers DillsboroMOW (MAIN): 0.6.6. The creator identifies this mod as intended for the Railroader MoW update. The designation does not establish testing on a specific game patch.",
+            "The depot's tracks follow normal game progression: players must build Dillsboro Engine Service before the tracks appear."
+          ]
+        },
+        {
+          "category": "Mod Updates",
+          "title": "Dillsboro-Sylva Industrial Park",
+          "summary": "The Dillsboro-Sylva Industrial Park update removes track speed-limit definitions and corrects duplicate track and the western runaround crossover.",
+          "date": "2026-12-22",
+          "url": "https://nexusmods.com/railroader/mods/2673",
+          "id": "dillsboro-sylva-industrial-park-56560814f8c03bdb",
+          "creator": "AlaskanEnforcer",
+          "version": "0.2 / 0.3",
+          "image": {
+            "url": "https://staticdelivery.nexusmods.com/mods/5982/images/2673/2673-1797310936-104056437.png",
+            "alt": "Dillsboro-Sylva Industrial Park – mod thumbnail",
+            "credit": "Image via Nexus Mods · Mod by AlaskanEnforcer"
+          },
+          "body": [
+            "Nexus file versions for the latest release day: Compatible Version for Kater's Tie Plant (OPTIONAL): 0.2; Dillsboro-Sylva Industrial Park (MAIN): 0.3.",
+            "The track changes are documented for the main file. A separate standalone download is provided for players using Kater’s Tie Plant; its changes are not documented.",
+            "The park requires the experimental branch of Railroader 0.6.x, plus RTM Asset Pack, SCOLD, and Various 1930’s Chicago Buildings."
+          ]
+        },
+        {
+          "category": "Mod Updates",
+          "title": "DR V 180 (BR 118)  BB and  CC",
+          "summary": "The DR V 180 (BR 118) locomotive mod received an update on December 23, but the changes in that file are not documented.",
+          "date": "2026-12-23",
+          "url": "https://nexusmods.com/railroader/mods/2686",
+          "id": "dr-v-180-br-118-bb-and-cc-5cc4e6a26aa9f3c1",
+          "creator": "FreeFeedForAll",
+          "version": "1.1.0",
+          "image": {
+            "url": "https://staticdelivery.nexusmods.com/mods/5982/images/2686/2686-1797440481-1985639205.png",
+            "alt": "DR V 180 (BR 118)  BB and  CC – mod thumbnail",
+            "credit": "Image via Nexus Mods · Mod by FreeFeedForAll"
+          },
+          "body": [
+            "Nexus file versions for the latest release day: DR V180 1.1.0 (MAIN): 1.1.0.",
+            "The author tested the mod on Railroader 0.6.3 experimental, not on the main branch. It requires no other mods."
+          ]
+        },
+        {
+          "category": "Mod Updates",
+          "title": "Drop-In Settings for Railroader (MOW)",
+          "summary": "Drop-In Settings for Railroader received a main-file update on December 23; the changes are not documented.",
+          "date": "2026-12-23",
+          "url": "https://nexusmods.com/railroader/mods/2687",
+          "id": "drop-in-settings-for-railroader-mow-6a8fae014e2067b2",
+          "creator": "caspergmaing",
+          "version": "1.0.2",
+          "image": {
+            "url": "https://staticdelivery.nexusmods.com/mods/5982/images/2687/2687-1797873237-2008634277.png",
+            "alt": "Drop-In Settings for Railroader (MOW) – mod thumbnail",
+            "credit": "Image via Nexus Mods · Mod by caspergmaing"
+          },
+          "body": [
+            "Nexus file versions for the latest release day: Drop In Settings For Railroader 1.0.2 (MAIN): 1.0.2. The creator identifies this mod as intended for the Railroader MoW update. The designation does not establish testing on a specific game patch.",
+            "Mod authors build the MoW settings kit into their own mods, so players do not need a separate settings download. A shared window automatically lists participating mods and lets players search their settings."
+          ]
+        },
+        {
+          "category": "Mod Updates",
+          "title": "Devils Whittier Yard (MoW)",
+          "summary": "Devils Whittier Yard received an optional file on December 22 for the yard variant with an RTB sanding tower; changes specific to this upload are not documented.",
+          "date": "2026-12-22",
+          "url": "https://nexusmods.com/railroader/mods/2689",
+          "id": "devils-whittier-yard-mow-dc054fd1ed7a384a",
+          "creator": "DevilsReaper31",
+          "version": "1.2.3",
+          "image": {
+            "url": "https://staticdelivery.nexusmods.com/mods/5982/images/2689/2689-1797468231-1340659462.png",
+            "alt": "Devils Whittier Yard (MoW) – mod thumbnail",
+            "credit": "Image via Nexus Mods · Mod by DevilsReaper31"
+          },
+          "body": [
+            "Nexus file versions for the latest release day: Devilswhittieryard (OPTIONAL): 1.2.3. The creator identifies this mod as intended for the Railroader MoW update. The designation does not establish testing on a specific game patch.",
+            "The MoW mod expands storage at Whittier Yard. The author lists Katers Lights and the RTM Asset Pack as requirements."
+          ]
+        },
+        {
+          "category": "Mod Updates",
+          "title": "Autism Locomotive Works Scenery Assets (MOW Edition)",
+          "summary": "Five Autism Locomotive Works scenery packs received file updates on December 22; the changes are not documented.",
+          "date": "2026-12-22",
+          "url": "https://nexusmods.com/railroader/mods/2705",
+          "id": "autism-locomotive-works-scenery-assets-mow-edition-fe261eb69c12d8f1",
+          "creator": "AutismLocomotiveWorks",
+          "version": "3.0.1 / 3.1.0",
+          "image": {
+            "url": "https://staticdelivery.nexusmods.com/mods/5982/images/2705/2705-1797619577-1513734504.png",
+            "alt": "Autism Locomotive Works Scenery Assets (MOW Edition) – mod thumbnail",
+            "credit": "Image via Nexus Mods · Mod by AutismLocomotiveWorks"
+          },
+          "body": [
+            "Nexus file versions for the latest release day: Alwengineservicestructures (MAIN): 3.1.0; Alwgenericcarshop (MAIN): 3.0.1; Alwindustrialscenery (MAIN): 3.1.0; Alwloaders (MAIN): 3.1.0; Alwstations (MAIN): 3.1.0. The creator identifies this mod as intended for the Railroader MoW update. The designation does not establish testing on a specific game patch.",
+            "The updated downloads cover engine service structures, the generic car shop, industrial scenery, loaders, and stations. The MoW edition distributes its assets as separate packs."
+          ]
+        },
+        {
+          "category": "Mod Updates",
+          "title": "DB BR 628  and 629 - Two car diesel railcar",
+          "summary": "The DB BR 628 and 629 diesel railcar mod received a main-file update on December 23; the changes are not documented for that upload.",
+          "date": "2026-12-23",
+          "url": "https://nexusmods.com/railroader/mods/2706",
+          "id": "db-br-628-and-629-two-car-diesel-railcar-9260403b83fa6dab",
+          "creator": "FreeFeedForAll",
+          "version": "1",
+          "image": {
+            "url": "https://staticdelivery.nexusmods.com/mods/5982/images/2706/2706-1797615498-1443079486.png",
+            "alt": "DB BR 628  and 629 - Two car diesel railcar – mod thumbnail",
+            "credit": "Image via Nexus Mods · Mod by FreeFeedForAll"
+          },
+          "body": [
+            "Nexus file versions for the latest release day: DB BR628 1.0.0 (MAIN): 1.",
+            "The mod models a two-car diesel unit with a usable cab in each car and switch labels selectable in German or English. The author reports testing on Railroader 0.6.3 experimental, not on the main branch, and lists no other mods as requirements."
+          ]
+        },
+        {
+          "category": "New Mods",
+          "title": "Slack Action (MOW) Beta",
+          "summary": "Slack Action Beta adds coupler slack and friction draft gear to Railroader, allowing hard pulls or impacts to break knuckles and excessive forces on curves to derail cars.",
+          "date": "2026-12-23",
+          "url": "https://nexusmods.com/railroader/mods/2717",
+          "id": "slack-action-mow-beta-71cc83728cd12d6d",
+          "creator": "caspergmaing",
+          "version": "1.0.0",
+          "image": {
+            "url": "https://staticdelivery.nexusmods.com/mods/5982/images/2717/2717-1798024699-925012689.jpg",
+            "alt": "Slack Action (MOW) Beta – mod thumbnail",
+            "credit": "Image via Nexus Mods · Mod by caspergmaing"
+          },
+          "body": [
+            "Nexus file versions for the latest release day: Slack Action 1.0.0 BETA (MAIN): 1.0.0. The creator identifies this mod as intended for the Railroader MoW update. The designation does not establish testing on a specific game patch.",
+            "Broken knuckles can be replaced on foot using spares carried on locomotives. AI engineers can bunch the slack and retry when a standing train fails to start.",
+            "The author reports testing the beta on Railroader 0.6.3, including coupling, train starts and stops, and knuckle failures and repairs."
+          ]
+        },
+        {
+          "category": "Mod Updates",
+          "title": "MH Locomotive Hoist",
+          "summary": "MH Locomotive Hoist received a file update on December 23, but the changes are not documented.",
+          "date": "2026-12-23",
+          "url": "https://nexusmods.com/railroader/mods/2728",
+          "id": "mh-locomotive-hoist-9daf6d097fd6c50d",
+          "creator": "MuerteHorrible",
+          "version": "1.0.3",
+          "image": {
+            "url": "https://staticdelivery.nexusmods.com/mods/5982/images/2728/2728-1797805520-93261120.png",
+            "alt": "MH Locomotive Hoist – mod thumbnail",
+            "credit": "Image via Nexus Mods · Mod by MuerteHorrible"
+          },
+          "body": [
+            "Nexus file versions for the latest release day: MH Locomotive Hoist (MAIN): 1.0.3.",
+            "The mod requires MH Hub. Its requirements specify support for later builds in the Railroader 0.6.x series."
+          ]
+        },
+        {
+          "category": "New Mods",
+          "title": "Working Switch Tower Mechanics (You can Place Switch Levers in other Towers)",
+          "summary": "Working Switch Tower Mechanics received a new file on December 23, but changes in that file are not documented.",
+          "date": "2026-12-22",
+          "url": "https://nexusmods.com/railroader/mods/2729",
+          "id": "working-switch-tower-mechanics-you-can-place-switch-levers-in-other-2f68e89a35ca564d",
+          "creator": "McKeenMan22",
+          "version": "1.3.0",
+          "image": {
+            "url": "https://staticdelivery.nexusmods.com/mods/5982/images/2729/2729-1797973042-1392968626.jpg",
+            "alt": "Working Switch Tower Mechanics (You can Place Switch Levers in other Towers) – mod thumbnail",
+            "credit": "Image via Nexus Mods · Mod by McKeenMan22"
+          },
+          "body": [
+            "Nexus file versions for the latest release day: J Switch Tower 1.3.0 (MAIN): 1.3.0. The creator identifies this mod as intended for the Railroader MoW update. The designation does not establish testing on a specific game patch.",
+            "The mod recreates Strasburg’s J Switch Tower and lets operators control up to 35 linked track switches from its operating room. It does not control signals or interlock levers.",
+            "The author lists the Maintenance of Way update as the minimum requirement. In multiplayer, every player needs the mod, and operating or configuring levers requires Crew access or higher."
+          ]
+        },
+        {
+          "category": "New Mods",
+          "title": "(S6 0.2) ALCo S6 Switcher",
+          "summary": "The ALCo S6 Switcher adds a diesel-electric yard locomotive for Railroader’s Maintenance of Way update.",
+          "date": "2026-12-22",
+          "url": "https://nexusmods.com/railroader/mods/2738",
+          "id": "s6-0-2-alco-s6-switcher-ea5a26cd42504161",
+          "creator": "CrescentLocomotiveWorks",
+          "version": "2",
+          "image": {
+            "url": "https://staticdelivery.nexusmods.com/mods/5982/images/2738/2738-1797910886-1412335892.png",
+            "alt": "(S6 0.2) ALCo S6 Switcher – mod thumbnail",
+            "credit": "Image via Nexus Mods · Mod by CrescentLocomotiveWorks"
+          },
+          "body": [
+            "Nexus file versions for the latest release day: Clw Alco S6 (MAIN): 2. The creator identifies this mod as intended for the Railroader MoW update. The designation does not establish testing on a specific game patch.",
+            "The switcher includes four recolorable liveries, ALCo 251 engine audio, animated controls and brakes, and configurable lights, bell mounts, roof antenna, and numberboards."
+          ]
+        },
+        {
+          "category": "New Mods",
+          "title": "Scott Tie Plant",
+          "summary": "Scott Tie Plant rebuilds Sylva’s tie plant with four sidings, longer spotting areas, new buildings, and animated mill equipment.",
+          "date": "2026-12-23",
+          "url": "https://nexusmods.com/railroader/mods/2746",
+          "id": "scott-tie-plant-7b092a289f4b2091",
+          "creator": "CrankyAnt",
+          "version": "1.0.0",
+          "image": {
+            "url": "https://staticdelivery.nexusmods.com/mods/5982/images/2746/2746-1798020304-1728227188.jpg",
+            "alt": "Scott Tie Plant – mod thumbnail",
+            "credit": "Image via Nexus Mods · Mod by CrankyAnt"
+          },
+          "body": [
+            "Nexus file versions for the latest release day: Scott Tie Plant (MAIN): 1.0.0.",
+            "The layout has two sidings for logs, two for ties, and a separate creosote spot. A log hauler and a narrow-gauge tram animate the site without changing contracts, production, or loading speeds.",
+            "The release requires Railroader 0.6.3 or later and works with existing saves. It supports Tuckasegee and Southeastern but is incompatible with other mods that alter the plant or its immediate surroundings."
+          ]
+        },
+        {
+          "category": "New Mods",
+          "title": "Bigger Couplers (MOW)",
+          "summary": "Bigger Couplers adds a fixed-size on-screen marker for uncoupling cars without zooming in.",
+          "date": "2026-12-23",
+          "url": "https://nexusmods.com/railroader/mods/2749",
+          "id": "bigger-couplers-mow-af0c2ad1acade8b2",
+          "creator": "caspergmaing",
+          "version": "1.0.0",
+          "image": {
+            "url": "https://staticdelivery.nexusmods.com/mods/5982/images/2749/2749-1798052633-1323085582.jpg",
+            "alt": "Bigger Couplers (MOW) – mod thumbnail",
+            "credit": "Image via Nexus Mods · Mod by caspergmaing"
+          },
+          "body": [
+            "Nexus file versions for the latest release day: Bigger Couplers 1.0.0 (MAIN): 1.0.0.",
+            "The red marker appears when the pointer is over a joint between coupled cars. Clicking uncouples them; shift-clicking also shuts off the air on both cars.",
+            "The release was tested on Railroader 0.6.3 and requires the game’s experimental DLL mod support. It needs no other mods and does not change saved games. Multiplayer was not tested."
+          ]
+        },
+        {
+          "category": "Mod Updates",
+          "title": "Katers Ela Refined (MOW)",
+          "summary": "Katers Ela Refined incorporates Katers MicroMapModifications into its Maintenance of Way release.",
+          "date": "2026-12-23",
+          "url": "https://nexusmods.com/railroader/mods/2350",
+          "id": "katers-ela-refined-mow-6245399a4159bf4f",
+          "creator": "Katertje",
+          "version": "0.6.0",
+          "image": {
+            "url": "https://staticdelivery.nexusmods.com/mods/5982/images/2350/2350-1795046752-441512651.png",
+            "alt": "Katers Ela Refined (MOW) – mod thumbnail",
+            "credit": "Image via Nexus Mods · Mod by Katertje"
+          },
+          "body": [
+            "Nexus file versions for the latest release day: Katers Ela (MAIN): 0.6.0. The creator identifies this mod as intended for the Railroader MoW update. The designation does not establish testing on a specific game patch.",
+            "The renamed mod replaces Katers Ela Passenger Station. Its optional changes include a wye west of town, a passenger station at the passing track, and longer track for Farm Supply.",
+            "Railroader Mod Settings is required to configure the options. Katers Lights is optional."
+          ]
         }
       ]
     }
