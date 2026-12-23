@@ -21,7 +21,8 @@
           "body": [
             "Nexus file versions for the latest release day: Katers Ela (MAIN): 0.6.0. The creator identifies this mod as intended for the Railroader MoW update. The designation does not establish testing on a specific game patch.",
             "The renamed mod replaces Katers Ela Passenger Station. Its optional changes include a wye west of town, a passenger station at the passing track, and longer track for Farm Supply.",
-            "Railroader Mod Settings is required to configure the options. Katers Lights is optional."
+            "Railroader Mod Settings is required to configure the options. Katers Lights is optional.",
+            "Nexus changelog summary (0.6.0): The mod was rebuilt from scratch."
           ]
         },
         {
@@ -119,7 +120,8 @@
           },
           "body": [
             "Nexus file versions for the latest release day: MH Locomotive Hoist (MAIN): 1.0.3.",
-            "The mod requires MH Hub. Its requirements specify support for later builds in the Railroader 0.6.x series."
+            "The mod requires MH Hub. Its requirements specify support for later builds in the Railroader 0.6.x series.",
+            "Nexus changelog summary (1.0.3): The optional Affects repairs setting is off by default. Assign a hoist to a shop by selecting one of its tracks. Steam repairs and overhauls there require 5%, 10% or 15% less work, saving time, parts and wages. The shop panel lists the hoist. F9 only places it; click a jack to choose pit, building or weathered options. Unzip over the existing folder to retain config.json."
           ]
         },
         {
@@ -158,7 +160,8 @@
           },
           "body": [
             "Nexus file versions for the latest release day: DB BR628 1.0.0 (MAIN): 1.",
-            "The mod models a two-car diesel unit with a usable cab in each car and switch labels selectable in German or English. The author reports testing on Railroader 0.6.3 experimental, not on the main branch, and lists no other mods as requirements."
+            "The mod models a two-car diesel unit with a usable cab in each car and switch labels selectable in German or English. The author reports testing on Railroader 0.6.3 experimental, not on the main branch, and lists no other mods as requirements.",
+            "Nexus changelog summary (1): Reworked the front from photos with a rounded roof edge, clear lamps, new buffers and bellows, and recessed handles. Updated car numbers, lettering, bogies and hinged windows from photos and drawings. Each front door has a round lock that opens only that door, even without power. The revised desk has two screens, with the timetable below, and a right-side map with zoom and next-switch display."
           ]
         },
         {
@@ -177,7 +180,8 @@
           },
           "body": [
             "Nexus file versions for the latest release day: Alwengineservicestructures (MAIN): 3.1.0; Alwgenericcarshop (MAIN): 3.0.1; Alwindustrialscenery (MAIN): 3.1.0; Alwloaders (MAIN): 3.1.0; Alwstations (MAIN): 3.1.0. The creator identifies this mod as intended for the Railroader MoW update. The designation does not establish testing on a specific game patch.",
-            "The updated downloads cover engine service structures, the generic car shop, industrial scenery, loaders, and stations. The MoW edition distributes its assets as separate packs."
+            "The updated downloads cover engine service structures, the generic car shop, industrial scenery, loaders, and stations. The MoW edition distributes its assets as separate packs.",
+            "Nexus changelog summary (3.0.1 / 3.1.0): Restored renderers for House A and the mod's House B and corrected a roof texture. Added boom fuel and diesel loader models, eight modular steel and wood scaffolds, and a pack of engine servicing structures."
           ]
         },
         {
@@ -196,7 +200,8 @@
           },
           "body": [
             "Nexus file versions for the latest release day: Devilswhittieryard (OPTIONAL): 1.2.3. The creator identifies this mod as intended for the Railroader MoW update. The designation does not establish testing on a specific game patch.",
-            "The MoW mod expands storage at Whittier Yard. The author lists Katers Lights and the RTM Asset Pack as requirements."
+            "The MoW mod expands storage at Whittier Yard. The author lists Katers Lights and the RTM Asset Pack as requirements.",
+            "Nexus changelog summary (1.2.3): Adjusted the sanding tower."
           ]
         },
         {
@@ -215,7 +220,8 @@
           },
           "body": [
             "Nexus file versions for the latest release day: Drop In Settings For Railroader 1.0.2 (MAIN): 1.0.2. The creator identifies this mod as intended for the Railroader MoW update. The designation does not establish testing on a specific game patch.",
-            "Mod authors build the MoW settings kit into their own mods, so players do not need a separate settings download. A shared window automatically lists participating mods and lets players search their settings."
+            "Mod authors build the MoW settings kit into their own mods, so players do not need a separate settings download. A shared window automatically lists participating mods and lets players search their settings.",
+            "Nexus changelog summary (1.0.2): Fixed a bug where the startup Mods Not Available pop-up could make other mods think a window or click mode remained active all session. Esc no longer closes an open game pop-up during hotkey selection. Modders must replace the kit folder and rebuild; one mod using the old kit can bring the bug back."
           ]
         },
         {
@@ -234,7 +240,8 @@
           },
           "body": [
             "Nexus file versions for the latest release day: DR V180 1.1.0 (MAIN): 1.1.0.",
-            "The author tested the mod on Railroader 0.6.3 experimental, not on the main branch. It requires no other mods."
+            "The author tested the mod on Railroader 0.6.3 experimental, not on the main branch. It requires no other mods.",
+            "Nexus changelog summary (1.1.0): The button by the horn or F8 throws the next switch in the direction of travel, or where the cab faces when stopped. F8 also serves as a camera key; Shift+F8 only shows the switch. The rear-left desk map stays dark until an engine runs. Left-click zooms out; right-click zooms in. White marks your position, blue marks the switch, and green shows the set route."
           ]
         },
         {
@@ -254,7 +261,8 @@
           "body": [
             "Nexus file versions for the latest release day: Compatible Version for Kater's Tie Plant (OPTIONAL): 0.2; Dillsboro-Sylva Industrial Park (MAIN): 0.3.",
             "The track changes are documented for the main file. A separate standalone download is provided for players using Kater’s Tie Plant; its changes are not documented.",
-            "The park requires the experimental branch of Railroader 0.6.x, plus RTM Asset Pack, SCOLD, and Various 1930’s Chicago Buildings."
+            "The park requires the experimental branch of Railroader 0.6.x, plus RTM Asset Pack, SCOLD, and Various 1930’s Chicago Buildings.",
+            "Nexus changelog summary (0.2): Changed the map type to Patch so it no longer appears separately during game creation. Corrected track priorities for default switch positions and moved the eastern switch to avoid a conflict with Kater's Tie Plant. Fixed loading, duplicate tracks and switch alignment."
           ]
         },
         {
@@ -273,7 +281,8 @@
           },
           "body": [
             "Nexus file versions for the latest release day: Katers DillsboroMOW (MAIN): 0.6.6. The creator identifies this mod as intended for the Railroader MoW update. The designation does not establish testing on a specific game patch.",
-            "The depot's tracks follow normal game progression: players must build Dillsboro Engine Service before the tracks appear."
+            "The depot's tracks follow normal game progression: players must build Dillsboro Engine Service before the tracks appear.",
+            "Nexus changelog summary (0.6.6): The game's GS-type bottom-drop gondolas can now be purchased for maintenance-of-way service."
           ]
         },
         {
@@ -292,7 +301,8 @@
           },
           "body": [
             "Nexus file versions for the latest release day: StrasburgFan'S Small Whistle Pack (MOW Branch) (3) (MAIN): 2.",
-            "The pack includes twelve whistle sounds, and the mod page lists the in-game whistle model paired with each sound."
+            "The pack includes twelve whistle sounds, and the mod page lists the in-game whistle model paired with each sound.",
+            "Nexus changelog summary (2): Adjusted Steam Noise values for the '90s Crosby 3-Chime, Baldwin Hooter, N&W Hooter, and Southern 12-foot and 8-foot Hooters."
           ]
         },
         {
@@ -311,7 +321,8 @@
           },
           "body": [
             "Nexus file versions for the latest release day: Draw Distance Control 0.1.3 Beta (MAIN): 0.1.3.",
-            "The beta targets Railroader 0.6.3 and keeps terrain, track, and buildings loaded around recently driven trains. Players can configure how many trains to keep loaded and how far around them to retain each type of scenery."
+            "The beta targets Railroader 0.6.3 and keeps terrain, track, and buildings loaded around recently driven trains. Players can configure how many trains to keep loaded and how far around them to retain each type of scenery.",
+            "Nexus changelog summary (0.1.3): Fixed Linux updates on Steam Machine so the ZIP extracts into the existing mod folder rather than beside it."
           ]
         },
         {
@@ -331,7 +342,8 @@
           "body": [
             "Nexus file versions for the latest release day: BZ Regional Weather 0.6.0 (MAIN): 0.6.0.",
             "Thunder arrives later after more distant lightning strikes. Approaching storms dim the nighttime scene without reducing the brightness of yard lamps or headlights.",
-            "The map now shows estimated local wind shaped by ridges and valleys, and weather shading fades along the rails to keep tracks and switches visible. The release supports Railroader 0.6.x and requires no additional mods."
+            "The map now shows estimated local wind shaped by ridges and valleys, and weather shading fades along the rails to keep tracks and switches visible. The release supports Railroader 0.6.x and requires no additional mods.",
+            "Nexus changelog summary (0.6.0): Moving rain bands now bring natural thunderstorms with distant cloud flashes, occasional double flashes and distance-based thunder delays. Nearby storms gradually dim and restore nighttime lighting without affecting yard lamps or headlights. Ctrl+F9 adds a storm toggle, thunder volume (0–200%) and flash brightness (0–300%), both defaulting to 100%. Manual weather pauses natural storms."
           ]
         },
         {
@@ -350,7 +362,8 @@
           },
           "body": [
             "Nexus file versions for the latest release day: Katers RockRevamped (MAIN): 0.6.3. The creator identifies this mod as intended for the Railroader MoW update. The designation does not establish testing on a specific game patch.",
-            "The MoW edition replaces Dillsboro's Rock Products industry with one that has no progression stages. The author notes that players with an active contract need to reactivate it and swap out their cars."
+            "The MoW edition replaces Dillsboro's Rock Products industry with one that has no progression stages. The author notes that players with an active contract need to reactivate it and swap out their cars.",
+            "Nexus changelog summary (0.6.3): Covered hoppers can now be purchased for captive or maintenance-of-way service hauling concrete and cement."
           ]
         },
         {
@@ -369,7 +382,8 @@
           },
           "body": [
             "Nexus file versions for the latest release day: MH Interior Gantry Crane (MAIN): 1.4.2.",
-            "The mod requires MH Hub and provides indoor travelling cranes that can work industry sidings or be operated from the cab."
+            "The mod requires MH Hub and provides indoor travelling cranes that can work industry sidings or be operated from the cab.",
+            "Nexus changelog summary (1.4.2): Trestles beneath lifted cars no longer turn pink, and the trolley lever stays in the cab when the crane is rebuilt. During truck changes, wire slings around the side frames replace loose chains. Extracting the update over the existing mod folder preserves config.json."
           ]
         },
         {
@@ -388,7 +402,8 @@
           },
           "body": [
             "Nexus file versions for the latest release day: Bushnell Distributors (MAIN): 1.0.3. The creator identifies this mod as intended for the Railroader MoW update. The designation does not establish testing on a specific game patch.",
-            "The MoW edition adds refrigerated freight service at six locations on the base-game map, from Andrews to Sylva. It requires Aspen's Private Owner Reefers, BMR Building Assets, the BMR Vehicle Assets Pack, and Katers Lights."
+            "The MoW edition adds refrigerated freight service at six locations on the base-game map, from Andrews to Sylva. It requires Aspen's Private Owner Reefers, BMR Building Assets, the BMR Vehicle Assets Pack, and Katers Lights.",
+            "Nexus changelog summary (1.0.3): Rearranged scenery to accommodate ALW's Bepis Factory mod and added a wooden road crossing at Dillsboro."
           ]
         },
         {
@@ -407,7 +422,8 @@
           },
           "body": [
             "Nexus file versions for the latest release day: Smart Switch List 1.1.0 (MAIN): 1.1.0. The creator identifies this mod as intended for the Railroader MoW update. The designation does not establish testing on a specific game patch.",
-            "The mod lets players queue orders for individual locomotives. The author lists it for single-player use and says multiplayer is untested."
+            "The mod lets players queue orders for individual locomotives. The author lists it for single-player use and says multiplayer is untested.",
+            "Nexus changelog summary (1.1.0): Adding an order now reliably scrolls the list to the bottom; clicking a track no longer sends it back to the top. The Orders window no longer flashes when adding orders, starting the list or switching tabs. On Linux, the update ZIP now extracts into the existing mod folder."
           ]
         },
         {
@@ -426,7 +442,8 @@
           },
           "body": [
             "Nexus file versions for the latest release day: Whittier Scrap And Parts 2.0.2 (MAIN): 2.0.2.",
-            "The mod adds a scrap line east of Whittier where players can sell rolling stock by weight. It requires SCOLD and four asset packs, and every player in a multiplayer session needs the mod because it adds track."
+            "The mod adds a scrap line east of Whittier where players can sell rolling stock by weight. It requires SCOLD and four asset packs, and every player in a multiplayer session needs the mod because it adds track.",
+            "Nexus changelog summary (2.0.2): Track from East Whittier through the scrap yard to the siding beyond it is open from the start. Scrap yard access no longer requires a milestone or the East to Dillsboro & Sylva purchase."
           ]
         },
         {
@@ -445,7 +462,8 @@
           },
           "body": [
             "Nexus file versions for the latest release day: MH Contour Lines (MAIN): 1.2.2.",
-            "The terrain overlay works in normal play and in the Map Editor without changing the map or save. It is drawn locally in multiplayer, and MH Hub is optional."
+            "The terrain overlay works in normal play and in the Map Editor without changing the map or save. It is drawn locally in multiplayer, and MH Hub is optional.",
+            "Nexus changelog summary (1.2.2): Hiding vegetation keeps nearby sleepers visible. GPU drawing is limited to each tile’s terrain. Picture rendering is about four times faster nearby at 5 m spacing, uses less temporary memory, retains lines when Range changes, and no longer retries failed tiles every frame. Map Editor changes appear when the stroke ends. Extract over the existing folder to keep config.json."
           ]
         },
         {
@@ -464,7 +482,8 @@
           },
           "body": [
             "Nexus file versions for the latest release day: MH Split Deliveries (MAIN): 1.0.2.",
-            "The mod lets a freight car unload part of its cargo at each stop and advances its waybill after unloading. In multiplayer, only the host can edit stops and purchase quantities."
+            "The mod lets a freight car unload part of its cargo at each stop and advances its waybill after unloading. In multiplayer, only the host can edit stops and purchase quantities.",
+            "Nexus changelog summary (1.0.2): Stops and amounts stay tied to their assigned load when When Empty changes. The open car inspector refreshes as the car moves on. The first stop’s amount cannot be set below what was already unloaded there. Cars skip missing stops instead of unloading in place. Updating in place preserves saved stops."
           ]
         },
         {
@@ -483,7 +502,8 @@
           },
           "body": [
             "Nexus file versions for the latest release day: Fast Forward Replace 2.0.0 (MAIN): 2.0.0.",
-            "The mod displays background images and can show a live train map during fast-forward. Its settings are built in, and it does not require another mod."
+            "The mod displays background images and can show a live train map during fast-forward. Its settings are built in, and it does not require another mod.",
+            "Nexus changelog summary (2.0.0): Fast-forward adds an optional live map of trains, routes and destinations in windowed, overlay or full-screen views. Speed is Auto or 4×, 8×, 16×, 32× or 64×, subject to PC performance. Choose to stop at the first arrival or wait for all trains to finish their full Smart Switch List, Train Orders or Waypoint Queue. Esc or Stop ends it manually. A sound and message announce why it stopped."
           ]
         },
         {
@@ -502,7 +522,8 @@
           },
           "body": [
             "Nexus file versions for the latest release day: MH Dragline (MAIN): 1.8.0.",
-            "The walking dragline can be placed during play or used as a Map Editor prop. MH Hub is optional; without it, the placement controls are in the game's mod preferences."
+            "The walking dragline can be placed during play or used as a Map Editor prop. MH Hub is optional; without it, the placement controls are in the game's mod preferences.",
+            "Nexus changelog summary (1.8.0): A 0–100% Unload bucket slider tips the bucket without spilling soil; chains, clevis and rope follow. The bucket lifts for clearance, stays level while walking, and levels on placement reset. The pose is saved per dragline and exported. The dump rope attaches to the drag clevis with a shackle. After walking, the electric cable follows uneven ground more closely and curves up to the base."
           ]
         },
         {
@@ -521,7 +542,8 @@
           },
           "body": [
             "Nexus file versions for the latest release day: MH Lights (MAIN): 2.5.0.",
-            "MH Lights requires MH Hub for placing fixtures and adjusting settings. Placed lights are saved with the game and shared in multiplayer."
+            "MH Lights requires MH Hub for placing fixtures and adjusting settings. Placed lights are saved with the game and shared in multiplayer.",
+            "Nexus changelog summary (2.5.0): Adds an upward ground floodlight with tilt, beam and target distance controls, plus a tower column option about 80% of standard width. Optional schedule shadows fade and cover the 10 nearest lit lamps per row (4 for most other mods). Optional looks mute greens and add rain puddles and lamp reflections, with shelter kept dry and some FPS cost. Floodlight controls split into Operations and Config."
           ]
         },
         {
@@ -540,7 +562,8 @@
           },
           "body": [
             "Nexus file versions for the latest release day: MH Hub (MAIN): 1.4.2.",
-            "The hub requires at least one participating MH mod. It brings those mods’ tools and supported settings into a single window that also works in the Map Editor."
+            "The hub requires at least one participating MH mod. It brings those mods’ tools and supported settings into a single window that also works in the Map Editor.",
+            "Nexus changelog summary (1.4.2): The window returns to its set position after tall pages. Short pages no longer leave extra space, and tall pages use nearly the full screen height before scrolling. Pages stop running when the window closes, and returning to the main menu clears it. Updating in place preserves last-tab.txt."
           ]
         },
         {
@@ -559,7 +582,8 @@
           },
           "body": [
             "Nexus file versions for the latest release day: Tetz's Waybill Desk (MAIN): 0.2.3.",
-            "The interface brings searchable waybills and the crew's switch list into one window. Separate tabs show the selected train's cars and passenger car occupancy. The author reports testing only in single-player."
+            "The interface brings searchable waybills and the crew's switch list into one window. Separate tabs show the selected train's cars and passenger car occupancy. The author reports testing only in single-player.",
+            "Nexus changelog summary (0.2.3): The Waybills tab adds a Company cars option under View. Turning it off hides railroad-owned cars, including captive service and maintenance-of-way equipment, leaving customer cars visible. The footer counts hidden cars, and the Switch List and Train tabs still show them."
           ]
         },
         {
@@ -597,7 +621,8 @@
           },
           "body": [
             "Nexus file versions for the latest release day: Asmrr (MAIN): 4. The creator identifies this mod as intended for the Railroader MoW update. The designation does not establish testing on a specific game patch.",
-            "The map targets the Maintenance of Way update and supports both Sandbox and Career play. The author says some logging branches still need to be modeled."
+            "The map targets the Maintenance of Way update and supports both Sandbox and Career play. The author says some logging branches still need to be modeled.",
+            "Nexus changelog summary (4): The map features working passenger service, a logging industry with two camps, and an interchange. It has nearly 32 miles of track with grades up to 6.4%. Sandbox is recommended, with Career offered as a greater challenge."
           ]
         },
         {
@@ -616,7 +641,8 @@
           },
           "body": [
             "Nexus file versions for the latest release day: MH Exterior Gantry Crane 25 t (MAIN): 1.10.0.",
-            "The modular crane can be built during play or placed in the Map Editor. On a runway over an industry siding, it travels to cars being loaded or unloaded. Players can also operate it from the cab."
+            "The modular crane can be built during play or placed in the Map Editor. On a runway over an industry siding, it travels to cars being loaded or unloaded. Players can also operate it from the cab.",
+            "Nexus changelog summary (1.10.0): Editor-only markers show crane load footprints aligned to the nearest runway. Map settings can load from ModDev, with Mods taking priority. Cranes retain their runway on long trips so travel and cooperative work continue, and stay put when boxed in by neighbors. Individual settings no longer shift the window layout, and the window resizes to the active tab without crowding the tab strip."
           ]
         },
         {
@@ -635,7 +661,8 @@
           },
           "body": [
             "Nexus file versions for the latest release day: MH Performance Analyzer (MAIN): 1.5.0.",
-            "The mod records frame times, lag spikes, memory use, and main-thread time by mod. It produces a report that opens offline in a browser and requires no other mods."
+            "The mod records frame times, lag spikes, memory use, and main-thread time by mod. It produces a report that opens offline in a browser and requires no other mods.",
+            "Nexus changelog summary (1.5.0): Settings sliders accept exact numeric input. Reports flag capped frame rates, and comparisons warn when spike thresholds differ. Reports now identify wait-related spikes and show a dash when GPU timing is unavailable. Analyzer setup pauses no longer count as steady play, and patched code is attributed to both mods."
           ]
         },
         {
@@ -654,7 +681,8 @@
           },
           "body": [
             "Nexus file versions for the latest release day: MH Interchange Orders (MAIN): 1.9.3.",
-            "The mod lets players order up to 30 cars of maintenance-of-way materials at a time. The connecting railroad delivers the loaded cars and collects the empties. In multiplayer, only the host can place orders or change destinations."
+            "The mod lets players order up to 30 cars of maintenance-of-way materials at a time. The connecting railroad delivers the loaded cars and collects the empties. In multiplayer, only the host can place orders or change destinations.",
+            "Nexus changelog summary (1.9.3): Order-wide destination edits preserve pending split stops. Loaded rentals with expired contracts regain free reassignment in Operations and lose pending split stops. Empty rentals use an open, reachable interchange when available. Arrival counts and order messages include cars already ordered for that service. Split stops no longer carry across interchanges, and open orders refresh after service."
           ]
         },
         {
@@ -673,7 +701,8 @@
           },
           "body": [
             "Nexus file versions for the latest release day: Epps Springs Interchange (MAIN): 0.9.0.",
-            "The map mod includes a seven-track interchange, engine service and repair tracks, and a passenger stop with a timetable. Access is gated by the Ela track and bridge repair milestone."
+            "The map mod includes a seven-track interchange, engine service and repair tracks, and a passenger stop with a timetable. Access is gated by the Ela track and bridge repair milestone.",
+            "Nexus changelog summary (0.9.0): Added more scenery requirements."
           ]
         },
         {
@@ -692,7 +721,8 @@
           },
           "body": [
             "Nexus file versions for the latest release day: MH Quiet Crossings (MAIN): 1.3.2.",
-            "The listing sets a minimum game build within the Railroader 0.6 series, so it does not document support for the earliest builds in that series."
+            "The listing sets a minimum game build within the Railroader 0.6 series, so it does not document support for the earliest builds in that series.",
+            "Nexus changelog summary (1.3.2): Auto Engineer now sounds the whistle instead of only ringing the bell when taking over a moving train near a crossing. Editing a setting no longer resets others if config.json was locked at startup, and changes save once the file is free. Extract the update over the existing folder to retain config.json."
           ]
         },
         {
@@ -711,7 +741,8 @@
           },
           "body": [
             "Nexus file versions for the latest release day: MH Train Lights (MAIN): 2.7.1.",
-            "The listing specifies a single supported game build within the Railroader 0.6 series. The game turns the mod off on other builds."
+            "The listing specifies a single supported game build within the Railroader 0.6 series. The game turns the mod off on other builds.",
+            "Nexus changelog summary (2.7.1): With rolling-stock shadows on, nearest-car lamps cast shadows and other coaches' lights stop at the floor; cabs and shadows-off behavior are unchanged. Daytime saves restore tunnel lighting and clear wrongly lit lamps. Manual headlights persist on departure after the stop timer. Work-light faults stay local, failed lamp settings retry, and extracting over the old folder retains settings."
           ]
         },
         {
@@ -731,7 +762,8 @@
           "body": [
             "Nexus file versions for the latest release day: Tetz's Beta Yard (MAIN): 0.7.15.",
             "Interchange cars standing at the west end of R5 can block the new crossover.",
-            "Beta Yard requires Tetz's Beta Main and runs only on Railroader's experimental Maintenance of Way branch in the 0.6 series."
+            "Beta Yard requires Tetz's Beta Main and runs only on Railroader's experimental Maintenance of Way branch in the 0.6 series.",
+            "Nexus changelog summary (0.7.15): West receiving-yard switches were reworked: the hump and Running Track lead runs straight to a dedicated R6 switch, the adjacent track is straighter, and a new crossover links R6 to R5. Cars at west R5 can block it. Clear the west ends of R5 and R6 and nearby leads and crossovers before updating. The track diagram reflects the changes, which also apply with Sylva Interchange without a file update."
           ]
         },
         {
@@ -750,7 +782,8 @@
           },
           "body": [
             "Nexus file versions for the latest release day: Tetz's Locomotive Traction (MAIN): 2.22.1.",
-            "The main download targets the experimental Maintenance of Way branch. The older game branch has a separate optional download under the mod's former name, Tetz's Diesel Traction."
+            "The main download targets the experimental Maintenance of Way branch. The older game branch has a separate optional download under the mod's former name, Tetz's Diesel Traction.",
+            "Nexus changelog summary (2.22.1): The affected EMD F40PH now uses published weight and tank sizes, adding about 15,000 lb without changing tractive effort or power. The affected SD38-2 is recognized under its own entry again after its game ID changed, with no change to its stats."
           ]
         },
         {
@@ -770,7 +803,8 @@
           "body": [
             "Nexus file versions for the latest release day: Auto Classification - East Whittier Works (OPTIONAL): 0.1.0; Tetz's Auto Classification (MAIN): 2.4.0.",
             "The optional file sorts the 13 interchange tracks from the east and the Maintenance of Way yard from the west. It requires East Whittier Works and replaces the BMR East Whittier Yard file rather than running alongside it.",
-            "The main download supports Railroader 0.6 on the experimental Maintenance of Way branch. Changes to the main file are not documented."
+            "The main download supports Railroader 0.6 on the experimental Maintenance of Way branch. Changes to the main file are not documented.",
+            "Nexus changelog summary (2.4.0): Player hump yards now have a route-setting toggle, enabled by default. When disabled, starting the retarders leaves all switches, including catch switches, under manual control. Retarders slow each cut for the track it is routed to and adjust if a switch is thrown beneath a moving cut."
           ]
         },
         {
@@ -789,7 +823,8 @@
           },
           "body": [
             "Nexus file versions for the latest release day: Tetz's Game Fixes (MAIN): 2.13.1.",
-            "The main download targets the experimental Maintenance of Way branch. A separate optional file is available for the legacy game branch."
+            "The main download targets the experimental Maintenance of Way branch. A separate optional file is available for the legacy game branch.",
+            "Nexus changelog summary (2.13.1): The fix for trailing MU units staying in gear when the lead is in neutral now works alongside the equivalent Realistic Fuel Use fix regardless of load order."
           ]
         },
         {
@@ -809,7 +844,8 @@
           "body": [
             "Players using Bryson City Industries should check the switch stand on the approach. The authors report that it sits inside the track gauge in that combination. Their compatibility notes also list Bryson Scenery and Bushnell Distributors as working alongside the plant.",
             "The map download and the Bepis Main asset package work together. The reefers also require the author’s truck pack. The Nexus listing gives the file details for both parts of the installation.",
-            "The plant ships bottled soda and syrup. At the highest contract tier, the authors estimate that the plant will handle about 20 cars in and out. The dry ice cars also come in a conventional refrigerated variant for other assignments."
+            "The plant ships bottled soda and syrup. At the highest contract tier, the authors estimate that the plant will handle about 20 cars in and out. The dry ice cars also come in a conventional refrigerated variant for other assignments.",
+            "Nexus changelog summary (1.1.3): The prop is now named Bepis instead of generic cola. The rename is expected to resolve some conflicts, but physical overlap issues remain unsupported."
           ]
         },
         {
