@@ -1,0 +1,8 @@
+# Local credentials and private publishing records
+.env
+.env.*
+*.pem
+*.key
+.state/
+news-state/
+railroader-news-preview.json
