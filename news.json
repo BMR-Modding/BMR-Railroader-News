@@ -15,6 +15,23 @@
             "Version 0.6.3 Experimental had been available for just over a month at the time of the announcement. The team has been reviewing player feedback and bug reports. In 0.6.4, seasons and snow will be visual only and configurable in Company Settings. Players will also be able to set service times separately for each interchange.",
             "The planned release includes a clearer Track Construction window, a relief map with contour lines and improved icons, and steam locomotive simulation changes that account for boiler output and superheating. The developers also report improvements to Auto Engineer routing and train handling.",
             "The Map Editor is set to support steel bridges, lakes, oceans, signs, crossing pads, fences, and platforms. The team expects it will take a few more point releases before the editor and maintenance-of-way features are ready for the default branch."
+          ],
+          "image": {
+            "url": "https://clan.fastly.steamstatic.com/images/41998859/038fd547ef5e17df593964a9a40b3945d64844ae.png",
+            "alt": "December 2026 Development Update – official Steam cover image",
+            "credit": "Image via Steam · Railroader developers"
+          },
+          "steam_images": [
+            {
+              "url": "https://clan.fastly.steamstatic.com/images/41998859/038fd547ef5e17df593964a9a40b3945d64844ae.png",
+              "alt": "December 2026 Development Update – official Steam cover image",
+              "credit": "Image via Steam · Railroader developers"
+            },
+            {
+              "url": "https://clan.fastly.steamstatic.com/images/41998859/12a0dd8d8084f56fa7343686469dff74d85e6232.png",
+              "alt": "December 2026 Development Update – official Steam event header",
+              "credit": "Image via Steam · Railroader developers"
+            }
           ]
         },
         {
