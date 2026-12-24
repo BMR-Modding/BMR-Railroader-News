@@ -2,6 +2,385 @@
   "schema_version": 1,
   "editions": [
     {
+      "date": "2026-12-24",
+      "items": [
+        {
+          "category": "Mod Updates",
+          "title": "Tetz's Auto Classification",
+          "summary": "Tetz’s Auto Classification fixes an interruption that could stop flat-yard sorting when the locomotive still had queued waypoints.",
+          "date": "2026-12-24",
+          "url": "https://nexusmods.com/railroader/mods/1819",
+          "id": "tetz-s-auto-classification-306574c5bde8eee9",
+          "creator": "Tetz95",
+          "version": "2.4.1",
+          "image": {
+            "url": "https://staticdelivery.nexusmods.com/mods/5982/images/1819/1819-1791689416-1246695731.png",
+            "alt": "Tetz's Auto Classification – mod thumbnail",
+            "credit": "Image via Nexus Mods · Mod by Tetz95"
+          },
+          "body": [
+            "Nexus file versions for the latest release day: Tetz's Auto Classification (MAIN): 2.4.1.",
+            "Nexus changelog summary: Waypoint Queue and Running Orders now wait while the locomotive sorts cars in a flat yard. Pending waypoints are retained and resume when the locomotive returns to waypoint mode.",
+            "The mod sorts cars in flat and hump yards. The main file targets Railroader 0.6; the legacy game series has a separate optional download."
+          ]
+        },
+        {
+          "category": "Mod Updates",
+          "title": "PTC Positive Train Control",
+          "summary": "The PTC Positive Train Control update adds checks for trains entering blocks outside their authority and revises service-braking calculations.",
+          "date": "2026-12-24",
+          "url": "https://nexusmods.com/railroader/mods/2257",
+          "id": "ptc-positive-train-control-9b19bf73116d0223",
+          "creator": "mctherailfan",
+          "version": "4.3.0",
+          "image": {
+            "url": "https://staticdelivery.nexusmods.com/mods/5982/images/2257/2257-1797568116-639203498.jpg",
+            "alt": "PTC Positive Train Control – mod thumbnail",
+            "credit": "Image via Nexus Mods · Mod by mctherailfan"
+          },
+          "body": [
+            "Nexus file versions for the latest release day: CustomCTC PTC (MAIN): 4.3.0.",
+            "The author’s release overview also lists onboard diagnostics, clearer switch verification prompts, and repair progress saved separately for each locomotive.",
+            "The cab system requires CustomCTC and SignalsEverywhere. Cab Displays is optional."
+          ]
+        },
+        {
+          "category": "Mod Updates",
+          "title": "Custom Signals CTC and TWC",
+          "summary": "Custom Signals CTC and TWC adds Baltimore & Ohio color-position-light signals and Pennsylvania Railroad position-light signals.",
+          "date": "2026-12-24",
+          "url": "https://nexusmods.com/railroader/mods/2260",
+          "id": "custom-signals-ctc-and-twc-c70ef0c9911d88b3",
+          "creator": "mctherailfan",
+          "version": "4.3.0",
+          "image": {
+            "url": "https://staticdelivery.nexusmods.com/mods/5982/images/2260/2260-1794632322-1111637847.png",
+            "alt": "Custom Signals CTC and TWC – mod thumbnail",
+            "credit": "Image via Nexus Mods · Mod by mctherailfan"
+          },
+          "body": [
+            "Nexus file versions for the latest release day: CustomCTC (MAIN): 4.3.0.",
+            "The author’s release overview also lists more doll arm options and revisions to signal finishes, textures, and mounting hardware.",
+            "SignalsEverywhere is required. The separate onboard PTC add-on is optional."
+          ]
+        },
+        {
+          "category": "Mod Updates",
+          "title": "Epps Springs Interchange (MOW)",
+          "summary": "Epps Springs Interchange received a main file with undocumented changes and an optional download that adds a three-stall roundhouse and a two-track repair shed.",
+          "date": "2026-12-24",
+          "url": "https://nexusmods.com/railroader/mods/2348",
+          "id": "epps-springs-interchange-mow-8f377a5541cd4c52",
+          "creator": "DSP8754",
+          "version": "0.9.1",
+          "image": {
+            "url": "https://staticdelivery.nexusmods.com/mods/5982/images/2348/2348-1795042952-1506991243.jpg",
+            "alt": "Epps Springs Interchange (MOW) – mod thumbnail",
+            "credit": "Image via Nexus Mods · Mod by DSP8754"
+          },
+          "body": [
+            "Nexus file versions for the latest release day: Epps Springs Interchange (MAIN): 0.9.1; Epps Springs Interchange Roundhouse (OPTIONAL): 0.9.1. The creator identifies this mod as intended for the Railroader MoW update. The designation does not establish testing on a specific game patch.",
+            "The map requires Railroader 0.6.3 and includes a seven-track interchange and a passenger stop. The interchange unlocks after the Ela track and bridge repair milestone."
+          ]
+        },
+        {
+          "category": "Mod Updates",
+          "title": "Crew Tablet (MOW)",
+          "summary": "Crew Tablet updates its time controls and keeps the emergency-stop button visible on smaller screens.",
+          "date": "2026-12-24",
+          "url": "https://nexusmods.com/railroader/mods/2454",
+          "id": "crew-tablet-mow-93ff192068687d7b",
+          "creator": "caspergmaing",
+          "version": "3.1.0",
+          "image": {
+            "url": "https://staticdelivery.nexusmods.com/mods/5982/images/2454/2454-1797872599-2087680047.png",
+            "alt": "Crew Tablet (MOW) – mod thumbnail",
+            "credit": "Image via Nexus Mods · Mod by caspergmaing"
+          },
+          "body": [
+            "Nexus file versions for the latest release day: Crew Tablet 3.1.0 (MAIN): 3.1.0. The creator identifies this mod as intended for the Railroader MoW update. The designation does not establish testing on a specific game patch.",
+            "Nexus changelog summary: Pause, Wait and Sleep now stop fast-forward first. The tablet can also stop fast-forward started on the PC. The opening screen stays until tapped, and shorter toolbar labels keep the emergency-stop button visible.",
+            "The mod displays live railroad information in a browser on a paired device on the same local network as the game PC. It requires the game's DLL mod and HTTP server settings."
+          ]
+        },
+        {
+          "category": "Mod Updates",
+          "title": "Smart Switch List (MOW",
+          "summary": "Smart Switch List now carries earlier pickups and setouts through to the train preview for each later order.",
+          "date": "2026-12-24",
+          "url": "https://nexusmods.com/railroader/mods/2618",
+          "id": "smart-switch-list-mow-82255eec0ea8b134",
+          "creator": "caspergmaing",
+          "version": "1.2.0",
+          "image": {
+            "url": "https://staticdelivery.nexusmods.com/mods/5982/images/2618/2618-1797871271-1783201585.png",
+            "alt": "Smart Switch List (MOW – mod thumbnail",
+            "credit": "Image via Nexus Mods · Mod by caspergmaing"
+          },
+          "body": [
+            "Nexus file versions for the latest release day: Smart Switch List 1.2.0 (MAIN): 1.2.0. The creator identifies this mod as intended for the Railroader MoW update. The designation does not establish testing on a specific game patch.",
+            "Nexus changelog summary: Previews now reflect earlier pickups and setouts. Cars set out from the front are shown and recoupled at the front. Recoupling handles cars moved or split by intervening orders, and pausing or saving and reloading during a coupling or cut no longer counts cars twice.",
+            "The mod runs a list of orders for each locomotive. The author lists conflicts with Train Orders, Goto, Waypoint Queue, Tetz's Running Orders and DPU Radio Control, and says multiplayer is untested."
+          ]
+        },
+        {
+          "category": "Mod Updates",
+          "title": "Katers Rock Products Revamped (MOW)",
+          "summary": "Katers Rock Products Revamped changes how its covered hopper is made available in the game.",
+          "date": "2026-12-24",
+          "url": "https://nexusmods.com/railroader/mods/2637",
+          "id": "katers-rock-products-revamped-mow-27187829e9a36f78",
+          "creator": "Katertje",
+          "version": "0.6.4",
+          "image": {
+            "url": "https://staticdelivery.nexusmods.com/mods/5982/images/2637/2637-1797779698-1256799382.png",
+            "alt": "Katers Rock Products Revamped (MOW) – mod thumbnail",
+            "credit": "Image via Nexus Mods · Mod by Katertje"
+          },
+          "body": [
+            "Nexus file versions for the latest release day: Katers RockRevamped (MAIN): 0.6.4. The creator identifies this mod as intended for the Railroader MoW update. The designation does not establish testing on a specific game patch.",
+            "Nexus changelog summary: Reworked how the covered hopper is added to the game.",
+            "The mod replaces Dillsboro's Rock Products industry with a revised track layout and loading facilities. The author says existing operations may need to reactivate the contract and swap cars."
+          ]
+        },
+        {
+          "category": "Mod Updates",
+          "title": "Katers Dillsboro MOW Depot (MOW)",
+          "summary": "Katers Dillsboro MOW Depot changes how the GS-type hopper is made available for purchase.",
+          "date": "2026-12-24",
+          "url": "https://nexusmods.com/railroader/mods/2665",
+          "id": "katers-dillsboro-mow-depot-mow-e55614713c62476e",
+          "creator": "Katertje",
+          "version": "0.6.7",
+          "image": {
+            "url": "https://staticdelivery.nexusmods.com/mods/5982/images/2665/2665-1797461800-1164092381.png",
+            "alt": "Katers Dillsboro MOW Depot (MOW) – mod thumbnail",
+            "credit": "Image via Nexus Mods · Mod by Katertje"
+          },
+          "body": [
+            "Nexus file versions for the latest release day: Katers DillsboroMOW (MAIN): 0.6.7. The creator identifies this mod as intended for the Railroader MoW update. The designation does not establish testing on a specific game patch.",
+            "Nexus changelog summary: Reworked how the GS-type hopper is made purchasable in the game.",
+            "The depot adds a roundhouse, repair tracks and loading areas for maintenance supplies. Its tracks follow game progression and do not appear until Dillsboro Engine Service is built."
+          ]
+        },
+        {
+          "category": "New Mods",
+          "title": "Greenfield Village (MoW)",
+          "summary": "Greenfield Village is a new map listing that recreates the village railway as it appeared around 2019–2020.",
+          "date": "2026-12-24",
+          "url": "https://nexusmods.com/railroader/mods/2667",
+          "id": "greenfield-village-mow-114f88b1f6049fb3",
+          "creator": "JPhollywood",
+          "image": {
+            "url": "https://staticdelivery.nexusmods.com/mods/5982/images/2667/2667-1798030860-689125557.jpg",
+            "alt": "Greenfield Village (MoW) – mod thumbnail",
+            "credit": "Image via Nexus Mods · Mod by JPhollywood"
+          },
+          "body": [
+            "Nexus reports file activity, but no matching public file version is verified. The creator identifies this mod as intended for the Railroader MoW update. The designation does not establish testing on a specific game patch.",
+            "The map includes a rail loop, station stops, an interchange and a roundhouse where delivered parts can be used for repairs. Most roads are in place, but many buildings are missing or represented by placeholders.",
+            "The listing is dated December 24, 2026, but a downloadable file was not verified."
+          ]
+        },
+        {
+          "category": "Mod Updates",
+          "title": "Eastern IA (MOW) (WIP)",
+          "summary": "Eastern IA adds scenery north of CRANDIC and adds Cargill Soybean Processing, according to the current file description.",
+          "date": "2026-12-24",
+          "url": "https://nexusmods.com/railroader/mods/2726",
+          "id": "eastern-ia-mow-wip-fcd1264370870073",
+          "creator": "TheRealEse117",
+          "version": "0.7.1.2",
+          "image": {
+            "url": "https://staticdelivery.nexusmods.com/mods/5982/images/2726/2726-1797798092-2054653095.png",
+            "alt": "Eastern IA (MOW) (WIP) – mod thumbnail",
+            "credit": "Image via Nexus Mods · Mod by TheRealEse117"
+          },
+          "body": [
+            "Nexus file versions for the latest release day: Eastern Iowa (MAIN): 0.7.1.2. The creator identifies this mod as intended for the Railroader MoW update. The designation does not establish testing on a specific game patch.",
+            "The work-in-progress map focuses on freight switching around Cedar Rapids, Iowa, with about 163 miles of track and two Class I interchanges."
+          ]
+        },
+        {
+          "category": "New Mods",
+          "title": "Kootenai Valley Railroad - BETA",
+          "summary": "The Kootenai Valley Railroad beta adds a standalone Company mode map from Bonner’s Ferry to Porthill, Idaho, with connecting logging branches.",
+          "date": "2026-12-24",
+          "url": "https://nexusmods.com/railroader/mods/2741",
+          "id": "kootenai-valley-railroad-beta-75774c2ac9ed6ba8",
+          "creator": "Panhandle Modding Group",
+          "version": "0.1.0",
+          "image": {
+            "url": "https://staticdelivery.nexusmods.com/mods/5982/images/2741/2741-1797988441-935285473.jpg",
+            "alt": "Kootenai Valley Railroad - BETA – mod thumbnail",
+            "credit": "Image via Nexus Mods · Mod by Panhandle Modding Group"
+          },
+          "body": [
+            "Nexus file versions for the latest release day: PMG KVRR Version 0.1.0 BETA (MAIN): 0.1.0.",
+            "Nexus changelog summary: The creator published the map on Nexus Mods.",
+            "The route includes passenger service at Bonner’s Ferry, Ritz, Copeland, and Porthill, as well as working coal and water facilities. Some roads, buildings, waterways, and other scenery are still missing in the beta."
+          ]
+        },
+        {
+          "category": "New Mods",
+          "title": "Breeze's Thomas Valley Grain (MOW)",
+          "summary": "Breeze’s Thomas Valley Grain adds a grain terminal in Thomas Valley for the Maintenance of Way update.",
+          "date": "2026-12-24",
+          "url": "https://nexusmods.com/railroader/mods/2753",
+          "id": "breeze-s-thomas-valley-grain-mow-c7451ca331189ba7",
+          "creator": "Breeze6887",
+          "version": "1",
+          "image": {
+            "url": "https://staticdelivery.nexusmods.com/mods/5982/images/2753/2753-1798080833-399098917.png",
+            "alt": "Breeze's Thomas Valley Grain (MOW) – mod thumbnail",
+            "credit": "Image via Nexus Mods · Mod by Breeze6887"
+          },
+          "body": [
+            "Nexus file versions for the latest release day: ThomasValleyGrain (MAIN): 1. The creator identifies this mod as intended for the Railroader MoW update. The designation does not establish testing on a specific game patch.",
+            "The terminal requires the Standard Catalog of Load IDs (SCOLD)."
+          ]
+        },
+        {
+          "category": "New Mods",
+          "title": "Devil's Pulpwood and Logging (MoW)",
+          "summary": "Devil’s Pulpwood and Logging increases production and loading at Connelly, Walker, Barkers Creek, and Graham County.",
+          "date": "2026-12-24",
+          "url": "https://nexusmods.com/railroader/mods/2755",
+          "id": "devil-s-pulpwood-and-logging-mow-eee1321bbead90d7",
+          "creator": "DevilsReaper31",
+          "version": "1",
+          "image": {
+            "url": "https://staticdelivery.nexusmods.com/mods/5982/images/2755/2755-1798096057-1161804470.jpg",
+            "alt": "Devil's Pulpwood and Logging (MoW) – mod thumbnail",
+            "credit": "Image via Nexus Mods · Mod by DevilsReaper31"
+          },
+          "body": [
+            "Nexus file versions for the latest release day: Pulpandlogging (MAIN): 1. The creator identifies this mod as intended for the Railroader MoW update. The designation does not establish testing on a specific game patch.",
+            "The mod extends existing spurs at Connelly and Walker and adds logs at Barkers Creek. The author lists it for the Maintenance of Way update."
+          ]
+        },
+        {
+          "category": "New Mods",
+          "title": "Griz1231 East Whittier Sugarmill (MOW)",
+          "summary": "This standalone mod adds a sugar mill just east of the East Whittier interchange for the Maintenance of Way update.",
+          "date": "2026-12-24",
+          "url": "https://nexusmods.com/railroader/mods/2758",
+          "id": "griz1231-east-whittier-sugarmill-mow-8de9129768953b8b",
+          "creator": "griz1231a",
+          "version": "1.0.0",
+          "image": {
+            "url": "https://staticdelivery.nexusmods.com/mods/5982/images/2758/2758-1798111088-1488469190.jpg",
+            "alt": "Griz1231 East Whittier Sugarmill (MOW) – mod thumbnail",
+            "credit": "Image via Nexus Mods · Mod by griz1231a"
+          },
+          "body": [
+            "Nexus file versions for the latest release day: Griz1231.East Whittier Sugarmill (MOW) (MAIN): 1.0.0. The creator identifies this mod as intended for the Railroader MoW update. The designation does not establish testing on a specific game patch.",
+            "Nexus changelog summary: First standalone release.",
+            "The mill receives sugar beets and produces sugar, animal feed, and molasses. The author reports testing compatibility with BMR’s Whittier Yard and Rex’s East Whittier Works."
+          ]
+        },
+        {
+          "category": "Mod Updates",
+          "title": "Katers Wilmot Refined (MOW)",
+          "summary": "Katers Wilmot Refined replaces the earlier Wilmot Double Track release with a remake for Railroader’s Maintenance of Way branch.",
+          "date": "2026-12-23",
+          "url": "https://nexusmods.com/railroader/mods/2288",
+          "id": "katers-wilmot-refined-mow-12e73d185054f6c2",
+          "creator": "Katertje",
+          "version": "0.6.0",
+          "image": {
+            "url": "https://staticdelivery.nexusmods.com/mods/5982/images/2288/2288-1794750333-1079431881.png",
+            "alt": "Katers Wilmot Refined (MOW) – mod thumbnail",
+            "credit": "Image via Nexus Mods · Mod by Katertje"
+          },
+          "body": [
+            "Nexus file versions for the latest release day: Katers Wilmot (MAIN): 0.6.0. The creator identifies this mod as intended for the Railroader MoW update. The designation does not establish testing on a specific game patch.",
+            "Nexus changelog summary: The author describes this release as a full remake.",
+            "The mod offers an optional passing track at Wilmot, plus scenery and an extended track at Sley Mica. Its options are managed through Railroader Mod Settings."
+          ]
+        },
+        {
+          "category": "Mod Updates",
+          "title": "Tetz's Running Orders",
+          "summary": "Tetz's Running Orders restores refueling when another mod clears the Auto Engineer's waypoint as the train stops at a loader.",
+          "date": "2026-12-23",
+          "url": "https://nexusmods.com/railroader/mods/2461",
+          "id": "tetz-s-running-orders-82e485eef3401233",
+          "creator": "Tetz95",
+          "version": "3.3.12",
+          "image": {
+            "url": "https://staticdelivery.nexusmods.com/mods/5982/images/2461/2461-1795818153-363781357.png",
+            "alt": "Tetz's Running Orders – mod thumbnail",
+            "credit": "Image via Nexus Mods · Mod by Tetz95"
+          },
+          "body": [
+            "Nexus file versions for the latest release day: Tetz's Running Orders (MAIN): 3.3.12.",
+            "Nexus changelog summary: The mod switches the loader back on if another mod clears the waypoint on arrival, so the locomotive takes on water, coal or diesel without backing away and retrying.",
+            "The mod queues waypoint orders for the Auto Engineer and lets players save those queues as reusable routes. It cannot run alongside PrinceOfPluto's Waypoint Queue."
+          ]
+        },
+        {
+          "category": "New Mods",
+          "title": "1520 mm gauge trucks (MOW)",
+          "summary": "This Maintenance of Way release adds 1520 mm gauge trucks for Soviet and post-Soviet passenger and freight cars.",
+          "date": "2026-12-23",
+          "url": "https://nexusmods.com/railroader/mods/2747",
+          "id": "1520-mm-gauge-trucks-mow-77cdef12c771968a",
+          "creator": "Haine",
+          "version": "0.9.0",
+          "image": {
+            "url": "https://staticdelivery.nexusmods.com/mods/5982/images/2747/2747-1798063451-1839425866.jpg",
+            "alt": "1520 mm gauge trucks (MOW) – mod thumbnail",
+            "credit": "Image via Nexus Mods · Mod by Haine"
+          },
+          "body": [
+            "Nexus file versions for the latest release day: su-trucks.0.9.0 (MAIN): 0.9.0. The creator identifies this mod as intended for the Railroader MoW update. The designation does not establish testing on a specific game patch.",
+            "The pack includes the CNII-1 passenger truck and the CNII-H3 freight truck. The author labels the release for the Maintenance of Way update."
+          ]
+        },
+        {
+          "category": "New Mods",
+          "title": "Katers Sylva Refined (MOW)",
+          "summary": "Katers Sylva Refined adds configurable track, bridge, and scenery options to Sylva for the Maintenance of Way update.",
+          "date": "2026-12-23",
+          "url": "https://nexusmods.com/railroader/mods/2751",
+          "id": "katers-sylva-refined-mow-7bb4eb777902c8da",
+          "creator": "Katertje",
+          "version": "0.6.0",
+          "image": {
+            "url": "https://staticdelivery.nexusmods.com/mods/5982/images/2751/2751-1798065291-1483275759.png",
+            "alt": "Katers Sylva Refined (MOW) – mod thumbnail",
+            "credit": "Image via Nexus Mods · Mod by Katertje"
+          },
+          "body": [
+            "Nexus file versions for the latest release day: Katers Sylva (MAIN): 0.6.0. The creator identifies this mod as intended for the Railroader MoW update. The designation does not establish testing on a specific game patch.",
+            "The options include extending the passenger track for longer trains, adding a water tower, extending the coal and lumber track, replacing the trestle with a steel girder bridge, and adding lights.",
+            "Railroader Mod Settings and RR Editor Tools are required. Katers Girder Bridges and Katers Lights are listed as optional."
+          ]
+        },
+        {
+          "category": "New Mods",
+          "title": "1520mm Boxcar 11-066 (MOW)",
+          "summary": "This Maintenance of Way release adds a wooden-sided model 11-066 boxcar built to 1520 mm gauge standards.",
+          "date": "2026-12-23",
+          "url": "https://nexusmods.com/railroader/mods/2752",
+          "id": "1520mm-boxcar-11-066-mow-4f17b44862d1b566",
+          "creator": "Haine",
+          "version": "0.9.0",
+          "image": {
+            "url": "https://staticdelivery.nexusmods.com/mods/5982/images/2752/2752-1798065253-435746494.jpg",
+            "alt": "1520mm Boxcar 11-066 (MOW) – mod thumbnail",
+            "credit": "Image via Nexus Mods · Mod by Haine"
+          },
+          "body": [
+            "Nexus file versions for the latest release day: Boxcar11-0660.9.0 (MAIN): 0.9.0. The creator identifies this mod as intended for the Railroader MoW update. The designation does not establish testing on a specific game patch.",
+            "The boxcar’s coupler sits at a different height from those on base-game cars. The author says that difference is visual only."
+          ]
+        }
+      ],
+      "order": "newest-first"
+    },
+    {
       "date": "2026-12-23",
       "items": [
         {
