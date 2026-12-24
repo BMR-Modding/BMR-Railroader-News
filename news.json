@@ -5,6 +5,19 @@
       "date": "2026-12-24",
       "items": [
         {
+          "category": "Official Game Updates",
+          "title": "December 2026 Development Update",
+          "summary": "Railroader’s developers plan to release 0.6.4 Experimental very early in 2027 after additional testing and bug fixes. The update is set to add visual seasons and snow, contracts for moving cars between interchanges, and more Map Editor tools.",
+          "date": "2026-12-24",
+          "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463759921",
+          "id": "december-2026-development-update-f1a61e7a7807ff45",
+          "body": [
+            "Version 0.6.3 Experimental had been available for just over a month at the time of the announcement. The team has been reviewing player feedback and bug reports. In 0.6.4, seasons and snow will be visual only and configurable in Company Settings. Players will also be able to set service times separately for each interchange.",
+            "The planned release includes a clearer Track Construction window, a relief map with contour lines and improved icons, and steam locomotive simulation changes that account for boiler output and superheating. The developers also report improvements to Auto Engineer routing and train handling.",
+            "The Map Editor is set to support steel bridges, lakes, oceans, signs, crossing pads, fences, and platforms. The team expects it will take a few more point releases before the editor and maintenance-of-way features are ready for the default branch."
+          ]
+        },
+        {
           "category": "Mod Updates",
           "title": "Tetz's Auto Classification",
           "summary": "Tetz’s Auto Classification fixes an interruption that could stop flat-yard sorting when the locomotive still had queued waypoints.",
