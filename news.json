@@ -6,6 +6,46 @@
       "items": [
         {
           "category": "Mod Updates",
+          "title": "Tetz's Locomotive Traction",
+          "summary": "Tetz's Locomotive Traction adds traction profiles for eight variants from Autism Locomotive Works' ALCo FA-2 family.",
+          "date": "2026-12-25",
+          "url": "https://nexusmods.com/railroader/mods/1862",
+          "id": "tetz-s-locomotive-traction-9318b2cf76435e54",
+          "creator": "Tetz95",
+          "version": "2.22.2",
+          "image": {
+            "url": "https://staticdelivery.nexusmods.com/mods/5982/images/1862/1862-1792541053-876655643.png",
+            "alt": "Tetz's Locomotive Traction – mod thumbnail",
+            "credit": "Image via Nexus Mods · Mod by Tetz95"
+          },
+          "body": [
+            "Nexus file versions for the latest release day: Tetz's Locomotive Traction (MAIN): 2.22.2.",
+            "Nexus changelog summary: Adds eight variants with gearing-specific pull and transition speeds. The FPA-4 and FPB-4 are modeled at 1,800 hp rather than 1,600 hp, with some figures estimated.",
+            "The author used an ALCo operating manual and published data for the FA-2 and FPA-2. Some figures for the FPA-4 and FPB-4 are estimates because the author could not find an FPA-4 manual."
+          ]
+        },
+        {
+          "category": "Mod Updates",
+          "title": "Industrial Asset Collection (MoW)",
+          "summary": "Industrial Asset Collection for Maintenance of Way received an update that rebuilds its models and revises their textures and materials.",
+          "date": "2026-12-25",
+          "url": "https://nexusmods.com/railroader/mods/2173",
+          "id": "industrial-asset-collection-mow-51045f5783dd737c",
+          "creator": "CrisTSW",
+          "version": "1.5",
+          "image": {
+            "url": "https://staticdelivery.nexusmods.com/mods/5982/images/2173/2173-1794354696-1211079849.jpg",
+            "alt": "Industrial Asset Collection (MoW) – mod thumbnail",
+            "credit": "Image via Nexus Mods · Mod by CrisTSW"
+          },
+          "body": [
+            "Nexus file versions for the latest release day: CrisTSW Industrial Assets (MAIN): 1.5. The creator identifies this mod as intended for the Railroader MoW update. The designation does not establish testing on a specific game patch.",
+            "The author says the models were rebuilt by hand, with revised industrial and mechanical details and updated credits and licensing information.",
+            "The collection contains 45 assets for map builders, including industrial buildings, railway structures, and material-handling equipment."
+          ]
+        },
+        {
+          "category": "Mod Updates",
           "title": "Crew Tablet (MOW)",
           "summary": "Crew Tablet updates how players insert and find orders in the Smart Switch List.",
           "date": "2026-12-25",
