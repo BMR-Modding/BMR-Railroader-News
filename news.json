@@ -2,6 +2,470 @@
   "schema_version": 1,
   "editions": [
     {
+      "date": "2026-12-25",
+      "items": [
+        {
+          "category": "Mod Updates",
+          "title": "Crew Tablet (MOW)",
+          "summary": "Crew Tablet updates how players insert and find orders in the Smart Switch List.",
+          "date": "2026-12-25",
+          "url": "https://nexusmods.com/railroader/mods/2454",
+          "id": "crew-tablet-mow-21e84a02a7c75cba",
+          "creator": "caspergmaing",
+          "version": "3.2.0",
+          "image": {
+            "url": "https://staticdelivery.nexusmods.com/mods/5982/images/2454/2454-1797872599-2087680047.png",
+            "alt": "Crew Tablet (MOW) – mod thumbnail",
+            "credit": "Image via Nexus Mods · Mod by caspergmaing"
+          },
+          "body": [
+            "Nexus file versions for the latest release day: Crew Tablet 3.2.0 (MAIN): 3.2.0. The creator identifies this mod as intended for the Railroader MoW update. The designation does not establish testing on a specific game patch.",
+            "Nexus changelog summary: Each order has a toggle that inserts the next order above it and stays synchronized with the game window. The panel opens at the active order or where the list paused, and phones scroll to an order added at the end.",
+            "Crew Tablet gives a paired phone, tablet or second PC a live view of the railroad. It uses Railroader's HTTP server and requires the browser to be on the same local network as the game PC."
+          ]
+        },
+        {
+          "category": "Mod Updates",
+          "title": "Tetz's Running Orders",
+          "summary": "Tetz's Running Orders fixes a case where an Auto Engineer could stop against a car without coupling.",
+          "date": "2026-12-25",
+          "url": "https://nexusmods.com/railroader/mods/2461",
+          "id": "tetz-s-running-orders-9988f07508fb017a",
+          "creator": "Tetz95",
+          "version": "3.3.13",
+          "image": {
+            "url": "https://staticdelivery.nexusmods.com/mods/5982/images/2461/2461-1795818153-363781357.png",
+            "alt": "Tetz's Running Orders – mod thumbnail",
+            "credit": "Image via Nexus Mods · Mod by Tetz95"
+          },
+          "body": [
+            "Nexus file versions for the latest release day: Tetz's Running Orders (MAIN): 3.3.13.",
+            "Nexus changelog summary: The nearest-car approach no longer brakes and tries to reverse when the game switches which end it treats as the front. If the train still stops against the car, it backs off after five seconds and retries once per car. The retry also works for trains already stuck in a save.",
+            "The fix applies to waypoints set to couple to the nearest car. Running Orders lets players queue jobs for the Auto Engineer and save those queues as routes for reuse."
+          ]
+        },
+        {
+          "category": "Mod Updates",
+          "title": "GE P44AC Proposed Locomotive (MOW)",
+          "summary": "The GE P44AC locomotive mod received a file update, but the changes are not documented.",
+          "date": "2026-12-25",
+          "url": "https://nexusmods.com/railroader/mods/2516",
+          "id": "ge-p44ac-proposed-locomotive-mow-7138720379b974cb",
+          "creator": "McKeenMan22",
+          "version": "1.0.30",
+          "image": {
+            "url": "https://staticdelivery.nexusmods.com/mods/5982/images/2516/2516-1796250104-1150966795.jpg",
+            "alt": "GE P44AC Proposed Locomotive (MOW) – mod thumbnail",
+            "credit": "Image via Nexus Mods · Mod by McKeenMan22"
+          },
+          "body": [
+            "Nexus file versions for the latest release day: GE P44AC 1.0.24 MOW (MAIN): 1.0.30. The creator identifies this mod as intended for the Railroader MoW update. The designation does not establish testing on a specific game patch.",
+            "The mod models the proposed but unbuilt GE P44AC as a hybrid locomotive with rechargeable batteries. The author lists Railroader 0.6 as the minimum requirement."
+          ]
+        },
+        {
+          "category": "Mod Updates",
+          "title": "Casper's Running Repairs (MOW)",
+          "summary": "Casper's Running Repairs fixes duplicate crew work and several problems with refueling.",
+          "date": "2026-12-25",
+          "url": "https://nexusmods.com/railroader/mods/2564",
+          "id": "casper-s-running-repairs-mow-5ebb368db0243876",
+          "creator": "caspergmaing",
+          "version": "1.2.1",
+          "image": {
+            "url": "https://staticdelivery.nexusmods.com/mods/5982/images/2564/2564-1797874659-105200287.png",
+            "alt": "Casper's Running Repairs (MOW) – mod thumbnail",
+            "credit": "Image via Nexus Mods · Mod by caspergmaing"
+          },
+          "body": [
+            "Nexus file versions for the latest release day: Casper Running Repairs 1.2.1 (MAIN): 1.2.1. The creator identifies this mod as intended for the Railroader MoW update. The designation does not establish testing on a specific game patch.",
+            "Nexus changelog summary: Only one crew now services a car at a time. Crew refueling no longer overfills a tank being filled manually. Interrupted jobs report what was delivered and that fuel is still needed, and coupled steam engines are refueled through their own tenders.",
+            "The mod uses repair crew cars to service trains away from the shop; overhauls still require a shop. The author lists Railroader 0.6.3 and the game's included Pullman and 40-foot MoW work-car packs as requirements."
+          ]
+        },
+        {
+          "category": "Mod Updates",
+          "title": "Realistic Rail",
+          "summary": "The Realistic Rail beta update lets players choose which track class first requires inspections.",
+          "date": "2026-12-25",
+          "url": "https://nexusmods.com/railroader/mods/2575",
+          "id": "realistic-rail-19b343904b0731de",
+          "creator": "ashenmare",
+          "version": "0.18.2",
+          "image": {
+            "url": "https://staticdelivery.nexusmods.com/mods/5982/images/2575/2575-1796591576-1335493651.jpg",
+            "alt": "Realistic Rail – mod thumbnail",
+            "credit": "Image via Nexus Mods · Mod by ashenmare"
+          },
+          "body": [
+            "Nexus file versions for the latest release day: RealisticRail (MAIN): 0.18.2. The creator identifies this mod as intended for the Railroader MoW update. The designation does not establish testing on a specific game patch.",
+            "Nexus changelog summary: Inspections can start at any class from 4 to 8, and classes 4–6 need only the Inspection Observation Car. Players can set inspection intervals, speeds by class, and penalties for uninspected track. The observation car now costs $9,000. Class 8 curves rated below 60 mph can now be inspected at 3 mph below their limit.",
+            "The mod targets the Maintenance of Way update and requires MoW Work Orders. In multiplayer, every player needs Realistic Rail."
+          ]
+        },
+        {
+          "category": "Mod Updates",
+          "title": "WHITTIER SCRAP AND PARTS (MOW)",
+          "summary": "The Whittier Scrap and Parts update changes how the scrapyard credits recovered engine fuel and records it on scale tickets.",
+          "date": "2026-12-25",
+          "url": "https://nexusmods.com/railroader/mods/2606",
+          "id": "whittier-scrap-and-parts-mow-54d61df51114ad56",
+          "creator": "caspergmaing",
+          "version": "2.1.0",
+          "image": {
+            "url": "https://staticdelivery.nexusmods.com/mods/5982/images/2606/2606-1798055902-1238906506.png",
+            "alt": "WHITTIER SCRAP AND PARTS (MOW) – mod thumbnail",
+            "credit": "Image via Nexus Mods · Mod by caspergmaing"
+          },
+          "body": [
+            "Nexus file versions for the latest release day: Whittier Scrap And Parts 2.1.0 (MAIN): 2.1.0.",
+            "Nexus changelog summary: When fuel storage is nearly full, the yard credits the fuel that fits before cutting up the engine. Fuel drained in two passes appears on one ticket, nearly empty tanks no longer trigger a $0 notice, and ticket dates match the in-game clock.",
+            "The scrap line east of Whittier is accessible without unlocking the Dillsboro and Sylva milestone. The mod targets Railroader 0.6.3 and requires SCOLD with its Aggregate Loads and four asset packs. Every player needs the mod in multiplayer."
+          ]
+        },
+        {
+          "category": "Mod Updates",
+          "title": "Smart Switch List (MOW",
+          "summary": "The Smart Switch List update adds a way to insert orders and an optional setting to start the train when a new order is added.",
+          "date": "2026-12-25",
+          "url": "https://nexusmods.com/railroader/mods/2618",
+          "id": "smart-switch-list-mow-c9ab47496b5849bb",
+          "creator": "caspergmaing",
+          "version": "1.3.0",
+          "image": {
+            "url": "https://staticdelivery.nexusmods.com/mods/5982/images/2618/2618-1797871271-1783201585.png",
+            "alt": "Smart Switch List (MOW – mod thumbnail",
+            "credit": "Image via Nexus Mods · Mod by caspergmaing"
+          },
+          "body": [
+            "Nexus file versions for the latest release day: Smart Switch List 1.3.0 (MAIN): 1.3.0. The creator identifies this mod as intended for the Railroader MoW update. The designation does not establish testing on a specific game patch.",
+            "Nexus changelog summary: A button on each order lets players insert the next order above it instead of appending it. The off-by-default auto-start setting also works on paused or finished lists. The Orders window now opens even if an interchange has collected a car named in a coupling order.",
+            "The mod targets the Maintenance of Way update and is intended for single-player use; multiplayer is untested. It conflicts with Train Orders, Goto, Waypoint Queue, Tetz’s Running Orders, and DPU Radio Control."
+          ]
+        },
+        {
+          "category": "Mod Updates",
+          "title": "Drop-In Settings for Railroader (MOW)",
+          "summary": "The Drop-In Settings update fixes hotkey capture, settings resets, and the handling of text that looks like a date.",
+          "date": "2026-12-25",
+          "url": "https://nexusmods.com/railroader/mods/2687",
+          "id": "drop-in-settings-for-railroader-mow-be3375cb958b8da6",
+          "creator": "caspergmaing",
+          "version": "1.0.3",
+          "image": {
+            "url": "https://staticdelivery.nexusmods.com/mods/5982/images/2687/2687-1797873237-2008634277.png",
+            "alt": "Drop-In Settings for Railroader (MOW) – mod thumbnail",
+            "credit": "Image via Nexus Mods · Mod by caspergmaing"
+          },
+          "body": [
+            "Nexus file versions for the latest release day: Drop In Settings For Railroader 1.0.3 (MAIN): 1.0.3. The creator identifies this mod as intended for the Railroader MoW update. The designation does not establish testing on a specific game patch.",
+            "Nexus changelog summary: Updating or removing a mod during hotkey capture no longer leaves Esc or hotkeys unresponsive. Only the last-clicked hotkey box captures input. Reset All works even if a settings file is locked or a mod has trouble with a value, and date-like text stays as typed.",
+            "The kit targets the Maintenance of Way update and is built into the mods that use it, so players do not need a separate settings download. Participating mods share one settings window."
+          ]
+        },
+        {
+          "category": "New Mods",
+          "title": "Scene Patcher",
+          "summary": "Scene Patcher lets Railroader map makers edit crossings, bridges, buildings, and other objects outside the built-in Map Editor’s controls.",
+          "date": "2026-12-25",
+          "url": "https://nexusmods.com/railroader/mods/2760",
+          "id": "scene-patcher-63401bea17496494",
+          "creator": "CrankyAnt",
+          "version": "1.0.0",
+          "image": {
+            "url": "https://staticdelivery.nexusmods.com/mods/5982/images/2760/2760-1798195891-1272832143.jpg",
+            "alt": "Scene Patcher – mod thumbnail",
+            "credit": "Image via Nexus Mods · Mod by CrankyAnt"
+          },
+          "body": [
+            "Nexus file versions for the latest release day: Scene Patcher (MAIN): 1.0.0.",
+            "Nexus changelog summary: The first release lets creators move, hide, and duplicate objects, attach them to track, customize crossings and their detection, and reconnect objects after track edits. CTC signals are not supported.",
+            "Scene Patcher requires Railroader 0.6.3 or later and can run on its own or alongside RR Editor Tools. Players need it when a map mod uses it, but it makes no map changes on its own."
+          ]
+        },
+        {
+          "category": "New Mods",
+          "title": "MOW REPAIR ENGINES",
+          "summary": "MOW Repair Engines adds three diesel and three steam locomotives outfitted for maintenance trains.",
+          "date": "2026-12-25",
+          "url": "https://nexusmods.com/railroader/mods/2763",
+          "id": "mow-repair-engines-239b62d8a9b281d5",
+          "creator": "caspergmaing",
+          "version": "1.0.0",
+          "image": {
+            "url": "https://staticdelivery.nexusmods.com/mods/5982/images/2763/2763-1798159685-113661840.jpg",
+            "alt": "MOW REPAIR ENGINES – mod thumbnail",
+            "credit": "Image via Nexus Mods · Mod by caspergmaing"
+          },
+          "body": [
+            "Nexus file versions for the latest release day: Mow Repair Engines 1.0.0 (MAIN): 1.0.0.",
+            "The SW1, GP9, and SD7 have increased horsepower, work lights, and four paint schemes each. The three black steam locomotives retain their original performance, and all six engines carry beacons and chevrons.",
+            "The pack requires Railroader 0.6.3 and Rex’s Tool Box for its lighting parts. It was designed to pair with Casper’s Running Repairs but does not require it."
+          ]
+        },
+        {
+          "category": "New Mods",
+          "title": "Speed Limit Unlocked (MOW)",
+          "summary": "Speed Limit Unlocked removes the game’s built-in top-speed restrictions on locomotives and cars, letting trains exceed 85 mph on ordinary track.",
+          "date": "2026-12-25",
+          "url": "https://nexusmods.com/railroader/mods/2766",
+          "id": "speed-limit-unlocked-mow-61f400aa47d15eec",
+          "creator": "McKeenMan22",
+          "version": "1.0.0",
+          "image": {
+            "url": "https://staticdelivery.nexusmods.com/mods/5982/images/2766/2766-1798195268-1107863324.jpg",
+            "alt": "Speed Limit Unlocked (MOW) – mod thumbnail",
+            "credit": "Image via Nexus Mods · Mod by McKeenMan22"
+          },
+          "body": [
+            "Nexus file versions for the latest release day: Speed Limit Unlocked 1.0.0 MOW (MAIN): 1.0.0. The creator identifies this mod as intended for the Railroader MoW update. The designation does not establish testing on a specific game patch.",
+            "Curve-related derailments still apply, worn Class 1 and Class 2 track keeps its lower speed limits, and the Auto Engineer retains its own limits.",
+            "The mod targets the Railroader 0.6 Maintenance of Way update and works with both stock and modded rolling stock. It does not alter saved games."
+          ]
+        },
+        {
+          "category": "Mod Updates",
+          "title": "Foxy's Nantahala Engine Shed and Storage Track",
+          "summary": "Foxy's Nantahala Engine Shed and Storage Track restores coal deliveries by fixing a missing conveyor reference.",
+          "date": "2026-12-24",
+          "url": "https://nexusmods.com/railroader/mods/86",
+          "id": "foxy-s-nantahala-engine-shed-and-storage-track-43c8c47d3e34be4a",
+          "creator": "CaptainFoxy1",
+          "version": "3.0.1",
+          "image": {
+            "url": "https://staticdelivery.nexusmods.com/mods/5982/images/86/86-1796337001-255433680.jpg",
+            "alt": "Foxy's Nantahala Engine Shed and Storage Track – mod thumbnail",
+            "credit": "Image via Nexus Mods · Mod by CaptainFoxy1"
+          },
+          "body": [
+            "Nexus file versions for the latest release day: FoxysNantahalaEngineShedStorage v3.0.1 0.6.x (MAIN): 3.0.1.",
+            "Nexus changelog summary: Restored the missing coal conveyor reference and added a mod description and link.",
+            "The mod adds an engine shed and storage track at Nantahala, giving players a place to stage locomotives for Red Marble Grade."
+          ]
+        },
+        {
+          "category": "Mod Updates",
+          "title": "MoW Keep Unloading",
+          "summary": "MoW Keep Unloading adds optional staging beside existing track and faster unloading controls for work trains.",
+          "date": "2026-12-24",
+          "url": "https://nexusmods.com/railroader/mods/1964",
+          "id": "mow-keep-unloading-d8192a5342cf5647",
+          "creator": "ashenmare",
+          "version": "0.9.2",
+          "image": {
+            "url": "https://staticdelivery.nexusmods.com/mods/5982/images/1964/1964-1793559649-1291606523.png",
+            "alt": "MoW Keep Unloading – mod thumbnail",
+            "credit": "Image via Nexus Mods · Mod by ashenmare"
+          },
+          "body": [
+            "Nexus file versions for the latest release day: MowKeepUnloading (MAIN): 0.9.2. The creator identifies this mod as intended for the Railroader MoW update. The designation does not establish testing on a specific game patch.",
+            "Nexus changelog summary: Stopped crews can stage materials for repairs or upgrades, including rail for weight changes with Realistic Rail. With Work Orders, Stage Only trains can stop automatically and report why nothing can be unloaded. Leftovers can stay or return to a yard. Optional per-car unloading and speeds up to ten times normal are available.",
+            "Repairs and upgrades use staged supplies first. The current release targets Railroader 0.6.3 and later on the experimental branch; multiplayer unloading and leftover handling require the mod on the host."
+          ]
+        },
+        {
+          "category": "Mod Updates",
+          "title": "Tag Loads",
+          "summary": "Tag Loads now shows a worn locomotive’s condition and reduced pulling power on its tag, which stays visible in front of smoke and steam.",
+          "date": "2026-12-24",
+          "url": "https://nexusmods.com/railroader/mods/2002",
+          "id": "tag-loads-f9bf1854e6cd4324",
+          "creator": "ashenmare",
+          "version": "1.3.6",
+          "image": {
+            "url": "https://staticdelivery.nexusmods.com/mods/5982/images/2002/2002-1794076101-1011710123.png",
+            "alt": "Tag Loads – mod thumbnail",
+            "credit": "Image via Nexus Mods · Mod by ashenmare"
+          },
+          "body": [
+            "Nexus file versions for the latest release day: TagLoads (MAIN): 1.3.6.",
+            "Nexus changelog summary: Adds locomotive condition and pulling-power readouts below a configurable threshold, set to 80% by default. Setting it to zero hides the readout. Car tags now render in front of smoke and steam.",
+            "The mod extends Railroader’s car tags with operating details such as loads, speed and crew status. This release targets the experimental branch from Railroader 0.6.3 and requires no other mods."
+          ]
+        },
+        {
+          "category": "Mod Updates",
+          "title": "Work Orders",
+          "summary": "The December 24 Work Orders update adds a staging-only mode and a track highlight for each maintenance crew’s reach.",
+          "date": "2026-12-24",
+          "url": "https://nexusmods.com/railroader/mods/1929",
+          "id": "work-orders-ae805850e257085c",
+          "creator": "ashenmare",
+          "version": "1.15.4",
+          "image": {
+            "url": "https://staticdelivery.nexusmods.com/mods/5982/images/1929/1929-1793406944-570565750.png",
+            "alt": "Work Orders – mod thumbnail",
+            "credit": "Image via Nexus Mods · Mod by ashenmare"
+          },
+          "body": [
+            "Nexus file versions for the latest release day: Work Orders (MAIN): 1.15.4.",
+            "Nexus changelog summary: Adds a staging-only switch for crews using MoW Keep Unloading. Opening a work car’s window highlights its crew’s reach, in white if the car is switched off. The highlight is enabled by default and can be turned off.",
+            "With MoW Keep Unloading, crews can stage materials beside existing track without doing other work, leaving repairs and upgrades for a later work train."
+          ]
+        },
+        {
+          "category": "Mod Updates",
+          "title": "MoW Producer Priority",
+          "summary": "MoW Producer Priority raises the maximum ballast reserve from three to 15 days of production.",
+          "date": "2026-12-24",
+          "url": "https://nexusmods.com/railroader/mods/2042",
+          "id": "mow-producer-priority-1f3bbc3e88821dc6",
+          "creator": "ashenmare",
+          "version": "1.2.1",
+          "image": {
+            "url": "https://staticdelivery.nexusmods.com/mods/5982/images/2042/2042-1793841505-602938830.png",
+            "alt": "MoW Producer Priority – mod thumbnail",
+            "credit": "Image via Nexus Mods · Mod by ashenmare"
+          },
+          "body": [
+            "Nexus file versions for the latest release day: MowProducerPriority (MAIN): 1.2.1.",
+            "Nexus changelog summary: Increased the ballast reserve setting's upper limit from three to 15 days.",
+            "The mod sets aside stock for maintenance cars separately from regular outbound shipments at producers such as the Dillsboro quarry. Every player in a multiplayer session needs a matching copy, and the host's settings govern production."
+          ]
+        },
+        {
+          "category": "Mod Updates",
+          "title": "Live Piles",
+          "summary": "Live Piles now displays staged rails end to end and adds trackside stacks for staged concrete ties.",
+          "date": "2026-12-24",
+          "url": "https://nexusmods.com/railroader/mods/2093",
+          "id": "live-piles-1b3cf8f5ceb0f31e",
+          "creator": "ashenmare",
+          "version": "0.4.3",
+          "image": {
+            "url": "https://staticdelivery.nexusmods.com/mods/5982/images/2093/2093-1794081066-1904860934.png",
+            "alt": "Live Piles – mod thumbnail",
+            "credit": "Image via Nexus Mods · Mod by ashenmare"
+          },
+          "body": [
+            "Nexus file versions for the latest release day: LivePiles (MAIN): 0.4.3.",
+            "Nexus changelog summary: Staged rails now appear end to end, with an option to restore stacked rails. Staged concrete ties now appear in stacks beside the track.",
+            "The trackside displays require MoW Keep Unloading and are drawn only by the host in multiplayer. Live Piles is visual only and does not write pile data to saves or send it to other players."
+          ]
+        },
+        {
+          "category": "Mod Updates",
+          "title": "Realistic Steam and Fuel Use",
+          "summary": "Realistic Steam and Fuel Use adds a steam heater car based on the baggage car.",
+          "date": "2026-12-24",
+          "url": "https://nexusmods.com/railroader/mods/2184",
+          "id": "realistic-steam-and-fuel-use-207202a517f52489",
+          "creator": "ashenmare",
+          "version": "1.12.2",
+          "image": {
+            "url": "https://staticdelivery.nexusmods.com/mods/5982/images/2184/2184-1794718352-1427719684.png",
+            "alt": "Realistic Steam and Fuel Use – mod thumbnail",
+            "credit": "Image via Nexus Mods · Mod by ashenmare"
+          },
+          "body": [
+            "Nexus file versions for the latest release day: RealisticFuelUse (MAIN): 1.12.2.",
+            "Nexus changelog summary: Added a steam heater car adapted from the baggage car.",
+            "The heater car is part of a mod that simulates locomotive steam production, fuel use and passenger steam heat. The author built the release for Railroader 0.6.3 on the Experimental branch, and every multiplayer participant needs the mod."
+          ]
+        },
+        {
+          "category": "Mod Updates",
+          "title": "Switch Machine",
+          "summary": "Switch Machine fixes a routing issue that could give an oncoming train a switch still needed by a train assigned a new waypoint.",
+          "date": "2026-12-24",
+          "url": "https://nexusmods.com/railroader/mods/2294",
+          "id": "switch-machine-8500b1dcefb4bdd6",
+          "creator": "ashenmare",
+          "version": "1.3.7",
+          "image": {
+            "url": "https://staticdelivery.nexusmods.com/mods/5982/images/2294/2294-1794759572-678138799.png",
+            "alt": "Switch Machine – mod thumbnail",
+            "credit": "Image via Nexus Mods · Mod by ashenmare"
+          },
+          "body": [
+            "Nexus file versions for the latest release day: SwitchMachine (MAIN): 1.3.7.",
+            "Nexus changelog summary: A train keeps its existing switch reservation when its new waypoint route still needs that switch.",
+            "Only the host needs the mod in multiplayer. It can return switches to a configured home position after a train clears them, but it leaves CTC switches and switches occupied by rolling stock alone. This release does not support Railroader 0.6.2."
+          ]
+        },
+        {
+          "category": "Mod Updates",
+          "title": "Passenger Classes",
+          "summary": "The Passenger Classes update fixes missing MH Train Lights lamps on first-class cars.",
+          "date": "2026-12-24",
+          "url": "https://nexusmods.com/railroader/mods/2412",
+          "id": "passenger-classes-f07b817625ec7f18",
+          "creator": "ashenmare",
+          "version": "0.6.1",
+          "image": {
+            "url": "https://staticdelivery.nexusmods.com/mods/5982/images/2412/2412-1795487426-923093241.png",
+            "alt": "Passenger Classes – mod thumbnail",
+            "credit": "Image via Nexus Mods · Mod by ashenmare"
+          },
+          "body": [
+            "Nexus file versions for the latest release day: PassengerClasses (MAIN): 0.6.1.",
+            "Nexus changelog summary: First-class cars now receive the lamps supplied by MH Train Lights.",
+            "The mod assigns passenger-car classes that affect boarding and fares. The author lists Railroader 0.6.3 as the target and says every player in a multiplayer session needs the mod."
+          ]
+        },
+        {
+          "category": "Mod Updates",
+          "title": "TVRM Horns and Whistles",
+          "summary": "TVRM Horns and Whistles received a file update, but the changes are not documented.",
+          "date": "2026-12-24",
+          "url": "https://nexusmods.com/railroader/mods/2451",
+          "id": "tvrm-horns-and-whistles-56f997924c6baebf",
+          "creator": "SouthernSteamRailfan4501",
+          "version": "1",
+          "image": {
+            "url": "https://staticdelivery.nexusmods.com/mods/5982/images/2451/2451-1795746373-483214631.jpg",
+            "alt": "TVRM Horns and Whistles – mod thumbnail",
+            "credit": "Image via Nexus Mods · Mod by SouthernSteamRailfan4501"
+          },
+          "body": [
+            "Nexus file versions for the latest release day: TVRM Horns And Whistles (MAIN): 1.",
+            "The pack contains eight locomotive horns and two steam whistles. The author lists Railroader's Maintenance of Way update as the minimum requirement."
+          ]
+        },
+        {
+          "category": "Mod Updates",
+          "title": "The Modern Rust Belt (MOW)",
+          "summary": "The Modern Rust Belt update adds steel items to the mill and moves steel loads to gondolas.",
+          "date": "2026-12-24",
+          "url": "https://nexusmods.com/railroader/mods/2548",
+          "id": "the-modern-rust-belt-mow-5a506a924454f8e4",
+          "creator": "JT",
+          "version": "5",
+          "image": {
+            "url": "https://staticdelivery.nexusmods.com/mods/5982/images/2548/2548-1796444680-945638264.jpg",
+            "alt": "The Modern Rust Belt (MOW) – mod thumbnail",
+            "credit": "Image via Nexus Mods · Mod by JT"
+          },
+          "body": [
+            "Nexus file versions for the latest release day: Modern Rust Belt (MAIN): 5. The creator identifies this mod as intended for the Railroader MoW update. The designation does not establish testing on a specific game patch.",
+            "Nexus changelog summary: The mill now has additional steel items, and steel loads use gondolas.",
+            "The map is designed for modern heavy freight on double track. It requires third-party building and bridge assets."
+          ]
+        },
+        {
+          "category": "Mod Updates",
+          "title": "Per Diem",
+          "summary": "The Per Diem update lets players recall leased cars that still carry cargo and route loaded supply cars to maintenance yards.",
+          "date": "2026-12-24",
+          "url": "https://nexusmods.com/railroader/mods/2712",
+          "id": "per-diem-de62a894aca5ce39",
+          "creator": "ashenmare",
+          "version": "0.1.13",
+          "image": {
+            "url": "https://staticdelivery.nexusmods.com/mods/5982/images/2712/2712-1797653597-1897297392.png",
+            "alt": "Per Diem – mod thumbnail",
+            "credit": "Image via Nexus Mods · Mod by ashenmare"
+          },
+          "body": [
+            "Nexus file versions for the latest release day: PerDiem (MAIN): 0.1.13.",
+            "Nexus changelog summary: Loaded returns can be recalled to a destination or work crew, and maintenance supplies can be sent to a yard for unloading. Cars emptied at a tower, stand, or yard receive a return waybill within one in-game minute. Return buttons and order listings identify loaded cars or their cargo. Daily fees count only midnights spent on the railroad.",
+            "Per Diem leases loaded cars through interchanges. In multiplayer, the host orders and returns the cars, while other players can see them. The author lists Railroader 0.6.3 as the minimum game version."
+          ]
+        }
+      ],
+      "order": "newest-first"
+    },
+    {
       "date": "2026-12-24",
       "items": [
         {
