@@ -2,6 +2,152 @@
   "schema_version": 1,
   "editions": [
     {
+      "date": "2026-12-26",
+      "items": [
+        {
+          "category": "Mod Updates",
+          "title": "Tetz's Locomotive Traction",
+          "summary": "Tetz’s Locomotive Traction adds traction modeling for the Ingalls 4-S and several more diesels, and corrects the GE C39-8’s loaded weight.",
+          "date": "2026-12-26",
+          "url": "https://nexusmods.com/railroader/mods/1862",
+          "id": "tetz-s-locomotive-traction-eb3a2c53b396185b",
+          "creator": "Tetz95",
+          "version": "2.22.3",
+          "image": {
+            "url": "https://staticdelivery.nexusmods.com/mods/5982/images/1862/1862-1792541053-876655643.png",
+            "alt": "Tetz's Locomotive Traction – mod thumbnail",
+            "credit": "Image via Nexus Mods · Mod by Tetz95"
+          },
+          "body": [
+            "Nexus file versions for the latest release day: Tetz's Locomotive Traction (MAIN): 2.22.3.",
+            "Nexus changelog summary: Adds the Ingalls 4-S at 240,000 lb loaded, four Lima-Hamilton switchers, and other diesels from Slightly More Modern Diesel Locomotives. Sets the C39-8 to 389,500 lb loaded. Some LS-1000 and GP10 figures and some electrical transition speeds are estimated.",
+            "The main file targets Railroader 0.6 on Steam’s experimental branch. The mod adjusts how diesel and steam locomotives deliver power and develop traction."
+          ]
+        },
+        {
+          "category": "Mod Updates",
+          "title": "WIP Indiana Northeastern Railroad (MOW)",
+          "summary": "The Indiana Northeastern Railroad map update enables industry contracts in Coldwater.",
+          "date": "2026-12-26",
+          "url": "https://nexusmods.com/railroader/mods/2391",
+          "id": "wip-indiana-northeastern-railroad-mow-20536d0b71b73ff2",
+          "creator": "highhood1987",
+          "version": "3.1",
+          "image": {
+            "url": "https://staticdelivery.nexusmods.com/mods/5982/images/2391/2391-1795361592-1765922158.png",
+            "alt": "WIP Indiana Northeastern Railroad (MOW) – mod thumbnail",
+            "credit": "Image via Nexus Mods · Mod by highhood1987"
+          },
+          "body": [
+            "Nexus file versions for the latest release day: HighHood1987 Indiana Northeastern (MAIN): 3.1. The creator identifies this mod as intended for the Railroader MoW update. The designation does not establish testing on a specific game patch.",
+            "Nexus changelog summary: Enables contracts at Coldwater industries.",
+            "The work-in-progress map covers roughly 100 miles of track, with a Norfolk Southern interchange at Montpelier, Ohio. Passenger service is not yet active."
+          ]
+        },
+        {
+          "category": "Mod Updates",
+          "title": "Crew Tablet (MOW)",
+          "summary": "Crew Tablet now keeps live-map car markers in sync with switch orders and clears them when orders are complete.",
+          "date": "2026-12-26",
+          "url": "https://nexusmods.com/railroader/mods/2454",
+          "id": "crew-tablet-mow-16d9f8328f209a15",
+          "creator": "caspergmaing",
+          "version": "3.2.1",
+          "image": {
+            "url": "https://staticdelivery.nexusmods.com/mods/5982/images/2454/2454-1797872599-2087680047.png",
+            "alt": "Crew Tablet (MOW) – mod thumbnail",
+            "credit": "Image via Nexus Mods · Mod by caspergmaing"
+          },
+          "body": [
+            "Nexus file versions for the latest release day: Crew Tablet 3.2.1 (MAIN): 3.2.1. The creator identifies this mod as intended for the Railroader MoW update. The designation does not establish testing on a specific game patch.",
+            "Nexus changelog summary: Car markers follow order changes and clear on completion. Selected orders use blue for known car positions and amber for uncertain ones. The Orders panel supports Smart Switch List; with Realistic Steam and Fuel Use installed, Crew Tablet adds fire and engine status, a warning for an unlit fire, new Work and Wait orders, and a coach-heating checkbox.",
+            "Crew Tablet shows live railroad information in a browser on a paired phone, tablet, or second computer. The device must be on the same local network as the game PC, and the mod requires Railroader’s HTTP server."
+          ]
+        },
+        {
+          "category": "Mod Updates",
+          "title": "Narrow Gauge",
+          "summary": "The Narrow Gauge update lets narrow cars pass on closely spaced tracks and warns when an older copy of the mod is running.",
+          "date": "2026-12-26",
+          "url": "https://nexusmods.com/railroader/mods/2607",
+          "id": "narrow-gauge-eae9da1bae52e1bb",
+          "creator": "dibujaron",
+          "version": "0.9.8",
+          "image": {
+            "url": "https://staticdelivery.nexusmods.com/mods/5982/images/2607/2607-1796941565-1053558908.png",
+            "alt": "Narrow Gauge – mod thumbnail",
+            "credit": "Image via Nexus Mods · Mod by dibujaron"
+          },
+          "body": [
+            "Nexus file versions for the latest release day: NarrowGauge 0.9.8 (MAIN): 0.9.8.",
+            "Nexus changelog summary: Allows narrow cars to pass on closely spaced tracks, lets equipment authors specify a car’s actual width, and warns when an older copy is running while a newer copy is installed.",
+            "Narrow Gauge lets map builders set track gauges and run fleets matched to them. It requires Railroader 0.6.3 or newer and does not require any other mod."
+          ]
+        },
+        {
+          "category": "Mod Updates",
+          "title": "Smart Switch List (MOW",
+          "summary": "Smart Switch List’s MoW update fixes how maintenance-of-way cars appear in the train preview.",
+          "date": "2026-12-26",
+          "url": "https://nexusmods.com/railroader/mods/2618",
+          "id": "smart-switch-list-mow-326128df000645c8",
+          "creator": "caspergmaing",
+          "version": "1.4.1",
+          "image": {
+            "url": "https://staticdelivery.nexusmods.com/mods/5982/images/2618/2618-1797871271-1783201585.png",
+            "alt": "Smart Switch List (MOW – mod thumbnail",
+            "credit": "Image via Nexus Mods · Mod by caspergmaing"
+          },
+          "body": [
+            "Nexus file versions for the latest release day: Smart Switch List 1.4.1 (MAIN): 1.4.1. The creator identifies this mod as intended for the Railroader MoW update. The designation does not establish testing on a specific game patch.",
+            "Nexus changelog summary: The train preview now depicts maintenance-of-way cars as closed cars rather than flatcars.",
+            "The mod queues orders for each engine and can use waybills to select cars for setout at a town. The author lists it for single-player use and says multiplayer is untested."
+          ]
+        },
+        {
+          "category": "Mod Updates",
+          "title": "Even Better Tags  (MOW)",
+          "summary": "Even Better Tags updates derailment indicators so the striped frame fits the full car tag and the text is easier to read.",
+          "date": "2026-12-26",
+          "url": "https://nexusmods.com/railroader/mods/2674",
+          "id": "even-better-tags-mow-20e10a35f02beb7c",
+          "creator": "caspergmaing",
+          "version": "1.1.2",
+          "image": {
+            "url": "https://staticdelivery.nexusmods.com/mods/5982/images/2674/2674-1797873305-1548048516.png",
+            "alt": "Even Better Tags  (MOW) – mod thumbnail",
+            "credit": "Image via Nexus Mods · Mod by caspergmaing"
+          },
+          "body": [
+            "Nexus file versions for the latest release day: Even Better Tags 1.1.2 (MAIN): 1.1.2.",
+            "Nexus changelog summary: Derailment stripes now span the full tag, the stripes behind the text are dimmer, and the thin outline encloses the entire tag. The notes also mention unspecified stability improvements.",
+            "The mod adds configurable details such as car condition, handbrake status and loading time to the game’s Tab tags. It is intended for single-player use and does not require another mod."
+          ]
+        },
+        {
+          "category": "Mod Updates",
+          "title": "MH Locomotive Hoist",
+          "summary": "MH Locomotive Hoist now opens its control window when players click the hoist structure, not just its jacks.",
+          "date": "2026-12-26",
+          "url": "https://nexusmods.com/railroader/mods/2728",
+          "id": "mh-locomotive-hoist-0eec9eea7409bac1",
+          "creator": "MuerteHorrible",
+          "version": "1.0.4",
+          "image": {
+            "url": "https://staticdelivery.nexusmods.com/mods/5982/images/2728/2728-1797805520-93261120.png",
+            "alt": "MH Locomotive Hoist – mod thumbnail",
+            "credit": "Image via Nexus Mods · Mod by MuerteHorrible"
+          },
+          "body": [
+            "Nexus file versions for the latest release day: MH Locomotive Hoist (MAIN): 1.0.4.",
+            "Nexus changelog summary: Clicking the floor, pit, beams, cabinet, outlets or walls now opens the hoist controls. Clicking a locomotive on the hoist still opens the locomotive’s own window.",
+            "The placeable hoist visually lifts steam locomotives off their driving wheels. It requires MH Hub, and the author lists Railroader 0.6.3 as the minimum game version."
+          ]
+        }
+      ],
+      "order": "newest-first"
+    },
+    {
       "date": "2026-12-25",
       "items": [
         {
