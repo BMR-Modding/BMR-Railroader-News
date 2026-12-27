@@ -17,6 +17,105 @@
         },
         {
           "category": "Mod Updates",
+          "title": "WIP Indiana Northeastern Railroad (MOW)",
+          "summary": "The Indiana Northeastern Railroad update adds diesel stands and sanding stations at four locations and a new industry in Fremont.",
+          "date": "2026-12-27",
+          "url": "https://nexusmods.com/railroader/mods/2391",
+          "id": "wip-indiana-northeastern-railroad-mow-7cd13df2ca0d98a3",
+          "creator": "highhood1987",
+          "version": "3.3",
+          "image": {
+            "url": "https://staticdelivery.nexusmods.com/mods/5982/images/2391/2391-1795361592-1765922158.png",
+            "alt": "WIP Indiana Northeastern Railroad (MOW) – mod thumbnail",
+            "credit": "Image via Nexus Mods · Mod by highhood1987"
+          },
+          "body": [
+            "Nexus file versions for the latest release day: HighHood1987 Indiana Northeastern (MAIN): 3.3. The creator identifies this mod as intended for the Railroader MoW update. The designation does not establish testing on a specific game patch.",
+            "Nexus changelog summary: Adds diesel stands and sanding stations at Montpelier, Hudson, Hillsdale, and Coldwater. Adds a Fremont industry, fixes a Coldwater industry switch, replaces the repair shop building, and adjusts track.",
+            "The work-in-progress map targets the Maintenance of Way branch. Passenger service is not yet active."
+          ]
+        },
+        {
+          "category": "Mod Updates",
+          "title": "Car Storage (MOW)",
+          "summary": "The Car Storage update fixes duplicate deliveries and preserves storage contracts for cars moved to Lost & Found after a map change.",
+          "date": "2026-12-27",
+          "url": "https://nexusmods.com/railroader/mods/2643",
+          "id": "car-storage-mow-ff71626dfc04a2b4",
+          "creator": "imatree",
+          "version": "4",
+          "image": {
+            "url": "https://staticdelivery.nexusmods.com/mods/5982/images/2643/2643-1797127945-2094477388.png",
+            "alt": "Car Storage (MOW) – mod thumbnail",
+            "credit": "Image via Nexus Mods · Mod by imatree"
+          },
+          "body": [
+            "Nexus file versions for the latest release day: Car Storage 0.4.5 (MISCELLANEOUS): 4. The creator identifies this mod as intended for the Railroader MoW update. The designation does not establish testing on a specific game patch.",
+            "Nexus changelog summary: Keeps Lost & Found cars under contract so they earn again once placed. Prevents duplicate deliveries, stops a failed contract from blocking others, and avoids repeating completed work after loading. Preserves unreadable storage records when starting fresh and cancels contracts for cars from removed mods.",
+            "The mod targets the Maintenance of Way branch and adds paid contracts for storing other railroads' cars on spare track. Offers and rates appear in the Company window's Storage tab."
+          ]
+        },
+        {
+          "category": "New Mods",
+          "title": "Years of Service (MOW)",
+          "summary": "Years of Service adds rust, fading paint and weathered wood that reflect the condition of each supported locomotive or car.",
+          "date": "2026-12-27",
+          "url": "https://nexusmods.com/railroader/mods/2790",
+          "id": "years-of-service-mow-b2b58ce992ce4408",
+          "creator": "caspergmaing",
+          "version": "1.0.0",
+          "image": {
+            "url": "https://staticdelivery.nexusmods.com/mods/5982/images/2790/2790-1798396465-1100463693.jpg",
+            "alt": "Years of Service (MOW) – mod thumbnail",
+            "credit": "Image via Nexus Mods · Mod by caspergmaing"
+          },
+          "body": [
+            "Nexus file versions for the latest release day: Years Of Service 1.0.0 (MAIN): 1.0.0; Years Of Service Freight Cars 1.0.0 (OPTIONAL): 1.0.0; Years Of Service Locomotives 1.0.0 (OPTIONAL): 1.0.0; Years Of Service Passenger Cars 1.0.0 (OPTIONAL): 1.0.0. The creator identifies this mod as intended for the Railroader MoW update. The designation does not establish testing on a specific game patch.",
+            "Repairs restore the clean finish, and weathering leaves lettering and numbers intact. The main file needs at least one wear pack: locomotives, freight cars, or passenger cars and cabooses.",
+            "The author reports testing on Railroader 0.6.3 with the base map and no other mods. Multiplayer was not tested."
+          ]
+        },
+        {
+          "category": "New Mods",
+          "title": "Captive Service (MOW)",
+          "summary": "Captive Service lets railroad-owned freight cars run recurring routes between industries or through an interchange, earning the game's captive-service pay.",
+          "date": "2026-12-27",
+          "url": "https://nexusmods.com/railroader/mods/2791",
+          "id": "captive-service-mow-e7746ef1af35d8ea",
+          "creator": "caspergmaing",
+          "version": "1.0.0",
+          "image": {
+            "url": "https://staticdelivery.nexusmods.com/mods/5982/images/2791/2791-1798393236-1779160768.jpg",
+            "alt": "Captive Service (MOW) – mod thumbnail",
+            "credit": "Image via Nexus Mods · Mod by caspergmaing"
+          },
+          "body": [
+            "Nexus file versions for the latest release day: Captive Service 1.0.0 (MAIN): 1.0.0. The creator identifies this mod as intended for the Railroader MoW update. The designation does not establish testing on a specific game patch.",
+            "Loading and unloading destinations are set in each car's Operations tab. Industries order fewer cars from outside the railroad when company cars cover a route, and late deliveries still count against reputation.",
+            "The author reports testing on Railroader 0.6.3 with the base map and no other mods. No other mods are required."
+          ]
+        },
+        {
+          "category": "New Mods",
+          "title": "EMD 6-567A Sound TCT26 (MoW)",
+          "summary": "This sound pack brings EMD 6-567A engine audio to the base-game SW1 on Railroader's MoW branch.",
+          "date": "2026-12-27",
+          "url": "https://nexusmods.com/railroader/mods/2792",
+          "id": "emd-6-567a-sound-tct26-mow-f6ecd8b6fb12ad22",
+          "creator": "tct26",
+          "version": "1",
+          "image": {
+            "url": "https://staticdelivery.nexusmods.com/mods/5982/images/2792/2792-1798394579-2024086920.jpg",
+            "alt": "EMD 6-567A Sound TCT26 (MoW) – mod thumbnail",
+            "credit": "Image via Nexus Mods · Mod by tct26"
+          },
+          "body": [
+            "Nexus file versions for the latest release day: EMD 6-567a (MAIN): 1. The creator identifies this mod as intended for the Railroader MoW update. The designation does not establish testing on a specific game patch.",
+            "The pack adapts existing audio for MoW and requires either Custom Prime Mover Audio or Rex's Tool Box to swap the locomotive's engine sounds."
+          ]
+        },
+        {
+          "category": "Mod Updates",
           "title": "Cobalt Coal And Farming Company",
           "summary": "Cobalt Coal And Farming Company’s MoW update relocates part of the layout beyond Appalachian Hardwoods, adds track, and removes the port company for now.",
           "date": "2026-12-27",
