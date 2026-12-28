@@ -2,6 +2,389 @@
   "schema_version": 1,
   "editions": [
     {
+      "date": "2026-12-28",
+      "items": [
+        {
+          "category": "Mod Updates",
+          "title": "Tetz's Game Fixes",
+          "summary": "Tetz's Game Fixes corrects stock-car classification in its Railroader 0.6 release.",
+          "date": "2026-12-28",
+          "url": "https://nexusmods.com/railroader/mods/1817",
+          "id": "tetz-s-game-fixes-c7d0469f0c3dff05",
+          "creator": "Tetz95",
+          "version": "2.13.3",
+          "image": {
+            "url": "https://staticdelivery.nexusmods.com/mods/5982/images/1817/1817-1791497506-1977659885.png",
+            "alt": "Tetz's Game Fixes – mod thumbnail",
+            "credit": "Image via Nexus Mods · Mod by Tetz95"
+          },
+          "body": [
+            "Nexus file versions for the latest release day: Tetz's Game Fixes (MAIN): 2.13.3.",
+            "Nexus changelog summary: Restricted stock-car classification to actual stock car types so the SWMT yard slug and Realistic Fuel Use steam heater cars are no longer listed as stock cars.",
+            "The main file targets Maintenance of Way. The author distributes the legacy edition separately."
+          ]
+        },
+        {
+          "category": "Mod Updates",
+          "title": "TrainBeast's Custom 3-Chime Whistles and Hooters (MOW)",
+          "summary": "TrainBeast released an update to the MoW whistle pack, but changes are not documented.",
+          "date": "2026-12-28",
+          "url": "https://nexusmods.com/railroader/mods/1902",
+          "id": "trainbeast-s-custom-3-chime-whistles-and-hooters-mow-eb98fff7470aadd5",
+          "creator": "TrainBeast9991",
+          "version": "2.0",
+          "image": {
+            "url": "https://staticdelivery.nexusmods.com/mods/5982/images/1902/1902-1793246432-2147199233.png",
+            "alt": "TrainBeast's Custom 3-Chime Whistles and Hooters (MOW) – mod thumbnail",
+            "credit": "Image via Nexus Mods · Mod by TrainBeast9991"
+          },
+          "body": [
+            "Nexus file versions for the latest release day: TrainBeast's Custom 3 Chime Whistles and Hooters (MAIN): 2.0. The creator identifies this mod as intended for the Railroader MoW update. The designation does not establish testing on a specific game patch.",
+            "The pack contains eight custom sounds, including three-chime whistles and single-chime hooters. The author lists no additional requirements."
+          ]
+        },
+        {
+          "category": "Mod Updates",
+          "title": "Train Rating",
+          "summary": "Train Rating adds an adjustable rail-grip setting for estimating train performance in rain or mist.",
+          "date": "2026-12-28",
+          "url": "https://nexusmods.com/railroader/mods/1981",
+          "id": "train-rating-14b6ddf2ff304b51",
+          "creator": "ashenmare",
+          "version": "1.3.2",
+          "image": {
+            "url": "https://staticdelivery.nexusmods.com/mods/5982/images/1981/1981-1793585253-800363443.png",
+            "alt": "Train Rating – mod thumbnail",
+            "credit": "Image via Nexus Mods · Mod by ashenmare"
+          },
+          "body": [
+            "Nexus file versions for the latest release day: TrainRating (MAIN): 1.3.2.",
+            "Nexus changelog summary: Adds a rail-grip control for wet-weather planning, updates the bundled Harmony library, and lists all loaded mods in the debug log.",
+            "The read-only window charts the route ahead and estimates how fast the selected train can climb and what braking it needs on descents. This release targets Railroader 0.6.3 or later on Steam’s Experimental branch."
+          ]
+        },
+        {
+          "category": "Mod Updates",
+          "title": "Industrial Asset Collection (MoW)",
+          "summary": "Industrial Asset Collection released an update for MoW, but changes from the previous release are not documented.",
+          "date": "2026-12-28",
+          "url": "https://nexusmods.com/railroader/mods/2173",
+          "id": "industrial-asset-collection-mow-d3251c849a961812",
+          "creator": "CrisTSW",
+          "version": "1.7.0",
+          "image": {
+            "url": "https://staticdelivery.nexusmods.com/mods/5982/images/2173/2173-1794354696-1211079849.jpg",
+            "alt": "Industrial Asset Collection (MoW) – mod thumbnail",
+            "credit": "Image via Nexus Mods · Mod by CrisTSW"
+          },
+          "body": [
+            "Nexus file versions for the latest release day: CrisTSW Industrial Assets (MAIN): 1.7.0. The creator identifies this mod as intended for the Railroader MoW update. The designation does not establish testing on a specific game patch.",
+            "The current release inventory lists oilfield pumps, refinery equipment, and modular pipe sections for custom maps. The author lists 45 assets across the full collection."
+          ]
+        },
+        {
+          "category": "Mod Updates",
+          "title": "RealisticBoilerPower",
+          "summary": "RealisticBoilerPower raises the rated output of the B-65 Berkshire and P-48 Pacific by adding a third boiler forcing stage.",
+          "date": "2026-12-28",
+          "url": "https://nexusmods.com/railroader/mods/2235",
+          "id": "realisticboilerpower-106126f71ca0e87f",
+          "creator": "Malaxit06",
+          "version": "3",
+          "image": {
+            "url": "https://staticdelivery.nexusmods.com/mods/5982/images/2235/2235-1794589282-203163189.png",
+            "alt": "RealisticBoilerPower – mod thumbnail",
+            "credit": "Image via Nexus Mods · Mod by Malaxit06"
+          },
+          "body": [
+            "Nexus file versions for the latest release day: RealisticBoilerPower (MAIN): 3.",
+            "Nexus changelog summary: Adds a boiler forcing stage at 60 kg/m²·h for the B-65 Berkshire and P-48 Pacific, increasing their rated power.",
+            "The mod rebalances steam locomotive power and adjusts selected locomotive and tender weights and capacities. The author lists Railroader 0.6.0 as the minimum game version."
+          ]
+        },
+        {
+          "category": "Mod Updates",
+          "title": "MoW Loads on Flats",
+          "summary": "The MoW Loads on Flats update stops the message log from opening at startup when another mod has already priced or modified an affected car or load.",
+          "date": "2026-12-28",
+          "url": "https://nexusmods.com/railroader/mods/2382",
+          "id": "mow-loads-on-flats-caf767f6d58eec8a",
+          "creator": "ashenmare",
+          "version": "1.1.2",
+          "image": {
+            "url": "https://staticdelivery.nexusmods.com/mods/5982/images/2382/2382-1795309792-1174941707.jpg",
+            "alt": "MoW Loads on Flats – mod thumbnail",
+            "credit": "Image via Nexus Mods · Mod by ashenmare"
+          },
+          "body": [
+            "Nexus file versions for the latest release day: FlatLoads (MAIN): 1.1.2.",
+            "Nexus changelog summary: Fixed the message log opening during loading when another mod had already priced or changed one of the affected cars or loads.",
+            "The data-only mod lets flatcars carry ties, rails, bridge timbers and steel beams. It targets Railroader 0.6.3 Experimental, and the author says all multiplayer participants should install it."
+          ]
+        },
+        {
+          "category": "Mod Updates",
+          "title": "(Live Steam Physics) Forney and Coach (MOW)",
+          "summary": "The Forney and Coach pack received a new file for Railroader's Maintenance of Way update, but changes for this release are not documented.",
+          "date": "2026-12-28",
+          "url": "https://nexusmods.com/railroader/mods/2402",
+          "id": "live-steam-physics-forney-and-coach-mow-532ca909d5e7f60b",
+          "creator": "McKeenMan22",
+          "version": "2.1.3",
+          "image": {
+            "url": "https://staticdelivery.nexusmods.com/mods/5982/images/2402/2402-1795422804-98249276.jpg",
+            "alt": "(Live Steam Physics) Forney and Coach (MOW) – mod thumbnail",
+            "credit": "Image via Nexus Mods · Mod by McKeenMan22"
+          },
+          "body": [
+            "Nexus file versions for the latest release day: New York Elevated Forney And Coach Mod 2.1.2 (MAIN): 2.1.3. The creator identifies this mod as intended for the Railroader MoW update. The designation does not establish testing on a specific game patch.",
+            "The pack pairs a Forney tank locomotive with a matching passenger coach and simulates boiler water, steam and firing. The author specifies the Maintenance of Way update as a requirement."
+          ]
+        },
+        {
+          "category": "Mod Updates",
+          "title": "Cody's Customizer (MOW)",
+          "summary": "The Cody's Customizer update adds texture rotation for platforms, walls and surface areas in Railroader's map editor.",
+          "date": "2026-12-28",
+          "url": "https://nexusmods.com/railroader/mods/2438",
+          "id": "cody-s-customizer-mow-c3869868ba4497fd",
+          "creator": "Train_Cody",
+          "version": "1.0.5",
+          "image": {
+            "url": "https://staticdelivery.nexusmods.com/mods/5982/images/2438/2438-1795679552-2124465756.png",
+            "alt": "Cody's Customizer (MOW) – mod thumbnail",
+            "credit": "Image via Nexus Mods · Mod by Train_Cody"
+          },
+          "body": [
+            "Nexus file versions for the latest release day: Cody's Customizer (MAIN): 1.0.5. The creator identifies this mod as intended for the Railroader MoW update. The designation does not establish testing on a specific game patch.",
+            "Nexus changelog summary: Added texture rotation for platforms, walls and surface areas, revised textures to better match base-game materials, and included unspecified fixes.",
+            "The Maintenance of Way edition extends the native editor with controls for roads, tracks, terrain and other map features. Players need the mod to use maps made with its tools."
+          ]
+        },
+        {
+          "category": "Mod Updates",
+          "title": "Crew Tablet (MOW)",
+          "summary": "The Crew Tablet update redesigns its opening screen to highlight Years of Service.",
+          "date": "2026-12-28",
+          "url": "https://nexusmods.com/railroader/mods/2454",
+          "id": "crew-tablet-mow-69266102af1076e3",
+          "creator": "caspergmaing",
+          "version": "3.3.1",
+          "image": {
+            "url": "https://staticdelivery.nexusmods.com/mods/5982/images/2454/2454-1797872599-2087680047.png",
+            "alt": "Crew Tablet (MOW) – mod thumbnail",
+            "credit": "Image via Nexus Mods · Mod by caspergmaing"
+          },
+          "body": [
+            "Nexus file versions for the latest release day: Crew Tablet 3.3.1 (MAIN): 3.3.1. The creator identifies this mod as intended for the Railroader MoW update. The designation does not establish testing on a specific game patch.",
+            "Nexus changelog summary: Redesigned the opening screen to feature Years of Service alongside Smart Switch List, Captive Service and Whittier Scrap & Parts, with a link to the creator's video channel. Added Years of Service and Captive Service to the mod directory.",
+            "Crew Tablet shows live railroad information in a browser on a paired device on the same local network. The Maintenance of Way edition requires the game's HTTP server and DLL mod support."
+          ]
+        },
+        {
+          "category": "Mod Updates",
+          "title": "Quarry Blasting",
+          "summary": "The Quarry Blasting update fixes an issue that left the Dillsboro quarry empty on custom maps.",
+          "date": "2026-12-28",
+          "url": "https://nexusmods.com/railroader/mods/2326",
+          "id": "quarry-blasting-a007ed0207e1c0af",
+          "creator": "ashenmare",
+          "version": "0.2.5",
+          "image": {
+            "url": "https://staticdelivery.nexusmods.com/mods/5982/images/2326/2326-1794885122-244500808.png",
+            "alt": "Quarry Blasting – mod thumbnail",
+            "credit": "Image via Nexus Mods · Mod by ashenmare"
+          },
+          "body": [
+            "Nexus file versions for the latest release day: QuarryBlasting (MAIN): 0.2.5.",
+            "Nexus changelog summary: Fixed the empty Dillsboro quarry on custom maps, updated the bundled Harmony library, and made the debug log list all loaded mods.",
+            "The mod lets players haul explosives to Rock Products to boost ballast production. If MoW Producer Priority’s ballast reserve is enabled, blasting replenishes that reserve instead."
+          ]
+        },
+        {
+          "category": "Mod Updates",
+          "title": "MH Lights",
+          "summary": "The MH Lights update adds per-fixture lamp types and moves chimney and engine smoke into the separate MH Smoke mod.",
+          "date": "2026-12-28",
+          "url": "https://nexusmods.com/railroader/mods/2476",
+          "id": "mh-lights-50a7aef250c972b7",
+          "creator": "MuerteHorrible",
+          "version": "2.7.0",
+          "image": {
+            "url": "https://staticdelivery.nexusmods.com/mods/5982/images/2476/2476-1795914564-895505534.png",
+            "alt": "MH Lights – mod thumbnail",
+            "credit": "Image via Nexus Mods · Mod by MuerteHorrible"
+          },
+          "body": [
+            "Nexus file versions for the latest release day: MH Lights (MAIN): 2.7.0.",
+            "Nexus changelog summary: Adds per-light bulb choices, fixture design controls for the 1950s add-on and an option to show alignment guides only during placement. The host now controls lighting schedules, bad-weather options and metal color in multiplayer. Chimney and engine smoke move to MH Smoke; small-station stoves still glow.",
+            "Fixtures can use their original color or take on the warm glow of filament, the bluish white of mercury or the amber of sodium. The optional 1950s add-on lets players mix standard and period fixture designs."
+          ]
+        },
+        {
+          "category": "Mod Updates",
+          "title": "Smart Switch List (MOW",
+          "summary": "Smart Switch List updates its locomotive order queues for the Maintenance of Way branch with track previews for more order types.",
+          "date": "2026-12-28",
+          "url": "https://nexusmods.com/railroader/mods/2618",
+          "id": "smart-switch-list-mow-0b8cc3e4dfb52d91",
+          "creator": "caspergmaing",
+          "version": "2.0.0",
+          "image": {
+            "url": "https://staticdelivery.nexusmods.com/mods/5982/images/2618/2618-1797871573-1651615494.png",
+            "alt": "Smart Switch List (MOW – mod thumbnail",
+            "credit": "Image via Nexus Mods · Mod by caspergmaing"
+          },
+          "body": [
+            "Nexus file versions for the latest release day: Smart Switch List 2.0.0 (MAIN): 2.0.0. The creator identifies this mod as intended for the Railroader MoW update. The designation does not establish testing on a specific game patch.",
+            "Nexus changelog summary: Order lists pause and identify a car blocking the next move after a setout. Simultaneous multiplayer control actions and list edits are both preserved. Hovering over a station stop, refueling or turntable order previews where the train will stand and shows cars left by earlier orders.",
+            "The preview places the train on the track where the selected order will leave it. Earlier setouts remain visible, so operators can see which cars will still be on the track."
+          ]
+        },
+        {
+          "category": "Mod Updates",
+          "title": "BZ Regional weather (MOW)",
+          "summary": "The BZ Regional Weather update adds more varied clouds, darker skies as storms approach and rain that follows local wind.",
+          "date": "2026-12-28",
+          "url": "https://nexusmods.com/railroader/mods/2650",
+          "id": "bz-regional-weather-mow-a621e9381daae2a2",
+          "creator": "bzzero",
+          "version": "0.7.0",
+          "image": {
+            "url": "https://staticdelivery.nexusmods.com/mods/5982/images/2650/2650-1798488932-142311160.jpg",
+            "alt": "BZ Regional weather (MOW) – mod thumbnail",
+            "credit": "Image via Nexus Mods · Mod by bzzero"
+          },
+          "body": [
+            "Nexus file versions for the latest release day: BZ Regional Weather 0.7.0 (MAIN): 0.7.0. The creator identifies this mod as intended for the Railroader MoW update. The designation does not establish testing on a specific game patch.",
+            "Nexus changelog summary: Fair-weather clouds gain more varied shapes and shading. Approaching fronts bring lower clouds, distant rain and gradual changes in daylight. The update smooths the transition from sunset to moonlight, refines lightning on low clouds and makes rain respond to gusts. Cloud and rain options start enabled and can be toggled separately.",
+            "Rain angle follows the local wind and gusts independently of how fast a weather front crosses the map. The enhanced cloud effects require automatic weather and a graphics preset that displays volumetric clouds."
+          ]
+        },
+        {
+          "category": "Mod Updates",
+          "title": "Dillsboro-Sylva Industrial Park",
+          "summary": "The Dillsboro-Sylva Industrial Park update removes unset speed-limit entries from its track data.",
+          "date": "2026-12-28",
+          "url": "https://nexusmods.com/railroader/mods/2673",
+          "id": "dillsboro-sylva-industrial-park-2871135f6e9cb5d0",
+          "creator": "AlaskanEnforcer",
+          "version": "0.4",
+          "image": {
+            "url": "https://staticdelivery.nexusmods.com/mods/5982/images/2673/2673-1797310936-104056437.png",
+            "alt": "Dillsboro-Sylva Industrial Park – mod thumbnail",
+            "credit": "Image via Nexus Mods · Mod by AlaskanEnforcer"
+          },
+          "body": [
+            "Nexus file versions for the latest release day: Dillsboro-Sylva Industrial Park (MAIN): 0.4.",
+            "Nexus changelog summary: Removes null speed-limit definitions from track segments in the map file.",
+            "The map adds a fictional rail-served bottling plant, feed mill and fertilizer company near Dillsboro. It requires the experimental Railroader 0.6.3 Maintenance of Way branch."
+          ]
+        },
+        {
+          "category": "Mod Updates",
+          "title": "Real World Map Builder",
+          "summary": "Real World Map Builder improves road layout, high bridges, and whole-map checks in Railroader’s map editor.",
+          "date": "2026-12-28",
+          "url": "https://nexusmods.com/railroader/mods/2733",
+          "id": "real-world-map-builder-d763e72b97d74162",
+          "creator": "Mayalynn05",
+          "version": "1.1.1",
+          "image": {
+            "url": "https://staticdelivery.nexusmods.com/mods/5982/images/2733/2733-1797816488-300938080.png",
+            "alt": "Real World Map Builder – mod thumbnail",
+            "credit": "Image via Nexus Mods · Mod by Mayalynn05"
+          },
+          "body": [
+            "Nexus file versions for the latest release day: RealWorldMapBuilder 1.1.1 (MAIN): 1.1.1.",
+            "Nexus changelog summary: Road and water width comparisons have a dedicated button. Whole-map checks now stop once the scan is complete, and users can see how many locations they ignored and choose whether to keep or clear that list. Wooden sections of high bridges extend to roads or water edges, with more evenly graded terrain beneath them.",
+            "The tool uses OpenStreetMap data to lay tracks, roads, and waterways on custom maps. It requires Railroader 0.6.3, a custom map with downloaded terrain, and an internet connection while building."
+          ]
+        },
+        {
+          "category": "New Mods",
+          "title": "PLW LBSCR E2 MOW Edition",
+          "summary": "PLW LBSCR E2 MOW Edition adds the London, Brighton & South Coast Railway’s Class E2 steam locomotive to Railroader’s Maintenance of Way branch.",
+          "date": "2026-12-28",
+          "url": "https://nexusmods.com/railroader/mods/2793",
+          "id": "plw-lbscr-e2-mow-edition-f78c8f4b510b0bdf",
+          "creator": "Pancakes4Mayor",
+          "version": "V1.0",
+          "image": {
+            "url": "https://staticdelivery.nexusmods.com/mods/5982/images/2793/2793-1798468231-123850820.png",
+            "alt": "PLW LBSCR E2 MOW Edition – mod thumbnail",
+            "credit": "Image via Nexus Mods · Mod by Pancakes4Mayor"
+          },
+          "body": [
+            "Nexus file versions for the latest release day: PLW LBSCR E2 (MAIN): V1.0. The creator identifies this mod as intended for the Railroader MoW update. The designation does not establish testing on a specific game patch.",
+            "The release includes both short-tank and extended-tank variants, with 11 preset liveries and 41 individually colorable components.",
+            "The model has configurable lamps and Southern-style discs, plus an animated smokebox door, cab doors, windows, and tank caps."
+          ]
+        },
+        {
+          "category": "New Mods",
+          "title": "MH Smoke",
+          "summary": "MH Smoke makes the chimney and engine smoke effects from MH Lights available as a standalone mod for Railroader.",
+          "date": "2026-12-28",
+          "url": "https://nexusmods.com/railroader/mods/2794",
+          "id": "mh-smoke-f7aa1654c6ac540e",
+          "creator": "MuerteHorrible",
+          "version": "1.2.0",
+          "image": {
+            "url": "https://staticdelivery.nexusmods.com/mods/5982/images/2794/2794-1798422982-1878518868.png",
+            "alt": "MH Smoke – mod thumbnail",
+            "credit": "Image via Nexus Mods · Mod by MuerteHorrible"
+          },
+          "body": [
+            "Nexus file versions for the latest release day: MH Smoke (MAIN): 1.2.0.",
+            "Nexus changelog summary: Engine smoke now scales with the engine and stack, and rolling clouds can appear on up to four engines at once. The release adds optional sparks, cinders and smoke shadows, plus sliders for smoke distance, detail, amount and the number of active chimneys. Heat haze now uses a slider and retains the previous setting.",
+            "Chimney smoke follows building schedules, while engine smoke drifts with the in-game wind. Chimney smoke is enabled by default; most other effects are opt-in."
+          ]
+        },
+        {
+          "category": "New Mods",
+          "title": "Better Roster",
+          "summary": "Better Roster adds custom and automatic tabs to Railroader’s Engine Roster.",
+          "date": "2026-12-28",
+          "url": "https://nexusmods.com/railroader/mods/2796",
+          "id": "better-roster-3f962d75367c72d5",
+          "creator": "ashenmare",
+          "version": "0.2.2",
+          "image": {
+            "url": "https://staticdelivery.nexusmods.com/mods/5982/images/2796/2796-1798439892-694262282.jpg",
+            "alt": "Better Roster – mod thumbnail",
+            "credit": "Image via Nexus Mods · Mod by ashenmare"
+          },
+          "body": [
+            "Nexus file versions for the latest release day: BetterRoster (MAIN): 0.2.2.",
+            "Players can assign an engine to multiple custom tabs and reorder both tabs and engines. Automatic tabs can flag low fuel or water, poor condition, prolonged stops, and engines held by signals or other trains.",
+            "The release is a DLL mod, and the author specifies Railroader 0.6.3 or newer."
+          ]
+        },
+        {
+          "category": "Mod Updates",
+          "title": "Katers Dillsboro MOW Depot (MOW)",
+          "summary": "The Katers Dillsboro MOW Depot update restores default speeds on affected mainline sections and smooths a small bump in the track.",
+          "date": "2026-12-27",
+          "url": "https://nexusmods.com/railroader/mods/2665",
+          "id": "katers-dillsboro-mow-depot-mow-14b7d29eea29a038",
+          "creator": "Katertje",
+          "version": "0.6.8",
+          "image": {
+            "url": "https://staticdelivery.nexusmods.com/mods/5982/images/2665/2665-1797461800-1164092381.png",
+            "alt": "Katers Dillsboro MOW Depot (MOW) – mod thumbnail",
+            "credit": "Image via Nexus Mods · Mod by Katertje"
+          },
+          "body": [
+            "Nexus file versions for the latest release day: Katers DillsboroMOW (MAIN): 0.6.8. The creator identifies this mod as intended for the Railroader MoW update. The designation does not establish testing on a specific game patch.",
+            "Nexus changelog summary: Restores the default speed on mainline sections that had been set to 25 mph and removes a small bump in the track.",
+            "The depot follows the game's progression: Dillsboro Engine Service must be built before the mod's rails appear. Cranes and the number of lights are configurable."
+          ]
+        }
+      ],
+      "order": "newest-first"
+    },
+    {
       "date": "2026-12-27",
       "items": [
         {
