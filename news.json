@@ -2,6 +2,91 @@
   "schema_version": 1,
   "editions": [
     {
+      "date": "2026-12-29",
+      "items": [
+        {
+          "category": "Mod Updates",
+          "title": "Realistic Steam and Fuel Use",
+          "summary": "The Realistic Steam and Fuel Use update revises compound Mallet operation and moves booster fitting and removal to overhaul-capable repair tracks.",
+          "date": "2026-12-29",
+          "url": "https://nexusmods.com/railroader/mods/2184",
+          "id": "realistic-steam-and-fuel-use-3732b7502353a8bf",
+          "creator": "ashenmare",
+          "version": "1.13.4",
+          "image": {
+            "url": "https://staticdelivery.nexusmods.com/mods/5982/images/2184/2184-1794718352-1427719684.png",
+            "alt": "Realistic Steam and Fuel Use – mod thumbnail",
+            "credit": "Image via Nexus Mods · Mod by ashenmare"
+          },
+          "body": [
+            "Nexus file versions for the latest release day: RealisticFuelUse (MAIN): 1.13.4.",
+            "Nexus changelog summary: Compound Mallets split pull by driver weight, the Virginian AE starts in simple mode, and isolated slipping is corrected. Boosters are fitted or removed via the overhaul track’s context menu. Logs now record brake air and loaded mods. The release also fixes a startup log popup and refreshes open vehicle windows after fuel conversions.",
+            "The author built the mod for Railroader 0.6.3 on Steam’s Experimental branch. Every player in a multiplayer session needs the mod."
+          ]
+        },
+        {
+          "category": "Mod Updates",
+          "title": "Chehalis Western Railroad",
+          "summary": "Chehalis Western Railroad received a file update for Railroader 0.6.3, but the changes are not documented.",
+          "date": "2026-12-29",
+          "url": "https://nexusmods.com/railroader/mods/2547",
+          "id": "chehalis-western-railroad-721bf1f52477d5c9",
+          "creator": "Glacierpark19",
+          "version": "1.2.0",
+          "image": {
+            "url": "https://staticdelivery.nexusmods.com/mods/5982/images/2547/2547-1796443448-436374139.jpg",
+            "alt": "Chehalis Western Railroad – mod thumbnail",
+            "credit": "Image via Nexus Mods · Mod by Glacierpark19"
+          },
+          "body": [
+            "Nexus file versions for the latest release day: Chehalis Western Railroad (MAIN): 1.2.0.",
+            "The map recreates the route from Tacoma to Chehalis and the branch from Chehalis to Raymond. It requires RR Editor Tools and Real World Map Builder."
+          ]
+        },
+        {
+          "category": "Mod Updates",
+          "title": "Bushnell Distributors (MOW)",
+          "summary": "The Bushnell Distributors update for Railroader’s Maintenance of Way branch lets players choose which depots are active.",
+          "date": "2026-12-29",
+          "url": "https://nexusmods.com/railroader/mods/2621",
+          "id": "bushnell-distributors-mow-aa2bdf73931402db",
+          "creator": "Ribird",
+          "version": "1.1.0",
+          "image": {
+            "url": "https://staticdelivery.nexusmods.com/mods/5982/images/2621/2621-1798499331-35765593.png",
+            "alt": "Bushnell Distributors (MOW) – mod thumbnail",
+            "credit": "Image via Nexus Mods · Mod by Ribird"
+          },
+          "body": [
+            "Nexus file versions for the latest release day: Bushnell Distributors (MAIN): 1.1.0. The creator identifies this mod as intended for the Railroader MoW update. The designation does not establish testing on a specific game patch.",
+            "Nexus changelog summary: Railroader Mod Settings is now required and controls which depots are active. The update revises the Whittier depot track layout and adds an alternate site for the Sylva depot.",
+            "Bushnell Distributors adds refrigerated freight operations at six locations on the base-game map and uses Aspen’s Private Owner Reefers."
+          ]
+        },
+        {
+          "category": "Mod Updates",
+          "title": "Photons Go Brrr (Lighting Overhaul)",
+          "summary": "Photons Go Brrr updates clear and cloudy skies, time-of-day lighting, and ballast rendering on Railroader’s experimental branch.",
+          "date": "2026-12-28",
+          "url": "https://nexusmods.com/railroader/mods/1986",
+          "id": "photons-go-brrr-lighting-overhaul-150c101272918701",
+          "creator": "thatbritishpilot",
+          "version": "1.4.0",
+          "image": {
+            "url": "https://staticdelivery.nexusmods.com/mods/5982/images/1986/1986-1798496085-347177819.jpg",
+            "alt": "Photons Go Brrr (Lighting Overhaul) – mod thumbnail",
+            "credit": "Image via Nexus Mods · Mod by thatbritishpilot"
+          },
+          "body": [
+            "Nexus file versions for the latest release day: Photons Go Brrr Lighting Overhaul (MAIN): 1.4.0.",
+            "Nexus changelog summary: Adds a clear-day blue sky option in the F4 panel, softens morning and evening lighting, brightens midday, and improves cloudy conditions and 3D ballast rendering.",
+            "The overhaul changes lighting across Railroader maps through filmic tonemapping, scene-based exposure, and physically based sun and sky rendering."
+          ]
+        }
+      ],
+      "order": "newest-first"
+    },
+    {
       "date": "2026-12-28",
       "items": [
         {
