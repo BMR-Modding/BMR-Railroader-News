@@ -6,6 +6,306 @@
       "items": [
         {
           "category": "Mod Updates",
+          "title": "Tetz's Locomotive Traction",
+          "summary": "Tetz’s Locomotive Traction for Railroader 0.6 adds a Westinghouse wiring option, updates starting-pull controls, and revises BB75 boxcab power.",
+          "date": "2026-12-29",
+          "url": "https://nexusmods.com/railroader/mods/1862",
+          "id": "tetz-s-locomotive-traction-7ed0a39ace94e83d",
+          "creator": "Tetz95",
+          "version": "2.23.1",
+          "image": {
+            "url": "https://staticdelivery.nexusmods.com/mods/5982/images/1862/1862-1792541053-876655643.png",
+            "alt": "Tetz's Locomotive Traction – mod thumbnail",
+            "credit": "Image via Nexus Mods · Mod by Tetz95"
+          },
+          "body": [
+            "Nexus file versions for the latest release day: Tetz's Locomotive Traction (MAIN): 2.23.1.",
+            "Nexus changelog summary: Adds a parallel wiring option for four Westinghouse 370 motors and lets locomotive authors set motor-limited starting pull. Restores the BB75’s specified 75 hp, leaving its starting pull unchanged and halving its pull once moving.",
+            "The new wiring option models a single transition at about 55 mph with 100 mph gearing. The author lists no other locomotive changes in this release."
+          ]
+        },
+        {
+          "category": "Mod Updates",
+          "title": "Photons Go Brrr (Lighting Overhaul)",
+          "summary": "The Photons Go Brrr lighting overhaul restores long-distance shadows cast by hills and trees.",
+          "date": "2026-12-29",
+          "url": "https://nexusmods.com/railroader/mods/1986",
+          "id": "photons-go-brrr-lighting-overhaul-d1a5715107f2ef35",
+          "creator": "thatbritishpilot",
+          "version": "1.4.1",
+          "image": {
+            "url": "https://staticdelivery.nexusmods.com/mods/5982/images/1986/1986-1798496085-347177819.jpg",
+            "alt": "Photons Go Brrr (Lighting Overhaul) – mod thumbnail",
+            "credit": "Image via Nexus Mods · Mod by thatbritishpilot"
+          },
+          "body": [
+            "Nexus file versions for the latest release day: Photons Go Brrr Lighting Overhaul (MAIN): 1.4.1.",
+            "Nexus changelog summary: Restores distant shadows from hills and trees.",
+            "The overhaul changes Railroader's lighting across maps, including tone mapping, automatic exposure, and sun and sky rendering. The author lists Railroader 0.6 on Steam's Experimental branch as the minimum requirement."
+          ]
+        },
+        {
+          "category": "Mod Updates",
+          "title": "(MOW) Pittsburgh Huntington and Southern - Huntington Division",
+          "summary": "The Huntington Division update extends the fictional railroad's main line to St. Albans, West Virginia, and adds a branch line.",
+          "date": "2026-12-29",
+          "url": "https://nexusmods.com/railroader/mods/2065",
+          "id": "mow-pittsburgh-huntington-and-southern-huntington-division-2a7708373a52bfe0",
+          "creator": "garfunkle1111",
+          "version": "1.6",
+          "image": {
+            "url": "https://staticdelivery.nexusmods.com/mods/5982/images/2065/2065-1793996630-1350848887.png",
+            "alt": "(MOW) Pittsburgh Huntington and Southern - Huntington Division – mod thumbnail",
+            "credit": "Image via Nexus Mods · Mod by garfunkle1111"
+          },
+          "body": [
+            "Nexus file versions for the latest release day: PHS Huntington Division (MAIN): 1.6; Phs Nongreencoastmap (OPTIONAL): 1.6. The creator identifies this mod as intended for the Railroader MoW update. The designation does not establish testing on a specific game patch.",
+            "Nexus changelog summary: Extends the main line to St. Albans, revises Hurricane's track layout, adds industries in Culloden and a new branch line, and adjusts populations at most stations.",
+            "The map includes a working coal mine, a sawmill, and a logging camp. The author labels it for Railroader's Maintenance of Way update."
+          ]
+        },
+        {
+          "category": "Mod Updates",
+          "title": "Tetz's Running Orders",
+          "summary": "Tetz’s Running Orders can now start saved locomotive routes at a scheduled time, either once or daily.",
+          "date": "2026-12-29",
+          "url": "https://nexusmods.com/railroader/mods/2461",
+          "id": "tetz-s-running-orders-f3d7d9dc13336d02",
+          "creator": "Tetz95",
+          "version": "3.5.0",
+          "image": {
+            "url": "https://staticdelivery.nexusmods.com/mods/5982/images/2461/2461-1795818153-363781357.png",
+            "alt": "Tetz's Running Orders – mod thumbnail",
+            "credit": "Image via Nexus Mods · Mod by Tetz95"
+          },
+          "body": [
+            "Nexus file versions for the latest release day: Tetz's Running Orders (MAIN): 3.5.0.",
+            "Nexus changelog summary: Adds one-time and daily starts that can assign a timetable symbol and run a route up to 10 times. Starts wait up to two hours for a locomotive in Waypoint mode with an empty queue. Waypoint orders can now increment train numbers, and symbol changes immediately refresh passenger destinations when Auto Dest is on.",
+            "A scheduled start does not take control of a locomotive that is busy or being driven manually. If the locomotive does not become available within two hours of the scheduled time, the mod skips that start and reports why."
+          ]
+        },
+        {
+          "category": "Mod Updates",
+          "title": "Long Hood Forward",
+          "summary": "Long Hood Forward now includes Harmony and no longer relies on another mod to supply it.",
+          "date": "2026-12-29",
+          "url": "https://nexusmods.com/railroader/mods/2485",
+          "id": "long-hood-forward-00e432e774e66fce",
+          "creator": "dibujaron",
+          "version": "0.1.1",
+          "image": {
+            "url": "https://staticdelivery.nexusmods.com/mods/5982/images/2485/2485-1795967529-1339193266.png",
+            "alt": "Long Hood Forward – mod thumbnail",
+            "credit": "Image via Nexus Mods · Mod by dibujaron"
+          },
+          "body": [
+            "Nexus file versions for the latest release day: LongHoodForward 0.1.1 (MAIN): 0.1.1.",
+            "Nexus changelog summary: Bundles Harmony so the mod can load without another mod providing it.",
+            "The mod lets players designate a diesel's long hood as the front for Auto Engineer waypoints without changing the cab controls. It requires Railroader 0.6.3 or later, and every player in a multiplayer session needs it installed."
+          ]
+        },
+        {
+          "category": "Mod Updates",
+          "title": "Nyinxie's Crew Overhaul",
+          "summary": "Nyinxie's Crew Overhaul now sends passenger services that start below their refueling threshold to replenish supplies before beginning their routes.",
+          "date": "2026-12-29",
+          "url": "https://nexusmods.com/railroader/mods/2494",
+          "id": "nyinxie-s-crew-overhaul-8a5977952f051fcc",
+          "creator": "NyinxDeLune",
+          "version": "0.68.32",
+          "image": {
+            "url": "https://staticdelivery.nexusmods.com/mods/5982/images/2494/2494-1797797217-900240488.png",
+            "alt": "Nyinxie's Crew Overhaul – mod thumbnail",
+            "credit": "Image via Nexus Mods · Mod by NyinxDeLune"
+          },
+          "body": [
+            "Nexus file versions for the latest release day: Nyinxie Crew Overhaul - Phase 3 Alpha (MAIN): 0.68.32.",
+            "Nexus changelog summary: Passenger services low on water, coal or fuel now replenish supplies before departure instead of first checking when leaving a station. If a coal stop is empty, the service tries the next one.",
+            "The update is an alpha release for Railroader's Maintenance of Way series only. The mod adds hireable crews for Auto Engineer locomotives, including crews that run passenger services."
+          ]
+        },
+        {
+          "category": "Mod Updates",
+          "title": "Narrow Gauge",
+          "summary": "Narrow Gauge now prioritizes local customers and shippers when assigning cars through its Home Fleet system.",
+          "date": "2026-12-29",
+          "url": "https://nexusmods.com/railroader/mods/2607",
+          "id": "narrow-gauge-086a3987af39985f",
+          "creator": "dibujaron",
+          "version": "0.9.9",
+          "image": {
+            "url": "https://staticdelivery.nexusmods.com/mods/5982/images/2607/2607-1796941565-1053558908.png",
+            "alt": "Narrow Gauge – mod thumbnail",
+            "credit": "Image via Nexus Mods · Mod by dibujaron"
+          },
+          "body": [
+            "Nexus file versions for the latest release day: NarrowGauge 0.9.9 (MAIN): 0.9.9.",
+            "Nexus changelog summary: Loaded cars go to waiting local customers before the transfer dock, and local shippers get empty cars first. Cargo that local customers buy is exported only when there is a surplus. The Home Fleet panel identifies which types of cars are in short supply.",
+            "The mod lets map makers set track gauges and run narrow-gauge lines with their own fleets. It requires Railroader 0.6.3 or newer and has no required companion mods."
+          ]
+        },
+        {
+          "category": "Mod Updates",
+          "title": "White Pass and Yukon Route - Diesels",
+          "summary": "White Pass and Yukon Route - Diesels adds optional wear-based rust to both locomotive models through Years of Service.",
+          "date": "2026-12-29",
+          "url": "https://nexusmods.com/railroader/mods/2617",
+          "id": "white-pass-and-yukon-route-diesels-189f36ab9cb36442",
+          "creator": "dibujaron",
+          "version": "0.3.2",
+          "image": {
+            "url": "https://staticdelivery.nexusmods.com/mods/5982/images/2617/2617-1797101075-1710261249.png",
+            "alt": "White Pass and Yukon Route - Diesels – mod thumbnail",
+            "credit": "Image via Nexus Mods · Mod by dibujaron"
+          },
+          "body": [
+            "Nexus file versions for the latest release day: WhitePassDiesels 0.3.2 (MAIN): 0.3.2.",
+            "Nexus changelog summary: With Years of Service installed, both locomotives develop rust as they wear, regardless of the selected weathering option.",
+            "The pack models the 90-class GE Shovelnose and the 100-class MLW DL-535E. Standard-gauge variants work without the Narrow Gauge mod; narrow-gauge variants appear only when it is installed and enabled."
+          ]
+        },
+        {
+          "category": "Mod Updates",
+          "title": "Nyinxie's Achievements and Oddities",
+          "summary": "Nyinxie's Achievements and Oddities updates its achievement board with a shortcut, unread badges and a first-use tutorial.",
+          "date": "2026-12-29",
+          "url": "https://nexusmods.com/railroader/mods/2693",
+          "id": "nyinxie-s-achievements-and-oddities-30d82b51e0722c7d",
+          "creator": "NyinxDeLune",
+          "version": "0.26.10",
+          "image": {
+            "url": "https://staticdelivery.nexusmods.com/mods/5982/images/2693/2693-1797524729-1379174431.gif",
+            "alt": "Nyinxie's Achievements and Oddities – mod thumbnail",
+            "credit": "Image via Nexus Mods · Mod by NyinxDeLune"
+          },
+          "body": [
+            "Nexus file versions for the latest release day: Nyinxie Achievements (MAIN): 0.26.10.",
+            "Nexus changelog summary: Adds a party-popper shortcut that signals new content, badges for unseen achievements and tabs, a first-use tutorial, and a tab for shared settings such as Crew Overhaul's map style.",
+            "Achievement progress is stored with the save; in multiplayer, the host's game keeps the record. The mod requires Nyinxie's Assets."
+          ]
+        },
+        {
+          "category": "Mod Updates",
+          "title": "Eastern IA (MOW) (WIP)",
+          "summary": "Eastern IA expands steam servicing on its Cedar Rapids freight-switching map.",
+          "date": "2026-12-29",
+          "url": "https://nexusmods.com/railroader/mods/2726",
+          "id": "eastern-ia-mow-wip-7c9a2a20e614be0a",
+          "creator": "TheRealEse117",
+          "version": "0.7.1.3",
+          "image": {
+            "url": "https://staticdelivery.nexusmods.com/mods/5982/images/2726/2726-1797798092-2054653095.png",
+            "alt": "Eastern IA (MOW) (WIP) – mod thumbnail",
+            "credit": "Image via Nexus Mods · Mod by TheRealEse117"
+          },
+          "body": [
+            "Nexus file versions for the latest release day: Eastern Iowa (MAIN): 0.7.1.3. The creator identifies this mod as intended for the Railroader MoW update. The designation does not establish testing on a specific game patch.",
+            "Nexus changelog summary: Adds coal purchases through Beverly and more water columns around the map.",
+            "The work-in-progress map depicts modern Cedar Rapids, Iowa, with 22 industries across six districts. The author targets the Maintenance of Way branch and lists RR Editor Tools among the map's requirements."
+          ]
+        },
+        {
+          "category": "New Mods",
+          "title": "The Yavapai Central Railroad",
+          "summary": "The Yavapai Central Railroad adds 83 miles of the former Santa Fe Peavine between Ash Fork and Skull Valley via Prescott, Arizona.",
+          "date": "2026-12-29",
+          "url": "https://nexusmods.com/railroader/mods/2795",
+          "id": "the-yavapai-central-railroad-6fe82d6ca288c5d1",
+          "creator": "Tieplate",
+          "version": "1",
+          "image": {
+            "url": "https://staticdelivery.nexusmods.com/mods/5982/images/2795/2795-1798518029-1491328168.png",
+            "alt": "The Yavapai Central Railroad – mod thumbnail",
+            "credit": "Image via Nexus Mods · Mod by Tieplate"
+          },
+          "body": [
+            "Nexus file versions for the latest release day: Yavapai Central (MAIN): 1.",
+            "The map combines track layouts based on Santa Fe charts from around 1960 with the older Limestone Canyon alignment. It includes 46 industries, 15 passenger stations, three interchanges and four yards with steam and diesel fueling facilities.",
+            "The author specifies Railroader 0.6.3 for passenger stations. SCOLD supplies industry loads, and Beeman's Crossing Signals is required for working grade crossings."
+          ]
+        },
+        {
+          "category": "New Mods",
+          "title": "Steel 40ft Log Flat and Stock Car Fixes",
+          "summary": "Steel 40ft Log Flat and Stock Car Fixes adds a staked log flatcar, restores pulpwood handling to bulkhead flats and makes two stock cars purchasable in company mode.",
+          "date": "2026-12-29",
+          "url": "https://nexusmods.com/railroader/mods/2801",
+          "id": "steel-40ft-log-flat-and-stock-car-fixes-84b26457bfe6e14a",
+          "creator": "isgoosee",
+          "version": "0.5.4",
+          "image": {
+            "url": "https://staticdelivery.nexusmods.com/mods/5982/images/2801/2801-1798546549-288924027.png",
+            "alt": "Steel 40ft Log Flat and Stock Car Fixes – mod thumbnail",
+            "credit": "Image via Nexus Mods · Mod by isgoosee"
+          },
+          "body": [
+            "Nexus file versions for the latest release day: Steel 40ft Log Flat 0.5.4 (Railroader 0.6.3) (MAIN): 0.5.4.",
+            "The new flatcar carries only logs. The Class F50 Bulkhead Flatcar displays stacked pulpwood and can load and unload at pulpwood sites. Both the F50 and the 80T Ore Hopper can be bought in company mode.",
+            "The release file targets Railroader 0.6.3 and does not require Unity Mod Manager. The author warns of possible conflicts with other mods that alter either stock car or change which cars carry pulpwood."
+          ]
+        },
+        {
+          "category": "New Mods",
+          "title": "Nyinxie's Passenger Car lights",
+          "summary": "Nyinxie's Passenger Car lights adds interior lighting to passenger cars, cabooses and work cars in Railroader 0.6.x.",
+          "date": "2026-12-29",
+          "url": "https://nexusmods.com/railroader/mods/2802",
+          "id": "nyinxie-s-passenger-car-lights-6e216ed95a7a93b9",
+          "creator": "NyinxDeLune",
+          "version": "0.2.3",
+          "image": {
+            "url": "https://staticdelivery.nexusmods.com/mods/5982/images/2802/2802-1798580031-908674692.jpg",
+            "alt": "Nyinxie's Passenger Car lights – mod thumbnail",
+            "credit": "Image via Nexus Mods · Mod by NyinxDeLune"
+          },
+          "body": [
+            "Nexus file versions for the latest release day: Nyinxie Car Lights (MAIN): 0.2.3.",
+            "Nexus changelog summary: The first public release corrects marker and class lamp glow and adds a slider that can restore the game's default appearance. Testing is ongoing.",
+            "Interior lights follow the game's station and street lamps. On most cars they switch on five seconds after a locomotive couples up and fade after it leaves; active work cars can stay lit without a locomotive."
+          ]
+        },
+        {
+          "category": "New Mods",
+          "title": "Nyinxie's Scrapyard and Restoration",
+          "summary": "Nyinxie's Scrapyard and Restoration lets players buy discounted used railcars, discover abandoned cars and restore them to service in Railroader 0.6.x.",
+          "date": "2026-12-29",
+          "url": "https://nexusmods.com/railroader/mods/2803",
+          "id": "nyinxie-s-scrapyard-and-restoration-6ff8daeeeac505a9",
+          "creator": "NyinxDeLune",
+          "version": "0.4.2",
+          "image": {
+            "url": "https://staticdelivery.nexusmods.com/mods/5982/images/2803/2803-1798581286-1371399231.jpg",
+            "alt": "Nyinxie's Scrapyard and Restoration – mod thumbnail",
+            "credit": "Image via Nexus Mods · Mod by NyinxDeLune"
+          },
+          "body": [
+            "Nexus file versions for the latest release day: Nyinxie's Scrapyard Restoration (MAIN): 0.4.2.",
+            "Nexus changelog summary: The first public release renames Scrapyard Shop to Nyinxie's Scrapyard & Restoration and carries over existing saves.",
+            "Used cars cost about 40% of the new price and arrive through the interchange. Discovered cars can be rebuilt with restoration kits delivered by rail to the Maintenance of Way yard."
+          ]
+        },
+        {
+          "category": "New Mods",
+          "title": "Nyinxie's Coupling Rods",
+          "summary": "Nyinxie's Coupling Rods makes its public debut for Railroader 0.6.x, adding wheel-synced rod and axle clanks without replacing existing steam locomotive sounds.",
+          "date": "2026-12-29",
+          "url": "https://nexusmods.com/railroader/mods/2804",
+          "id": "nyinxie-s-coupling-rods-c0f651b88511c10e",
+          "creator": "NyinxDeLune",
+          "version": "0.1.7",
+          "image": {
+            "url": "https://staticdelivery.nexusmods.com/mods/5982/images/2804/2804-1798582170-1919180848.jpg",
+            "alt": "Nyinxie's Coupling Rods – mod thumbnail",
+            "credit": "Image via Nexus Mods · Mod by NyinxDeLune"
+          },
+          "body": [
+            "Nexus file versions for the latest release day: Nyinxie Coupling Rods 0.1.7 (MAIN): 0.1.7.",
+            "Nexus changelog summary: The first public release renames the mod from Loco Sounds to Nyinxie's Coupling Rods.",
+            "Steam locomotive classes start with their own sound presets. Players can adjust the rod sounds for individual locomotives or add custom sound sets."
+          ]
+        },
+        {
+          "category": "Mod Updates",
           "title": "Realistic Steam and Fuel Use",
           "summary": "The Realistic Steam and Fuel Use update revises compound Mallet operation and moves booster fitting and removal to overhaul-capable repair tracks.",
           "date": "2026-12-29",
