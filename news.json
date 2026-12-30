@@ -6,6 +6,25 @@
       "items": [
         {
           "category": "Mod Updates",
+          "title": "(MOW) GFP Byte-Sized Maps - Hardwood Interchange",
+          "summary": "Hardwood Interchange received a file update for Railroader’s Maintenance of Way series, but the changes are not documented.",
+          "date": "2026-12-30",
+          "url": "https://nexusmods.com/railroader/mods/2535",
+          "id": "mow-gfp-byte-sized-maps-hardwood-interchange-5b19976800e3355a",
+          "creator": "GreenFoxProductions",
+          "version": "1.0.1",
+          "image": {
+            "url": "https://staticdelivery.nexusmods.com/mods/5982/images/2535/2535-1796314459-56420051.jpg",
+            "alt": "(MOW) GFP Byte-Sized Maps - Hardwood Interchange – mod thumbnail",
+            "credit": "Image via Nexus Mods · Mod by GreenFoxProductions"
+          },
+          "body": [
+            "Nexus file versions for the latest release day: (GFP) Byte Sized Hardwood Interchange (MAIN): 1.0.1. The creator identifies this mod as intended for the Railroader MoW update. The designation does not establish testing on a specific game patch.",
+            "The map mod adds an interchange beside Appalachian Hardwoods and revises the industry’s track layout. The author lists Appalachian Hardwood Tweaks and Elks Murphy Edits among the incompatible mods."
+          ]
+        },
+        {
+          "category": "Mod Updates",
           "title": "Tag Loads",
           "summary": "Tag Loads adds a low flange-oiler warning to locomotive tags when used with Realistic Rail.",
           "date": "2026-12-30",
