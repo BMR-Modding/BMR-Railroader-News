@@ -2,6 +2,148 @@
   "schema_version": 1,
   "editions": [
     {
+      "date": "2026-12-30",
+      "items": [
+        {
+          "category": "Mod Updates",
+          "title": "Tag Loads",
+          "summary": "Tag Loads adds a low flange-oiler warning to locomotive tags when used with Realistic Rail.",
+          "date": "2026-12-30",
+          "url": "https://nexusmods.com/railroader/mods/2002",
+          "id": "tag-loads-26b1a30f1e355360",
+          "creator": "ashenmare",
+          "version": "1.3.7",
+          "image": {
+            "url": "https://staticdelivery.nexusmods.com/mods/5982/images/2002/2002-1794076101-1011710123.png",
+            "alt": "Tag Loads – mod thumbnail",
+            "credit": "Image via Nexus Mods · Mod by ashenmare"
+          },
+          "body": [
+            "Nexus file versions for the latest release day: TagLoads (MAIN): 1.3.7.",
+            "Nexus changelog summary: Adds a low curve-oil warning with Realistic Rail and an adjustable threshold that defaults to 25%; setting it to zero turns off the warning. Updates bundled Harmony and lists all loaded mods in the debug log.",
+            "The current release requires Railroader 0.6.3 or later on Steam’s Experimental branch and requires DLL mod support. Realistic Rail is needed for the curve-oil warning, not for the core car tags."
+          ]
+        },
+        {
+          "category": "Mod Updates",
+          "title": "(Live Steam Physics) Forney and Coach (MOW)",
+          "summary": "The Forney and Coach pack received a file update for Railroader’s Maintenance of Way series, but changes for this specific file are not documented.",
+          "date": "2026-12-30",
+          "url": "https://nexusmods.com/railroader/mods/2402",
+          "id": "live-steam-physics-forney-and-coach-mow-5871d6050cebff16",
+          "creator": "McKeenMan22",
+          "version": "2.2",
+          "image": {
+            "url": "https://staticdelivery.nexusmods.com/mods/5982/images/2402/2402-1795422804-98249276.jpg",
+            "alt": "(Live Steam Physics) Forney and Coach (MOW) – mod thumbnail",
+            "credit": "Image via Nexus Mods · Mod by McKeenMan22"
+          },
+          "body": [
+            "Nexus file versions for the latest release day: New York Elevated Forney And Coach Mod 2.1.2 (MAIN): 2.2. The creator identifies this mod as intended for the Railroader MoW update. The designation does not establish testing on a specific game patch.",
+            "The pack pairs a New York Elevated Forney tank locomotive with a 48-seat gate coach. It includes scripted steam physics and customizable paint and destination signs."
+          ]
+        },
+        {
+          "category": "Mod Updates",
+          "title": "Nyinxie's Crew Overhaul",
+          "summary": "Nyinxie’s Crew Overhaul adds two fallback goods sidings at Crew HQ and moves passenger-car restocking to East Whittier’s repair tracks.",
+          "date": "2026-12-30",
+          "url": "https://nexusmods.com/railroader/mods/2494",
+          "id": "nyinxie-s-crew-overhaul-3e9822b9990622ec",
+          "creator": "NyinxDeLune",
+          "version": "0.68.38",
+          "image": {
+            "url": "https://staticdelivery.nexusmods.com/mods/5982/images/2494/2494-1797797217-900240488.png",
+            "alt": "Nyinxie's Crew Overhaul – mod thumbnail",
+            "credit": "Image via Nexus Mods · Mod by NyinxDeLune"
+          },
+          "body": [
+            "Nexus file versions for the latest release day: Nyinxie Crew Overhaul (MAIN): 0.68.38.",
+            "Nexus changelog summary: Without BMR East Whittier Yard, two Crew HQ sidings handle goods while axle oil goes to the base-game maintenance track. Installing the yard replaces those sidings with its own tracks. Passenger cars now restock only at the East Whittier repair tracks by Engine Service.",
+            "The mod targets Railroader 0.6.x only. If you plan to add BMR East Whittier Yard to an existing game, clear any wagons from the fallback sidings first; those tracks disappear when the yard takes over."
+          ]
+        },
+        {
+          "category": "Mod Updates",
+          "title": "Chehalis Western Railroad",
+          "summary": "Chehalis Western Railroad received a file update for Railroader 0.6.3, but the changes are not documented.",
+          "date": "2026-12-30",
+          "url": "https://nexusmods.com/railroader/mods/2547",
+          "id": "chehalis-western-railroad-5d23c6cf8b258e85",
+          "creator": "Glacierpark19",
+          "version": "1.2.2",
+          "image": {
+            "url": "https://staticdelivery.nexusmods.com/mods/5982/images/2547/2547-1796443448-436374139.jpg",
+            "alt": "Chehalis Western Railroad – mod thumbnail",
+            "credit": "Image via Nexus Mods · Mod by Glacierpark19"
+          },
+          "body": [
+            "Nexus file versions for the latest release day: Chehalis Western Railroad-1.2.2 (MAIN): 1.2.2.",
+            "The map recreates trackage from Tacoma to Chehalis and the branch from Chehalis to Raymond. It requires RR Editor Tools and Real World Map Builder."
+          ]
+        },
+        {
+          "category": "New Mods",
+          "title": "NYC 999 Addon Observation Coach (MOW)",
+          "summary": "This add-on brings an observation coach inspired by cars photographed behind New York Central No. 999 in 1893 to Railroader.",
+          "date": "2026-12-30",
+          "url": "https://nexusmods.com/railroader/mods/2808",
+          "id": "nyc-999-addon-observation-coach-mow-96f37561a295ade6",
+          "creator": "McKeenMan22",
+          "version": "1.1.0",
+          "image": {
+            "url": "https://staticdelivery.nexusmods.com/mods/5982/images/2808/2808-1798604151-590402489.jpg",
+            "alt": "NYC 999 Addon Observation Coach (MOW) – mod thumbnail",
+            "credit": "Image via Nexus Mods · Mod by McKeenMan22"
+          },
+          "body": [
+            "Nexus file versions for the latest release day: 999 Observation Car Add On 1.1.0 MOW (MAIN): 1.1.0.",
+            "The coach has switchable lights and operable windows. Closing the windows and doors dampens in-game sound.",
+            "The add-on requires the NYC No. 999 mod and targets Railroader’s Maintenance of Way update."
+          ]
+        },
+        {
+          "category": "New Mods",
+          "title": "New York Elevated Coach No 40",
+          "summary": "This mod recreates New York Elevated Railroad Coach No. 40, an experimental passenger car delivered in 1877.",
+          "date": "2026-12-30",
+          "url": "https://nexusmods.com/railroader/mods/2811",
+          "id": "new-york-elevated-coach-no-40-15e819fddac82d29",
+          "creator": "McKeenMan22",
+          "version": "0.9.10",
+          "image": {
+            "url": "https://staticdelivery.nexusmods.com/mods/5982/images/2811/2811-1798607887-1754229476.jpg",
+            "alt": "New York Elevated Coach No 40 – mod thumbnail",
+            "credit": "Image via Nexus Mods · Mod by McKeenMan22"
+          },
+          "body": [
+            "Nexus file versions for the latest release day: New York Elevated Car 40 0.9.10 MOW (MAIN): 0.9.10. The creator identifies this mod as intended for the Railroader MoW update. The designation does not establish testing on a specific game patch.",
+            "The model depicts the coach as built by Jackson & Sharp, with a fully enclosed body and center side doors instead of open end platforms."
+          ]
+        },
+        {
+          "category": "New Mods",
+          "title": "EBT Hopper Cars",
+          "summary": "This release adds East Broad Top coal hoppers for use with Railroader’s Narrow Gauge Mod.",
+          "date": "2026-12-30",
+          "url": "https://nexusmods.com/railroader/mods/2812",
+          "id": "ebt-hopper-cars-9ab5060fe26dbbf1",
+          "creator": "McKeenMan22",
+          "version": "1.0.7",
+          "image": {
+            "url": "https://staticdelivery.nexusmods.com/mods/5982/images/2812/2812-1798611017-1197606173.jpg",
+            "alt": "EBT Hopper Cars – mod thumbnail",
+            "credit": "Image via Nexus Mods · Mod by McKeenMan22"
+          },
+          "body": [
+            "Nexus file versions for the latest release day: EBT 3 Bay Hopper 1.0.7 MOW (MAIN): 1.0.7. The creator identifies this mod as intended for the Railroader MoW update. The designation does not establish testing on a specific game patch.",
+            "The hoppers come in three paint schemes and have working hand brakes. The extended hopper carries 40 tons of coal."
+          ]
+        }
+      ],
+      "order": "newest-first"
+    },
+    {
       "date": "2026-12-29",
       "items": [
         {
