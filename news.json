@@ -2,6 +2,727 @@
   "schema_version": 1,
   "editions": [
     {
+      "date": "2026-12-31",
+      "items": [
+        {
+          "category": "Mod Updates",
+          "title": "Aux Fuel Cars and Remote MU",
+          "summary": "Aux Fuel Cars and Remote MU now lets other mods define powered diesel tenders that supply fuel to locomotives.",
+          "date": "2026-12-31",
+          "url": "https://nexusmods.com/railroader/mods/475",
+          "id": "aux-fuel-cars-and-remote-mu-4c56841f7a39f851",
+          "creator": "ashenmare",
+          "version": "2.4.0",
+          "image": {
+            "url": "https://staticdelivery.nexusmods.com/mods/5982/images/475/475-1793664433-1683741777.png",
+            "alt": "Aux Fuel Cars and Remote MU – mod thumbnail",
+            "credit": "Image via Nexus Mods · Mod by ashenmare"
+          },
+          "body": [
+            "Nexus file versions for the latest release day: Aux Fuel Cars and Remote MU (MAIN): 2.4.0.",
+            "Nexus changelog summary: Adds support for diesel fuel tenders with their own motors, which other mods can define to supply fuel to engines.",
+            "The release targets Railroader 0.6.3 on Steam’s Experimental branch and requires DLL mod support. Everyone in a multiplayer session needs the same mod release."
+          ]
+        },
+        {
+          "category": "Mod Updates",
+          "title": "Tetz's Game Fixes",
+          "summary": "Tetz's Game Fixes now lets players throw a switch even if one of its legs has not been built.",
+          "date": "2026-12-31",
+          "url": "https://nexusmods.com/railroader/mods/1817",
+          "id": "tetz-s-game-fixes-c2b6bfb7ebda2e49",
+          "creator": "Tetz95",
+          "version": "2.13.5",
+          "image": {
+            "url": "https://staticdelivery.nexusmods.com/mods/5982/images/1817/1817-1791497506-1977659885.png",
+            "alt": "Tetz's Game Fixes – mod thumbnail",
+            "credit": "Image via Nexus Mods · Mod by Tetz95"
+          },
+          "body": [
+            "Nexus file versions for the latest release day: Tetz's Game Fixes (MAIN): 2.13.5.",
+            "Nexus changelog summary: Fixed switch operation when one leg is still unbuilt.",
+            "The update targets Railroader 0.6 on Steam's experimental branch. The author offers a separate legacy file for older game installations."
+          ]
+        },
+        {
+          "category": "Mod Updates",
+          "title": "Tetz's Locomotive Traction",
+          "summary": "Tetz's Locomotive Traction updates the simulated specifications of the GE AC4400CW and three EMD locomotives.",
+          "date": "2026-12-31",
+          "url": "https://nexusmods.com/railroader/mods/1862",
+          "id": "tetz-s-locomotive-traction-62c45fb8093fb4e4",
+          "creator": "Tetz95",
+          "version": "2.24.1",
+          "image": {
+            "url": "https://staticdelivery.nexusmods.com/mods/5982/images/1862/1862-1792541053-876655643.png",
+            "alt": "Tetz's Locomotive Traction – mod thumbnail",
+            "credit": "Image via Nexus Mods · Mod by Tetz95"
+          },
+          "body": [
+            "Nexus file versions for the latest release day: Tetz's Locomotive Traction (MAIN): 2.24.1.",
+            "Nexus changelog summary: Corrects the AC4400CW's loaded weight and sets its tractive effort and top speed from a published spec sheet. Gives the SD38 its own 2,000 hp and 356,000 lb setup instead of treating it as an SD24, and updates the SD39 and SD35 weights from EMD manuals.",
+            "The AC4400CW now weighs 426,000 lb with full fuel and sand; the previous setup used its empty weight. The author reports no changes to other locomotives."
+          ]
+        },
+        {
+          "category": "Mod Updates",
+          "title": "Tetz's Running Orders",
+          "summary": "Tetz's Running Orders fixes scheduled departures after a final waypoint banks or extinguishes a steam locomotive's fire.",
+          "date": "2026-12-31",
+          "url": "https://nexusmods.com/railroader/mods/2461",
+          "id": "tetz-s-running-orders-279fefdc888e8412",
+          "creator": "Tetz95",
+          "version": "3.5.1",
+          "image": {
+            "url": "https://staticdelivery.nexusmods.com/mods/5982/images/2461/2461-1795818153-363781357.png",
+            "alt": "Tetz's Running Orders – mod thumbnail",
+            "credit": "Image via Nexus Mods · Mod by Tetz95"
+          },
+          "body": [
+            "Nexus file versions for the latest release day: Tetz's Running Orders (MAIN): 3.5.1.",
+            "Nexus changelog summary: A final fire-management waypoint no longer blocks the next scheduled start when Realistic Steam and Fuel Use is installed. The fire is lit early enough for departure even if automatic reheating is off. If extinguished again after that, it stays out until the scheduled start.",
+            "Running Orders gives the Auto Engineer a queue of waypoint tasks such as coupling, setting out cars, refueling and waiting. The fire-management options require Realistic Steam and Fuel Use."
+          ]
+        },
+        {
+          "category": "Mod Updates",
+          "title": "Smart Switch List (MOW",
+          "summary": "The Smart Switch List update for Railroader’s Maintenance of Way branch adds maintenance wait conditions, work-car settings as orders, and an option to couple to the nearest reachable standing car.",
+          "date": "2026-12-31",
+          "url": "https://nexusmods.com/railroader/mods/2618",
+          "id": "smart-switch-list-mow-5a88fcc437d715a1",
+          "creator": "caspergmaing",
+          "version": "2.1.0",
+          "image": {
+            "url": "https://staticdelivery.nexusmods.com/mods/5982/images/2618/2618-1798681929-1257507528.png",
+            "alt": "Smart Switch List (MOW – mod thumbnail",
+            "credit": "Image via Nexus Mods · Mod by caspergmaing"
+          },
+          "body": [
+            "Nexus file versions for the latest release day: Smart Switch List 2.1.0 (MAIN): 2.1.0. The creator identifies this mod as intended for the Railroader MoW update. The designation does not establish testing on a specific game patch.",
+            "Nexus changelog summary: Wait orders can hold a train until every car reaches a chosen oiling level or until repairs reach a selected target. Work orders can set route restrictions, track class targets, and whether to lower worn track class. Coupling orders can select the nearest reachable standing car, optionally limiting the search to the same track.",
+            "The author identifies Train Orders, Goto, Waypoint Queue, and Tetz's Running Orders as incompatible with Smart Switch List. DPU Radio Control also conflicts because both mods control helper engines."
+          ]
+        },
+        {
+          "category": "Mod Updates",
+          "title": "Even Better Tags  (MOW)",
+          "summary": "Even Better Tags adds an optional speed readout for rolling stock and lets players display speed in mph or km/h.",
+          "date": "2026-12-31",
+          "url": "https://nexusmods.com/railroader/mods/2674",
+          "id": "even-better-tags-mow-cbd3139d8cd46a93",
+          "creator": "caspergmaing",
+          "version": "1.2.0",
+          "image": {
+            "url": "https://staticdelivery.nexusmods.com/mods/5982/images/2674/2674-1798686516-1475416255.png",
+            "alt": "Even Better Tags  (MOW) – mod thumbnail",
+            "credit": "Image via Nexus Mods · Mod by caspergmaing"
+          },
+          "body": [
+            "Nexus file versions for the latest release day: Even Better Tags 1.2.0 (MAIN): 1.2.0. The creator identifies this mod as intended for the Railroader MoW update. The designation does not establish testing on a specific game patch.",
+            "Nexus changelog summary: Rolling-stock speed has its own toggle and is off by default. Speed readouts can use mph or km/h, and settings now include a button to copy a diagnostic report.",
+            "The mod supplements the game’s Tab tags with details such as car condition, handbrake status and estimated loading time. It requires no other mods but is not compatible with other mods that change the same tags."
+          ]
+        },
+        {
+          "category": "Mod Updates",
+          "title": "MH Civil Engineering",
+          "summary": "MH Civil Engineering adds two types of countryside fencing with gates and changes how players place freestanding billboards.",
+          "date": "2026-12-31",
+          "url": "https://nexusmods.com/railroader/mods/2680",
+          "id": "mh-civil-engineering-b56c3ffddc6fb4b9",
+          "creator": "MuerteHorrible",
+          "version": "1.12.0",
+          "image": {
+            "url": "https://staticdelivery.nexusmods.com/mods/5982/images/2680/2680-1797380513-1687883361.png",
+            "alt": "MH Civil Engineering – mod thumbnail",
+            "credit": "Image via Nexus Mods · Mod by MuerteHorrible"
+          },
+          "body": [
+            "Nexus file versions for the latest release day: MH Civil Engineering (MAIN): 1.12.0.",
+            "Nexus changelog summary: Adds post-and-rail and wire fences with gates, improves mesh detail and removes distant flicker. Players now set a billboard’s location and facing in separate clicks. Duckboard grime is heavier at the edges. The release fixes overly dark rendering in fog and rain and magenta fences and paths after reloading.",
+            "The mod requires MH Hub, where players access its tools for placing trackside structures such as footbridges, platforms and crossings. Existing saves and settings carry over from its former name, MH Station Infrastructure."
+          ]
+        },
+        {
+          "category": "Mod Updates",
+          "title": "Slack Action (MOW) Beta",
+          "summary": "The Slack Action beta update lets multiplayer guests see the coupler gauge and gives hosts control over which ranks can replace broken knuckles.",
+          "date": "2026-12-31",
+          "url": "https://nexusmods.com/railroader/mods/2717",
+          "id": "slack-action-mow-beta-9cdc9675a5707b7f",
+          "creator": "caspergmaing",
+          "version": "1.1.0",
+          "image": {
+            "url": "https://staticdelivery.nexusmods.com/mods/5982/images/2717/2717-1798024700-2044878103.jpg",
+            "alt": "Slack Action (MOW) Beta – mod thumbnail",
+            "credit": "Image via Nexus Mods · Mod by caspergmaing"
+          },
+          "body": [
+            "Nexus file versions for the latest release day: Slack Action 1.1.0 - beta (MAIN): 1.1.0. The creator identifies this mod as intended for the Railroader MoW update. The designation does not establish testing on a specific game patch.",
+            "Nexus changelog summary: Shows each player's assigned replacement key in messages, adds the coupler gauge for joined players, and lets hosts grant knuckle replacement by server rank.",
+            "The gauge follows the train a guest has selected, and the host can hide it. The host and all joining players need the same Slack Action release."
+          ]
+        },
+        {
+          "category": "Mod Updates",
+          "title": "Real World Map Builder",
+          "summary": "Real World Map Builder adds one-click track building, yard previews, and a tool to connect roads.",
+          "date": "2026-12-31",
+          "url": "https://nexusmods.com/railroader/mods/2733",
+          "id": "real-world-map-builder-e42cd2f8a5f83132",
+          "creator": "Mayalynn05",
+          "version": "1.2.0",
+          "image": {
+            "url": "https://staticdelivery.nexusmods.com/mods/5982/images/2733/2733-1797816488-300938080.png",
+            "alt": "Real World Map Builder – mod thumbnail",
+            "credit": "Image via Nexus Mods · Mod by Mayalynn05"
+          },
+          "body": [
+            "Nexus file versions for the latest release day: RealWorldMapBuilder 1.2.0 (MAIN): 1.2.0.",
+            "Nexus changelog summary: Builds a whole mapped track and its switches with one click, while retaining a two-click option for partial lines. Previews yard and industry layouts without placing track, fills gaps between roads, prompts for crossing types on new track, and wraps long sets of dialog buttons into rows.",
+            "The editor tool reads OpenStreetMap data and requires a custom map with downloaded terrain and an internet connection while building."
+          ]
+        },
+        {
+          "category": "Mod Updates",
+          "title": "(S6 0.3) ALCo S6 Switcher",
+          "summary": "A new file was released for the MoW-targeted ALCo S6 Switcher, but the changes are not documented.",
+          "date": "2026-12-31",
+          "url": "https://nexusmods.com/railroader/mods/2738",
+          "id": "s6-0-3-alco-s6-switcher-66b3670a09f64349",
+          "creator": "CrescentLocomotiveWorks",
+          "version": "3",
+          "image": {
+            "url": "https://staticdelivery.nexusmods.com/mods/5982/images/2738/2738-1797910886-1412335892.png",
+            "alt": "(S6 0.3) ALCo S6 Switcher – mod thumbnail",
+            "credit": "Image via Nexus Mods · Mod by CrescentLocomotiveWorks"
+          },
+          "body": [
+            "Nexus file versions for the latest release day: Clw Alco S6 (MAIN): 3. The creator identifies this mod as intended for the Railroader MoW update. The designation does not establish testing on a specific game patch.",
+            "The diesel-electric switcher comes with four customizable liveries, ALCo 251 engine audio, and optional lighting and roof details."
+          ]
+        },
+        {
+          "category": "New Mods",
+          "title": "AC4400CW",
+          "summary": "AC4400CW adds a modern diesel-electric locomotive for Railroader’s Maintenance of Way update.",
+          "date": "2026-12-31",
+          "url": "https://nexusmods.com/railroader/mods/2840",
+          "id": "ac4400cw-0390f6337c3cfc39",
+          "creator": "NSCN452",
+          "version": "1",
+          "image": {
+            "url": "https://staticdelivery.nexusmods.com/mods/5982/images/2840/2840-1798681140-2010472547.png",
+            "alt": "AC4400CW – mod thumbnail",
+            "credit": "Image via Nexus Mods · Mod by NSCN452"
+          },
+          "body": [
+            "Nexus file versions for the latest release day: Ac4400cw (MAIN): 1.",
+            "The locomotive supports lead and trail operation, multiple-unit control and grouping, and a functional IFD computer. It requires no additional mods."
+          ]
+        },
+        {
+          "category": "Mod Updates",
+          "title": "Industrial Asset Collection (MoW)",
+          "summary": "Industrial Asset Collection received a file update for Railroader’s Maintenance of Way series; the release changes are not documented in a matching changelog.",
+          "date": "2026-12-30",
+          "url": "https://nexusmods.com/railroader/mods/2173",
+          "id": "industrial-asset-collection-mow-26315b2d5f5d1c9e",
+          "creator": "CrisTSW",
+          "version": "1.9.0",
+          "image": {
+            "url": "https://staticdelivery.nexusmods.com/mods/5982/images/2173/2173-1794354696-1211079849.jpg",
+            "alt": "Industrial Asset Collection (MoW) – mod thumbnail",
+            "credit": "Image via Nexus Mods · Mod by CrisTSW"
+          },
+          "body": [
+            "Nexus file versions for the latest release day: CrisTSW Industrial Assets (MAIN): 1.9.0. The creator identifies this mod as intended for the Railroader MoW update. The designation does not establish testing on a specific game patch.",
+            "The pack contains 45 assets for custom maps, including industrial buildings, railway maintenance equipment and yard signs."
+          ]
+        },
+        {
+          "category": "Mod Updates",
+          "title": "MH Train Lights",
+          "summary": "MH Train Lights moves its automatic lighting settings into MH Hub and fixes headlight behavior while trains are stopped.",
+          "date": "2026-12-30",
+          "url": "https://nexusmods.com/railroader/mods/2205",
+          "id": "mh-train-lights-db29d67c6c62ee4d",
+          "creator": "MuerteHorrible",
+          "version": "2.7.3",
+          "image": {
+            "url": "https://staticdelivery.nexusmods.com/mods/5982/images/2205/2205-1795182903-417289587.png",
+            "alt": "MH Train Lights – mod thumbnail",
+            "credit": "Image via Nexus Mods · Mod by MuerteHorrible"
+          },
+          "body": [
+            "Nexus file versions for the latest release day: MH Train Lights (MAIN): 2.7.3.",
+            "Nexus changelog summary: MH Hub is required and now hosts all settings. Its title-bar pin replaces the duplicate control when present. Cab lights no longer get stuck after removal, headlights follow the stationary Auto Engineer’s direction, the minimum shutoff distance is 3 ft, slider endpoints survive unit changes, and locked files no longer cause saved settings or lamp positions to be overwritten.",
+            "The release is restricted to Railroader 0.6.3. The mod automates headlights, interior lights and end-of-train markers while retaining manual light controls."
+          ]
+        },
+        {
+          "category": "Mod Updates",
+          "title": "MH Freight Cargo",
+          "summary": "MH Freight Cargo moves its settings into MH Hub and fixes a startup issue that could overwrite saved preferences and operating data.",
+          "date": "2026-12-30",
+          "url": "https://nexusmods.com/railroader/mods/2208",
+          "id": "mh-freight-cargo-361cacbda4793708",
+          "creator": "MuerteHorrible",
+          "version": "4.8.4",
+          "image": {
+            "url": "https://staticdelivery.nexusmods.com/mods/5982/images/2208/2208-1796749004-864833934.png",
+            "alt": "MH Freight Cargo – mod thumbnail",
+            "credit": "Image via Nexus Mods · Mod by MuerteHorrible"
+          },
+          "body": [
+            "Nexus file versions for the latest release day: MH Freight Cargo (MAIN): 4.8.4.",
+            "Nexus changelog summary: The required MH Hub now hosts all settings and replaces the Preferences card; the duplicate keep-open control is hidden when the Hub has a pin. Busy files are left intact and read when available, and writes are retried. Updating preserves custom configuration, route-card names, recorded sides and switch-list dismissals.",
+            "The release is restricted to Railroader 0.6.3. The mod visualizes loading and unloading and adds clickable route cards and waybills without changing freight or prices."
+          ]
+        },
+        {
+          "category": "Mod Updates",
+          "title": "MH Quiet Crossings",
+          "summary": "MH Quiet Crossings moves its settings into MH Hub and adds support for changing their appearance with MH Menu Editor.",
+          "date": "2026-12-30",
+          "url": "https://nexusmods.com/railroader/mods/2234",
+          "id": "mh-quiet-crossings-32505f5f7c1379ee",
+          "creator": "MuerteHorrible",
+          "version": "1.4.0",
+          "image": {
+            "url": "https://staticdelivery.nexusmods.com/mods/5982/images/2234/2234-1794578338-473012097.png",
+            "alt": "MH Quiet Crossings – mod thumbnail",
+            "credit": "Image via Nexus Mods · Mod by MuerteHorrible"
+          },
+          "body": [
+            "Nexus file versions for the latest release day: MH Quiet Crossings (MAIN): 1.4.0.",
+            "Nexus changelog summary: MH Hub is required and its Settings tab replaces the Preferences card. MH Menu Editor can customize the settings’ appearance. Updating over the existing installation preserves the configuration file.",
+            "The mod makes the Auto Engineer ring the bell instead of whistling when a train starts near a crossing. Approaches from farther away and manually driven trains are unaffected."
+          ]
+        },
+        {
+          "category": "Mod Updates",
+          "title": "MH Interchange Orders",
+          "summary": "MH Interchange Orders adds paid ash shipments from concrete bunkers when paired with MH Coaling Stations.",
+          "date": "2026-12-30",
+          "url": "https://nexusmods.com/railroader/mods/2356",
+          "id": "mh-interchange-orders-7cd783777c1c606f",
+          "creator": "MuerteHorrible",
+          "version": "1.12.0",
+          "image": {
+            "url": "https://staticdelivery.nexusmods.com/mods/5982/images/2356/2356-1795120500-1781839192.png",
+            "alt": "MH Interchange Orders – mod thumbnail",
+            "credit": "Image via Nexus Mods · Mod by MuerteHorrible"
+          },
+          "body": [
+            "Nexus file versions for the latest release day: MH Interchange Orders (MAIN): 1.12.0.",
+            "Nexus changelog summary: Players can export bunker ash in their own cars at the freight rate; cars already en route can unload without payment if the source station is removed. Settings move to the required MH Hub without losing preferences. A locked configuration file is left intact and read when available.",
+            "The mod also lets players order up to 30 cars of maintenance materials at a time and have them waybilled to an eligible destination."
+          ]
+        },
+        {
+          "category": "Mod Updates",
+          "title": "MH Performance Analyzer",
+          "summary": "MH Performance Analyzer now requires MH Hub and moves its recording controls and settings there.",
+          "date": "2026-12-30",
+          "url": "https://nexusmods.com/railroader/mods/2360",
+          "id": "mh-performance-analyzer-423c57596806e49d",
+          "creator": "MuerteHorrible",
+          "version": "1.6.0",
+          "image": {
+            "url": "https://staticdelivery.nexusmods.com/mods/5982/images/2360/2360-1795157377-2040890166.png",
+            "alt": "MH Performance Analyzer – mod thumbnail",
+            "credit": "Image via Nexus Mods · Mod by MuerteHorrible"
+          },
+          "body": [
+            "Nexus file versions for the latest release day: MH Performance Analyzer (MAIN): 1.6.0.",
+            "Nexus changelog summary: Recording can no longer start from the main menu. MH Menu Editor can customize the settings layout. Locked settings files no longer trigger a reset, and failed saves are retried. Unlabelled cancelled benchmarks become eligible for cleanup, and an in-use session no longer blocks cleanup of the others.",
+            "The analyzer records frame times, lag spikes, memory use and per-mod main-thread time for an offline browser report. To capture loading, start recording in a loaded railroad before returning to the main menu and loading again."
+          ]
+        },
+        {
+          "category": "Mod Updates",
+          "title": "MH Exterior Gantry Crane 25 t",
+          "summary": "MH Exterior Gantry Crane 25 t now requires MH Hub for its settings and uses MH Lights for its girder lamps.",
+          "date": "2026-12-30",
+          "url": "https://nexusmods.com/railroader/mods/2404",
+          "id": "mh-exterior-gantry-crane-25-t-4f33a4499ab446cf",
+          "creator": "MuerteHorrible",
+          "version": "1.12.0",
+          "image": {
+            "url": "https://staticdelivery.nexusmods.com/mods/5982/images/2404/2404-1795449272-1806596271.png",
+            "alt": "MH Exterior Gantry Crane 25 t – mod thumbnail",
+            "credit": "Image via Nexus Mods · Mod by MuerteHorrible"
+          },
+          "body": [
+            "Nexus file versions for the latest release day: MH Exterior Gantry Crane 25 t (MAIN): 1.12.0.",
+            "Nexus changelog summary: Settings moved from Preferences to MH Hub, and the hub's title-bar pin replaces the crane tab's keep-open control. MH Lights now supplies the girder lamps, and the stay wire above the lamp arm was removed. Locked settings and crane-choice files no longer trigger a reset, and failed saves are retried.",
+            "The crane can be placed during play or in the Map Editor. MH Lights is optional: without it, the crane has no girder lamps, but its other functions still work."
+          ]
+        },
+        {
+          "category": "Mod Updates",
+          "title": "MH Steam Crane",
+          "summary": "MH Steam Crane now requires MH Hub and protects saved crane settings and map exports when their files are in use.",
+          "date": "2026-12-30",
+          "url": "https://nexusmods.com/railroader/mods/2424",
+          "id": "mh-steam-crane-5c0e970c3f38adba",
+          "creator": "MuerteHorrible",
+          "version": "1.6.2",
+          "image": {
+            "url": "https://staticdelivery.nexusmods.com/mods/5982/images/2424/2424-1795562785-1405767569.png",
+            "alt": "MH Steam Crane – mod thumbnail",
+            "credit": "Image via Nexus Mods · Mod by MuerteHorrible"
+          },
+          "body": [
+            "Nexus file versions for the latest release day: MH Steam Crane (MAIN): 1.6.2.",
+            "Nexus changelog summary: Settings moved to MH Hub, whose title-bar pin replaces the crane tab's keep-open control. Locked settings files are read when available without discarding interim changes, and failed saves are retried. Map export stops with a notice if the target file is in use rather than risking the loss of existing entries.",
+            "The crawler crane can be placed during play or in the Map Editor and fitted with a hook, clamshell bucket or shovel front. Updating over the existing mod folder preserves placed cranes and settings."
+          ]
+        },
+        {
+          "category": "Mod Updates",
+          "title": "Railroad Employees",
+          "summary": "Railroad Employees adds a staffing fallback that borrows a rested regular from another shift or crew when nobody on the extra board is rested.",
+          "date": "2026-12-30",
+          "url": "https://nexusmods.com/railroader/mods/2448",
+          "id": "railroad-employees-7a93855b2259daa6",
+          "creator": "SRMTyphoone",
+          "version": "0.6.4",
+          "image": {
+            "url": "https://staticdelivery.nexusmods.com/mods/5982/images/2448/2448-1796613715-795545759.png",
+            "alt": "Railroad Employees – mod thumbnail",
+            "credit": "Image via Nexus Mods · Mod by SRMTyphoone"
+          },
+          "body": [
+            "Nexus file versions for the latest release day: Ty Employees 0.6.4 (MAIN): 0.6.4.",
+            "Nexus changelog summary: Contract Crews became Temporary Crews, and the wage ledger now labels minimum call pay Guaranteed Pay. A new setting raises the safety cost of calling crews sooner after duty. Moving an engine frees its regulars to bid again. Stations and shops wait until their line opens to receive staff, and players get an opening reminder.",
+            "The mod manages virtual railroad employees, shifts, rest and payroll through the game's crew and finance systems. In multiplayer, every player needs the mod, and the host runs payroll."
+          ]
+        },
+        {
+          "category": "Mod Updates",
+          "title": "MH Hub",
+          "summary": "MH Hub adds same-map export and import for objects placed with participating mods and now saves Map Editor placements with the map.",
+          "date": "2026-12-30",
+          "url": "https://nexusmods.com/railroader/mods/2474",
+          "id": "mh-hub-08fc972470456d93",
+          "creator": "MuerteHorrible",
+          "version": "1.6.0",
+          "image": {
+            "url": "https://staticdelivery.nexusmods.com/mods/5982/images/2474/2474-1795913156-1666459366.png",
+            "alt": "MH Hub – mod thumbnail",
+            "credit": "Image via Nexus Mods · Mod by MuerteHorrible"
+          },
+          "body": [
+            "Nexus file versions for the latest release day: MH Hub (MAIN): 1.6.0.",
+            "Nexus changelog summary: Hosts can transfer placements between saves on the same map and share pictures with joining players. Picture sharing was tested only on one PC. The hub groups mods by category, moves its settings into the hub and puts the keep-open pin in the title bar. Map Editor placements now persist when the map is saved.",
+            "MH Hub requires at least one participating MH mod. Players opening a map with hub-placed objects need the hub and the mod for each object. Billboard and flag pictures do not travel with the map, and coaling stations start empty."
+          ]
+        },
+        {
+          "category": "Mod Updates",
+          "title": "MH Lights",
+          "summary": "MH Lights adds individual lamp controls and extends span-wire lighting to 120 m.",
+          "date": "2026-12-30",
+          "url": "https://nexusmods.com/railroader/mods/2476",
+          "id": "mh-lights-399dec09fec6474a",
+          "creator": "MuerteHorrible",
+          "version": "2.8.0",
+          "image": {
+            "url": "https://staticdelivery.nexusmods.com/mods/5982/images/2476/2476-1795914564-895505534.png",
+            "alt": "MH Lights – mod thumbnail",
+            "credit": "Image via Nexus Mods · Mod by MuerteHorrible"
+          },
+          "body": [
+            "Nexus file versions for the latest release day: MH Lights (MAIN): 2.8.0.",
+            "Nexus changelog summary: Settings move to MH Hub. The update adds per-light overrides, conduit and control box toggles, pole colors for the 1950s fixtures, and optional BMR fixture models. Span wires support up to 24 lamps, and poles can be placed on road bridges and their concrete barriers.",
+            "MH Lights lets players place and schedule railway fixtures during normal play. MH Hub is required, and the alternative fixture models are available only with BMR Placeable Lights installed."
+          ]
+        },
+        {
+          "category": "Mod Updates",
+          "title": "MH Dragline",
+          "summary": "MH Dragline makes its electric walking dragline respond to substation power when a power mod is installed.",
+          "date": "2026-12-30",
+          "url": "https://nexusmods.com/railroader/mods/2480",
+          "id": "mh-dragline-f005446fbb4596f0",
+          "creator": "MuerteHorrible",
+          "version": "1.9.0",
+          "image": {
+            "url": "https://staticdelivery.nexusmods.com/mods/5982/images/2480/2480-1795917614-495315873.png",
+            "alt": "MH Dragline – mod thumbnail",
+            "credit": "Image via Nexus Mods · Mod by MuerteHorrible"
+          },
+          "body": [
+            "Nexus file versions for the latest release day: MH Dragline (MAIN): 1.9.0.",
+            "Nexus changelog summary: Settings move to the required MH Hub without losing saved choices. The update revises control rows, adds tooltips and MH Menu Editor support, and links floodlamps to MH Lights' overall brightness. Loss of substation power stops electric walking, the quarry bonus, and floodlamps; diesel operation is unaffected.",
+            "The mod depicts a 1940s walking dragline that can be placed during normal play or in the Map Editor. It can be posed and moved in play, but it does not dig."
+          ]
+        },
+        {
+          "category": "Mod Updates",
+          "title": "MH Icing Station",
+          "summary": "MH Icing Station now keeps serving refrigerator cars already waybilled to or from a station after it is edited or renamed.",
+          "date": "2026-12-30",
+          "url": "https://nexusmods.com/railroader/mods/2481",
+          "id": "mh-icing-station-49ef7e12f45b069f",
+          "creator": "MuerteHorrible",
+          "version": "2.1.0",
+          "image": {
+            "url": "https://staticdelivery.nexusmods.com/mods/5982/images/2481/2481-1795919786-1481327710.png",
+            "alt": "MH Icing Station – mod thumbnail",
+            "credit": "Image via Nexus Mods · Mod by MuerteHorrible"
+          },
+          "body": [
+            "Nexus file versions for the latest release day: MH Icing Station (MAIN): 2.1.0.",
+            "Nexus changelog summary: Settings move to the required MH Hub, and station lamps now depend on MH Lights. Ice house windows still glow without lamps. The update preserves existing waybills after station edits, retries blocked settings reads and writes, and removes the duplicate pin control when MH Hub provides one.",
+            "The mod lets players place timber icing decks beside a track or between two tracks. Refrigerator cars refill their ice bunkers when spotted at a bay."
+          ]
+        },
+        {
+          "category": "Mod Updates",
+          "title": "MH Split Deliveries",
+          "summary": "MH Split Deliveries adds support for customizing its car inspector controls with MH Menu Editor.",
+          "date": "2026-12-30",
+          "url": "https://nexusmods.com/railroader/mods/2509",
+          "id": "mh-split-deliveries-f048a0b9b74ddb86",
+          "creator": "MuerteHorrible",
+          "version": "1.1.0",
+          "image": {
+            "url": "https://staticdelivery.nexusmods.com/mods/5982/images/2509/2509-1796165498-1434675984.png",
+            "alt": "MH Split Deliveries – mod thumbnail",
+            "credit": "Image via Nexus Mods · Mod by MuerteHorrible"
+          },
+          "body": [
+            "Nexus file versions for the latest release day: MH Split Deliveries (MAIN): 1.1.0.",
+            "Nexus changelog summary: The update requires a newer MH Hub, revises some tooltips, and lets MH Menu Editor change the labels, tooltips, order, and sizes of the mod's car inspector controls.",
+            "The mod lets a freight car unload specified amounts at several stops and advances its waybill after each stop. Cars can also buy partial loads at the interchange."
+          ]
+        },
+        {
+          "category": "Mod Updates",
+          "title": "MH Contour Lines",
+          "summary": "MH Contour Lines moves its settings into MH Hub and adds menu customization for both normal play and the Map Editor.",
+          "date": "2026-12-30",
+          "url": "https://nexusmods.com/railroader/mods/2524",
+          "id": "mh-contour-lines-7a148001d683c711",
+          "creator": "MuerteHorrible",
+          "version": "1.3.0",
+          "image": {
+            "url": "https://staticdelivery.nexusmods.com/mods/5982/images/2524/2524-1796259035-1772691643.png",
+            "alt": "MH Contour Lines – mod thumbnail",
+            "credit": "Image via Nexus Mods · Mod by MuerteHorrible"
+          },
+          "body": [
+            "Nexus file versions for the latest release day: MH Contour Lines (MAIN): 1.3.0.",
+            "Nexus changelog summary: The update requires a newer MH Hub, aligns the main tab with the settings controls, and replaces Defaults with a Reset row. MH Menu Editor can customize both tabs and the Map Editor controls. The mod waits for a locked settings file instead of overwriting it and clamps oversized configuration values.",
+            "The overlay draws terrain contours around the camera without modifying the map or save. In multiplayer, the overlay is visible only to the player using it."
+          ]
+        },
+        {
+          "category": "Mod Updates",
+          "title": "MH Blue Flag",
+          "summary": "MH Blue Flag fixes a coupler interaction that could separate cars inside a protected cut despite showing a warning.",
+          "date": "2026-12-30",
+          "url": "https://nexusmods.com/railroader/mods/2526",
+          "id": "mh-blue-flag-807c3ebc58a656af",
+          "creator": "MuerteHorrible",
+          "version": "1.7.0",
+          "image": {
+            "url": "https://staticdelivery.nexusmods.com/mods/5982/images/2526/2526-1796262486-741292218.png",
+            "alt": "MH Blue Flag – mod thumbnail",
+            "credit": "Image via Nexus Mods · Mod by MuerteHorrible"
+          },
+          "body": [
+            "Nexus file versions for the latest release day: MH Blue Flag (MAIN): 1.7.0.",
+            "Nexus changelog summary: The fix applies in single-player and for multiplayer hosts. Flags now hang farther out for clearance, and one boxcar's lantern sits lower. Settings move to the required MH Hub, can be customized with MH Menu Editor, and are no longer replaced by defaults when the settings file is temporarily locked.",
+            "The mod simulates blue-signal protection for rail equipment being worked on. In multiplayer, the host enforces the protection rules even for players without the mod."
+          ]
+        },
+        {
+          "category": "Mod Updates",
+          "title": "Bushnell Distributors (MOW)",
+          "summary": "The Bushnell Distributors update for Railroader’s Maintenance of Way branch moves a depot siding switch to make room for BMR’s Whittier Central Vanilla-ish layout.",
+          "date": "2026-12-30",
+          "url": "https://nexusmods.com/railroader/mods/2621",
+          "id": "bushnell-distributors-mow-3cce60ca837fca7c",
+          "creator": "Ribird",
+          "version": "1.1.3",
+          "image": {
+            "url": "https://staticdelivery.nexusmods.com/mods/5982/images/2621/2621-1798499331-35765593.png",
+            "alt": "Bushnell Distributors (MOW) – mod thumbnail",
+            "credit": "Image via Nexus Mods · Mod by Ribird"
+          },
+          "body": [
+            "Nexus file versions for the latest release day: Bushnell Distributors (MAIN): 1.1.3. The creator identifies this mod as intended for the Railroader MoW update. The designation does not establish testing on a specific game patch.",
+            "Nexus changelog summary: Moves the Whittier Depot siding switch by 1 m for compatibility with BMR’s Whittier Central Vanilla-ish mod.",
+            "Bushnell Distributors adds refrigerated freight traffic at six locations on the base map and requires Aspen’s Private Owner Reefers."
+          ]
+        },
+        {
+          "category": "Mod Updates",
+          "title": "MH Interior Gantry Crane",
+          "summary": "MH Interior Gantry Crane moves its settings into MH Hub and makes MH Lights necessary for the crane’s girder lamps.",
+          "date": "2026-12-30",
+          "url": "https://nexusmods.com/railroader/mods/2622",
+          "id": "mh-interior-gantry-crane-fcd8ba24c4acbc38",
+          "creator": "MuerteHorrible",
+          "version": "1.5.1",
+          "image": {
+            "url": "https://staticdelivery.nexusmods.com/mods/5982/images/2622/2622-1797036135-498159856.png",
+            "alt": "MH Interior Gantry Crane – mod thumbnail",
+            "credit": "Image via Nexus Mods · Mod by MuerteHorrible"
+          },
+          "body": [
+            "Nexus file versions for the latest release day: MH Interior Gantry Crane (MAIN): 1.5.1.",
+            "Nexus changelog summary: The girder lamps now use MH Lights, and the stay wire above each lamp arm was removed. Settings moved from game preferences into MH Hub. The crane window drops its keep-open row when the Hub provides a title-bar pin. Settings and crane choices are protected when their files are damaged or in use.",
+            "The mod requires MH Hub and offers 10 t and 30 t travelling cranes for shops and industry sidings. Without a supported MH Lights installation, the cranes have no lamps, but saved lighting choices are retained."
+          ]
+        },
+        {
+          "category": "Mod Updates",
+          "title": "MH Menu Editor",
+          "summary": "MH Menu Editor now opens through MH Hub and applies saved menu edits to mods loaded from the ModDev folder.",
+          "date": "2026-12-30",
+          "url": "https://nexusmods.com/railroader/mods/2624",
+          "id": "mh-menu-editor-1c3e769bc38d74bc",
+          "creator": "MuerteHorrible",
+          "version": "1.3.0",
+          "image": {
+            "url": "https://staticdelivery.nexusmods.com/mods/5982/images/2624/2624-1797040107-1344224182.png",
+            "alt": "MH Menu Editor – mod thumbnail",
+            "credit": "Image via Nexus Mods · Mod by MuerteHorrible"
+          },
+          "body": [
+            "Nexus file versions for the latest release day: MH Menu Editor (MAIN): 1.3.0.",
+            "Nexus changelog summary: MH Hub is now required and hosts the editor and its settings. Menu edits work with ModDev mods, and settings can appear side by side. The author kit adds live color previews, custom Defaults tooltips and disabled controls. The release also fixes edit and revert behavior, preserves damaged configuration files, and removes Harmony.",
+            "The editor works only with mods that read their menus from files. Player layout edits are stored separately from the mod’s own files, while author mode can write to the mod’s menu file."
+          ]
+        },
+        {
+          "category": "Mod Updates",
+          "title": "East Whitter MoW and Coal Yard TCT26 (MoW)",
+          "summary": "The East Whittier yard update adds a sand tower that lets locomotives use sand provided by Rex’s Toolbox.",
+          "date": "2026-12-30",
+          "url": "https://nexusmods.com/railroader/mods/2629",
+          "id": "east-whitter-mow-and-coal-yard-tct26-mow-0fbf9deed818eaeb",
+          "creator": "tct26",
+          "version": "1",
+          "image": {
+            "url": "https://staticdelivery.nexusmods.com/mods/5982/images/2629/2629-1797098217-1970740907.png",
+            "alt": "East Whitter MoW and Coal Yard TCT26 (MoW) – mod thumbnail",
+            "credit": "Image via Nexus Mods · Mod by tct26"
+          },
+          "body": [
+            "Nexus file versions for the latest release day: East Whittier MoW and Coal Yard - Adds Sand Tower (MAIN): 1. The creator identifies this mod as intended for the Railroader MoW update. The designation does not establish testing on a specific game patch.",
+            "The map includes a maintenance-of-way yard, two interchange tracks north of the main line and an additional crossover. It lists RR Editor Tools for light poles and RTM Asset Pack for scenery."
+          ]
+        },
+        {
+          "category": "Mod Updates",
+          "title": "Autism Locomotive Works Scenery Assets (MOW Edition)",
+          "summary": "The Alwindustries release fixes house renderers, a roof texture, and building collision shapes in the MoW scenery pack.",
+          "date": "2026-12-30",
+          "url": "https://nexusmods.com/railroader/mods/2705",
+          "id": "autism-locomotive-works-scenery-assets-mow-edition-0035268b20f03f2f",
+          "creator": "AutismLocomotiveWorks",
+          "version": "3.0.1",
+          "image": {
+            "url": "https://staticdelivery.nexusmods.com/mods/5982/images/2705/2705-1797619577-1513734504.png",
+            "alt": "Autism Locomotive Works Scenery Assets (MOW Edition) – mod thumbnail",
+            "credit": "Image via Nexus Mods · Mod by AutismLocomotiveWorks"
+          },
+          "body": [
+            "Nexus file versions for the latest release day: Alwindustries (MAIN): 3.0.1. The creator identifies this mod as intended for the Railroader MoW update. The designation does not establish testing on a specific game patch.",
+            "Nexus changelog summary: Restores missing renderers for House A and the author's implementation of House B, corrects a roof texture, and adjusts building colliders.",
+            "Alwindustries is part of a scenery collection split into separate downloads, so map builders can choose the asset packs they need."
+          ]
+        },
+        {
+          "category": "Mod Updates",
+          "title": "MH Locomotive Hoist",
+          "summary": "MH Locomotive Hoist adds optional BMR lamp models and moves its settings into MH Hub.",
+          "date": "2026-12-30",
+          "url": "https://nexusmods.com/railroader/mods/2728",
+          "id": "mh-locomotive-hoist-3ce9f0a3ee2ba562",
+          "creator": "MuerteHorrible",
+          "version": "1.0.5",
+          "image": {
+            "url": "https://staticdelivery.nexusmods.com/mods/5982/images/2728/2728-1797805520-93261120.png",
+            "alt": "MH Locomotive Hoist – mod thumbnail",
+            "credit": "Image via Nexus Mods · Mod by MuerteHorrible"
+          },
+          "body": [
+            "Nexus file versions for the latest release day: MH Locomotive Hoist (MAIN): 1.0.5.",
+            "Nexus changelog summary: Uses BMR industrial lamps for the shop and signs when the optional pack is installed, with a per-hoist option to restore the original models. Moves settings to MH Hub and hides the redundant keep-open control when the hub shows a pin. Updating preserves settings and placed hoists.",
+            "MH Hub is required. Without BMR Placeable Lights, the hoist keeps its own shop and sign lamps."
+          ]
+        },
+        {
+          "category": "New Mods",
+          "title": "RLW New York Central L-3A Mohawk (MOW)",
+          "summary": "This release adds two versions of the New York Central L-3A Mohawk, a 4-8-2 mixed-traffic steam locomotive, for Railroader’s Maintenance of Way update.",
+          "date": "2026-12-30",
+          "url": "https://nexusmods.com/railroader/mods/2815",
+          "id": "rlw-new-york-central-l-3a-mohawk-mow-5ebd548c2f56477a",
+          "creator": "RaiderLocomotiveWorks",
+          "version": "1",
+          "image": {
+            "url": "https://staticdelivery.nexusmods.com/mods/5982/images/2815/2815-1798640184-956778094.png",
+            "alt": "RLW New York Central L-3A Mohawk (MOW) – mod thumbnail",
+            "credit": "Image via Nexus Mods · Mod by RaiderLocomotiveWorks"
+          },
+          "body": [
+            "Nexus file versions for the latest release day: RLW NYC L 3A Mohawk (MAIN): 1. The creator identifies this mod as intended for the Railroader MoW update. The designation does not establish testing on a specific game patch.",
+            "Both versions share the same performance stats, but one has a switcher-style pilot. The mod includes two liveries, paintable components, and options for smoke deflectors, headlights, and air pump shields."
+          ]
+        },
+        {
+          "category": "New Mods",
+          "title": "Whittier Sawmill Expanded TCT26 (MoW)",
+          "summary": "Whittier Sawmill Expanded adds an outbound loading track and extends existing tracks for Railroader’s Maintenance of Way update.",
+          "date": "2026-12-30",
+          "url": "https://nexusmods.com/railroader/mods/2833",
+          "id": "whittier-sawmill-expanded-tct26-mow-722b944298da24d2",
+          "creator": "tct26",
+          "version": "1",
+          "image": {
+            "url": "https://staticdelivery.nexusmods.com/mods/5982/images/2833/2833-1798653126-1790360808.png",
+            "alt": "Whittier Sawmill Expanded TCT26 (MoW) – mod thumbnail",
+            "credit": "Image via Nexus Mods · Mod by tct26"
+          },
+          "body": [
+            "Nexus file versions for the latest release day: Whittier Sawmill Expanded TCT26 (MoW) - Detailed (MAIN): 1; Whittier Sawmill Expanded TCT26 (MoW) - Vanilla (OPTIONAL): 1. The creator identifies this mod as intended for the Railroader MoW update. The designation does not establish testing on a specific game patch.",
+            "The mod lengthens one of the original outbound tracks and the woodchip loading track. Woodchips ship in covered hoppers instead of open gondolas.",
+            "The vanilla edition uses stock assets and requires no other mods. The detailed edition adds lighting and scenery details and requires Katers Lights (MOW), RTM Asset Pack, and RR Editor Tools."
+          ]
+        },
+        {
+          "category": "Mod Updates",
+          "title": "Bigger Couplers (MOW)",
+          "summary": "The Bigger Couplers update fixes a marker that could appear beside a joint or fail to appear on cars the player had not approached since loading.",
+          "date": "2026-12-25",
+          "url": "https://nexusmods.com/railroader/mods/2749",
+          "id": "bigger-couplers-mow-82e36106066e50c9",
+          "creator": "caspergmaing",
+          "version": "1.1.0",
+          "image": {
+            "url": "https://staticdelivery.nexusmods.com/mods/5982/images/2749/2749-1798052633-1323085582.jpg",
+            "alt": "Bigger Couplers (MOW) – mod thumbnail",
+            "credit": "Image via Nexus Mods · Mod by caspergmaing"
+          },
+          "body": [
+            "Nexus file versions for the latest release day: Bigger Couplers 1.1.0 (MAIN): 1.1.0.",
+            "Nexus changelog summary: Corrects coupler marker placement and visibility, improves the removal of identifying text from copied reports, delays the update check until the railroad loads, and prevents Escape from opening the pause menu during hotkey selection.",
+            "The mod gives players a larger uncoupling target when they point at the joint between two cars. The author reports testing on Railroader 0.6.3 in single-player, but not in multiplayer."
+          ]
+        }
+      ],
+      "order": "newest-first"
+    },
+    {
       "date": "2026-12-30",
       "items": [
         {
