@@ -5,6 +5,26 @@
       "date": "2026-12-31",
       "items": [
         {
+          "category": "New Mods",
+          "title": "Goose's Easy Car Renaming",
+          "summary": "Goose's Easy Car Renaming adds a searchable window for editing reporting marks and car numbers individually or in batches.",
+          "date": "2026-12-31",
+          "url": "https://nexusmods.com/railroader/mods/2842",
+          "id": "goose-s-easy-car-renaming-91e6e335765b523e",
+          "creator": "isgoose",
+          "version": "0.1.2",
+          "image": {
+            "url": "https://staticdelivery.nexusmods.com/mods/5982/images/2842/2842-1798722347-375192008.png",
+            "alt": "Goose's Easy Car Renaming – mod thumbnail",
+            "credit": "Image via Nexus Mods · Mod by isgoose"
+          },
+          "body": [
+            "Nexus file versions for the latest release day: Goose'S Easy Car Renaming 0.1.2 (Railroader 0.6.3) (MAIN): 0.1.2.",
+            "Batch edits to reporting marks can be undone. Players can set a default mark and starting number for each car type, then apply those defaults to existing cars or have them assigned automatically to new purchases.",
+            "The author targets Railroader 0.6.3 and lists no required mods. Multiplayer is untested, and automatic naming of new cars requires the host to have the mod. No release notes were supplied."
+          ]
+        },
+        {
           "category": "Mod Updates",
           "title": "Aux Fuel Cars and Remote MU",
           "summary": "Aux Fuel Cars and Remote MU now lets other mods define powered diesel tenders that supply fuel to locomotives.",
