@@ -2,6 +2,348 @@
   "schema_version": 1,
   "editions": [
     {
+      "date": "2027-01-01",
+      "items": [
+        {
+          "category": "Mod Updates",
+          "title": "Tetz's Game Fixes",
+          "summary": "Tetz’s Game Fixes updates how trains share hand switches and how the Auto Engineer starts long trains on grades in Railroader 0.6.",
+          "date": "2027-01-01",
+          "url": "https://nexusmods.com/railroader/mods/1817",
+          "id": "tetz-s-game-fixes-9b0ad41839084cd8",
+          "creator": "Tetz95",
+          "version": "2.14.0",
+          "image": {
+            "url": "https://staticdelivery.nexusmods.com/mods/5982/images/1817/1817-1791497506-1977659885.png",
+            "alt": "Tetz's Game Fixes – mod thumbnail",
+            "credit": "Image via Nexus Mods · Mod by Tetz95"
+          },
+          "body": [
+            "Nexus file versions for the latest release day: Tetz's Game Fixes (MAIN): 2.14.0.",
+            "Nexus changelog summary: One train now waits clear when two need opposing hand-switch settings. Switch Machine takes precedence when its reservations are enabled. Long trains release train brakes before adding throttle on grades. Slow trains keep control of switches as they enter, including at interlockings.",
+            "The switch fix covers the moment when a slow train’s coupler has passed the points but its wheels have not. Short trains retain their previous uphill starting behavior."
+          ]
+        },
+        {
+          "category": "Mod Updates",
+          "title": "Tetz's Locomotive Traction",
+          "summary": "Tetz’s Locomotive Traction changes uphill starts in Railroader 0.6 so the Auto Engineer begins releasing a long train’s brakes before applying throttle.",
+          "date": "2027-01-01",
+          "url": "https://nexusmods.com/railroader/mods/1862",
+          "id": "tetz-s-locomotive-traction-efba1ccefd120d7e",
+          "creator": "Tetz95",
+          "version": "2.24.3",
+          "image": {
+            "url": "https://staticdelivery.nexusmods.com/mods/5982/images/1862/1862-1792541053-876655643.png",
+            "alt": "Tetz's Locomotive Traction – mod thumbnail",
+            "credit": "Image via Nexus Mods · Mod by Tetz95"
+          },
+          "body": [
+            "Nexus file versions for the latest release day: Tetz's Locomotive Traction (MAIN): 2.24.3.",
+            "Nexus changelog summary: Long trains begin releasing train brakes before throttle is applied on grades. The DR V 23, V 60 and V 100 retain their pulling power and can use sand with Rex’s Tool Box installed. The API now exposes the time an engine takes to reach full power.",
+            "The locomotive brakes hold the train while the train brakes release. This reduces the time the traction motors spend pulling against brakes that are still applied."
+          ]
+        },
+        {
+          "category": "Mod Updates",
+          "title": "Tetz's Running Orders",
+          "summary": "Tetz's Running Orders improves how Auto Engineer trains approach and couple to cars at queued waypoints.",
+          "date": "2027-01-01",
+          "url": "https://nexusmods.com/railroader/mods/2461",
+          "id": "tetz-s-running-orders-7d06feffacf70527",
+          "creator": "Tetz95",
+          "version": "3.5.2",
+          "image": {
+            "url": "https://staticdelivery.nexusmods.com/mods/5982/images/2461/2461-1795818153-363781357.png",
+            "alt": "Tetz's Running Orders – mod thumbnail",
+            "credit": "Image via Nexus Mods · Mod by Tetz95"
+          },
+          "body": [
+            "Nexus file versions for the latest release day: Tetz's Running Orders (MAIN): 3.5.2.",
+            "Nexus changelog summary: Trains now approach coupling targets near switches directly when possible, but still reverse if the direct route is much longer. If the game changes which end it treats as the front just before contact, the train holds its route and couples instead of backing off to retry.",
+            "The mod lets players queue tasks such as coupling, setting out cars and refueling at Auto Engineer waypoints. It cannot run alongside PrinceOfPluto's Waypoint Queue."
+          ]
+        },
+        {
+          "category": "Mod Updates",
+          "title": "Nyinxie's Crew Overhaul",
+          "summary": "Nyinxie's Crew Overhaul now lets a backward-facing passenger locomotive depart tender-first after a manual runaround.",
+          "date": "2027-01-01",
+          "url": "https://nexusmods.com/railroader/mods/2494",
+          "id": "nyinxie-s-crew-overhaul-97fd4e453b50a974",
+          "creator": "NyinxDeLune",
+          "version": "0.68.72",
+          "image": {
+            "url": "https://staticdelivery.nexusmods.com/mods/5982/images/2494/2494-1797797217-900240488.png",
+            "alt": "Nyinxie's Crew Overhaul – mod thumbnail",
+            "credit": "Image via Nexus Mods · Mod by NyinxDeLune"
+          },
+          "body": [
+            "Nexus file versions for the latest release day: Nyinxie Crew Overhaul - Phase 5 (MAIN): 0.68.72.",
+            "Nexus changelog summary: At the end of the line, a passenger locomotive that is already at the front of its coaches after a manual runaround departs tender-first instead of trying to turn around again.",
+            "The alpha mod adds crew management and trip planning to Auto Engineer operations. It targets Railroader 0.6.x only."
+          ]
+        },
+        {
+          "category": "Mod Updates",
+          "title": "Casper's Running Repairs (MOW)",
+          "summary": "Casper's Running Repairs updated its documentation to identify multiplayer as beta, without changing how the mod works.",
+          "date": "2027-01-01",
+          "url": "https://nexusmods.com/railroader/mods/2564",
+          "id": "casper-s-running-repairs-mow-6ebced9a354336d1",
+          "creator": "caspergmaing",
+          "version": "1.0.3 / 1.2.3",
+          "image": {
+            "url": "https://staticdelivery.nexusmods.com/mods/5982/images/2564/2564-1798764990-812744404.png",
+            "alt": "Casper's Running Repairs (MOW) – mod thumbnail",
+            "credit": "Image via Nexus Mods · Mod by caspergmaing"
+          },
+          "body": [
+            "Nexus file versions for the latest release day: Casper Running Repairs 1.2.3 (MAIN): 1.2.3; Repair Engines 1.0.3 (OPTIONAL): 1.0.3. The creator identifies this mod as intended for the Railroader MoW update. The designation does not establish testing on a specific game patch.",
+            "Nexus changelog summary: Updated the main readme and in-game description to identify multiplayer as beta. The optional Repair Engines file also received a readme update; the engines themselves are unchanged.",
+            "The mod lets repair crews service disabled trains where they stop, including clearing hotboxes and oiling cars. The author lists Railroader 0.6.3 as the requirement and reports testing on that patch."
+          ]
+        },
+        {
+          "category": "Mod Updates",
+          "title": "Narrow Gauge",
+          "summary": "Narrow Gauge now limits industries to interchanges on matching track gauges and updates how Home Fleet cars handle payments and orders.",
+          "date": "2027-01-01",
+          "url": "https://nexusmods.com/railroader/mods/2607",
+          "id": "narrow-gauge-32a89a7edd111e8c",
+          "creator": "dibujaron",
+          "version": "0.9.10",
+          "image": {
+            "url": "https://staticdelivery.nexusmods.com/mods/5982/images/2607/2607-1796941565-1053558908.png",
+            "alt": "Narrow Gauge – mod thumbnail",
+            "credit": "Image via Nexus Mods · Mod by dibujaron"
+          },
+          "body": [
+            "Nexus file versions for the latest release day: NarrowGauge 0.9.10 (MAIN): 0.9.10.",
+            "Nexus changelog summary: Industries use only interchanges on their own gauge. Home Fleet cars trigger payment on arrival whether loaded or empty, and spare cars take open orders without waiting for the next service. The Waiting Orders list is clearer.",
+            "The mod lets map makers lay different track gauges and run fleets that stay on their own gauge. It requires Railroader 0.6.3 or newer and has no required companion mods."
+          ]
+        },
+        {
+          "category": "Mod Updates",
+          "title": "Nyinxie's Achievements and Oddities",
+          "summary": "Nyinxie's Achievements and Oddities adds a button to clear all unread achievement badges at once.",
+          "date": "2027-01-01",
+          "url": "https://nexusmods.com/railroader/mods/2693",
+          "id": "nyinxie-s-achievements-and-oddities-476c344468a06d52",
+          "creator": "NyinxDeLune",
+          "version": "0.26.13",
+          "image": {
+            "url": "https://staticdelivery.nexusmods.com/mods/5982/images/2693/2693-1797524729-1379174431.gif",
+            "alt": "Nyinxie's Achievements and Oddities – mod thumbnail",
+            "credit": "Image via Nexus Mods · Mod by NyinxDeLune"
+          },
+          "body": [
+            "Nexus file versions for the latest release day: Nyinxie Achievements (MAIN): 0.26.13.",
+            "Nexus changelog summary: The achievement board shows a bulk-clear button only when there are unread badges. The mod now finds Nyinxie's Assets even if its folder has been renamed.",
+            "The achievements are organized on a quest-book-style board, and progress is stored with the save. In multiplayer, the host's game keeps the record."
+          ]
+        },
+        {
+          "category": "Mod Updates",
+          "title": "Bigger Couplers (MOW)",
+          "summary": "The Bigger Couplers update restores the Push Car command near coupled cars when the mod's first-person camera option is enabled.",
+          "date": "2027-01-01",
+          "url": "https://nexusmods.com/railroader/mods/2749",
+          "id": "bigger-couplers-mow-f52631da5a9df125",
+          "creator": "caspergmaing",
+          "version": "1.1.1",
+          "image": {
+            "url": "https://staticdelivery.nexusmods.com/mods/5982/images/2749/2749-1798764749-2127570788.png",
+            "alt": "Bigger Couplers (MOW) – mod thumbnail",
+            "credit": "Image via Nexus Mods · Mod by caspergmaing"
+          },
+          "body": [
+            "Nexus file versions for the latest release day: Bigger Couplers 1.1.1 (MAIN): 1.1.1. The creator identifies this mod as intended for the Railroader MoW update. The designation does not establish testing on a specific game patch.",
+            "Nexus changelog summary: Fixed a bug that prevented Push Car from working when the pointer was near a joint between two cars with first-person support enabled.",
+            "The mod displays an enlarged coupler marker when you point at the joint between cars, so you can uncouple without zooming in. It requires Railroader 0.6.3 and the game's Allow DLL Mods setting, but no other mods."
+          ]
+        },
+        {
+          "category": "New Mods",
+          "title": "DR Diesel Locomotives V23 V60 and V100",
+          "summary": "DR Diesel Locomotives adds the Deutsche Reichsbahn V 23, V 60, and V 100 with interactive cabs and optional expert start-up procedures.",
+          "date": "2027-01-01",
+          "url": "https://nexusmods.com/railroader/mods/2851",
+          "id": "dr-diesel-locomotives-v23-v60-and-v100-dde71c699c2ccdbf",
+          "creator": "Davidorado1",
+          "version": "2",
+          "image": {
+            "url": "https://staticdelivery.nexusmods.com/mods/5982/images/2851/2851-1798761039-1297846702.png",
+            "alt": "DR Diesel Locomotives V23 V60 and V100 – mod thumbnail",
+            "credit": "Image via Nexus Mods · Mod by Davidorado1"
+          },
+          "body": [
+            "Nexus file versions for the latest release day: Manuals DE EN (MAIN): 2; V100dr 0.8.65 (MAIN): 2; V23dr 0.2.38 (MAIN): 2; V60dr 0.5.46 (MAIN): 2.",
+            "The locomotives are available as separate downloads, with an illustrated manual in English and German. The author lists Railroader 0.6.0 as the minimum; the optional Locomotive Traction dependency is needed only for sanding."
+          ]
+        },
+        {
+          "category": "New Mods",
+          "title": "DR Passenger and Freight Cars",
+          "summary": "DR Passenger and Freight Cars adds a Deutsche Reichsbahn coach, a baggage van, and 13 freight cars.",
+          "date": "2027-01-01",
+          "url": "https://nexusmods.com/railroader/mods/2852",
+          "id": "dr-passenger-and-freight-cars-4be8c6a0cff6b760",
+          "creator": "Davidorado1",
+          "version": "1",
+          "image": {
+            "url": "https://staticdelivery.nexusmods.com/mods/5982/images/2852/2852-1798763104-1396054589.png",
+            "alt": "DR Passenger and Freight Cars – mod thumbnail",
+            "credit": "Image via Nexus Mods · Mod by Davidorado1"
+          },
+          "body": [
+            "Nexus file versions for the latest release day: Gueterwagen Dr 0.2.8 (MAIN): 1; Manuals DE EN (MAIN): 1; Nur Dr Wagen 0.1.2 (MAIN): 1; Personenwagen Dr 0.4.10 (MAIN): 1.",
+            "The cars work without the companion diesel pack, but the selectable G and P brake timings require one of its locomotives in expert mode. An optional add-on restricts freight arrivals and the purchase and placement lists to DR cars."
+          ]
+        },
+        {
+          "category": "New Mods",
+          "title": "Eichsfeld Railways around Leinefelde in Germany",
+          "summary": "Eichsfeld Railways adds a map of the German rail network around Leinefelde, with about 340 km of track across 43 operating areas.",
+          "date": "2027-01-01",
+          "url": "https://nexusmods.com/railroader/mods/2853",
+          "id": "eichsfeld-railways-around-leinefelde-in-germany-f6d292095d006801",
+          "creator": "Davidorado1",
+          "version": "1 / 2",
+          "image": {
+            "url": "https://staticdelivery.nexusmods.com/mods/5982/images/2853/2853-1798766905-1358073146.png",
+            "alt": "Eichsfeld Railways around Leinefelde in Germany – mod thumbnail",
+            "credit": "Image via Nexus Mods · Mod by Davidorado1"
+          },
+          "body": [
+            "Nexus file versions for the latest release day: Eichsfeld 1.3.1 (MAIN): 2; Eichsfeld Objekte 1.23.0 (MAIN): 1; Gleisatlas Eichsfeld 1.3.1 (MAIN): 2.",
+            "Nexus changelog summary: Removed a duplicate locomotive shed in Leinefelde, old lamps, duplicate benches, and remnants of the previous progression system.",
+            "Company mode starts in Leinefelde and opens routes through six track milestones. In sandbox mode, the full network is open from the start."
+          ]
+        },
+        {
+          "category": "New Mods",
+          "title": "Black Gold-Bunker C Supply",
+          "summary": "Black Gold-Bunker C Supply lets players order Bunker C fuel oil at interchanges and transfer it from a tank car to a tender on an adjacent track.",
+          "date": "2027-01-01",
+          "url": "https://nexusmods.com/railroader/mods/2854",
+          "id": "black-gold-bunker-c-supply-e8e08b3dfcf31d15",
+          "creator": "CherAmy",
+          "version": "1.21",
+          "image": {
+            "url": "https://staticdelivery.nexusmods.com/mods/5982/images/2854/2854-1798771988-1928257491.png",
+            "alt": "Black Gold-Bunker C Supply – mod thumbnail",
+            "credit": "Image via Nexus Mods · Mod by CherAmy"
+          },
+          "body": [
+            "Nexus file versions for the latest release day: Black Gold-Bunker C Supply (MAIN): 1.21.",
+            "The mod requires Railroader 0.6.3 or later, SCOLD, and a tender that can hold Bunker C. Steam locomotives need Realistic Steam and Fuel Use to burn it.",
+            "Only the host can transfer fuel in multiplayer. The fuel price and transfer rate are configurable."
+          ]
+        },
+        {
+          "category": "New Mods",
+          "title": "Expanded Reporting Marks (MOW)",
+          "summary": "Expanded Reporting Marks adds 116 railroad reporting marks for eligible base-game and data-only freight cars.",
+          "date": "2026-12-31",
+          "url": "https://nexusmods.com/railroader/mods/2844",
+          "id": "expanded-reporting-marks-mow-66bca47459d391ac",
+          "creator": "AutismLocomotiveWorks",
+          "version": "1.0.0",
+          "image": {
+            "url": "https://staticdelivery.nexusmods.com/mods/5982/images/2844/2844-1798735521-347816289.png",
+            "alt": "Expanded Reporting Marks (MOW) – mod thumbnail",
+            "credit": "Image via Nexus Mods · Mod by AutismLocomotiveWorks"
+          },
+          "body": [
+            "Nexus file versions for the latest release day: Class1mid (MAIN): 1.0.0. The creator identifies this mod as intended for the Railroader MoW update. The designation does not establish testing on a specific game patch.",
+            "The new marks can appear alongside the game's existing marks on data-only variants. Cars with dedicated railroad liveries retain those liveries. The author labels the release for the Maintenance of Way branch."
+          ]
+        },
+        {
+          "category": "New Mods",
+          "title": "West Bryson Industrial Park (MOW)",
+          "summary": "West Bryson Industrial Park adds six industries and four custom loads to the Appalachian Hardwoods branch west of Bryson.",
+          "date": "2026-12-31",
+          "url": "https://nexusmods.com/railroader/mods/2847",
+          "id": "west-bryson-industrial-park-mow-b29a8cb9b9e32ba7",
+          "creator": "Mecrusher",
+          "version": "1.0.2",
+          "image": {
+            "url": "https://staticdelivery.nexusmods.com/mods/5982/images/2847/2847-1798744837-1117950459.jpg",
+            "alt": "West Bryson Industrial Park (MOW) – mod thumbnail",
+            "credit": "Image via Nexus Mods · Mod by Mecrusher"
+          },
+          "body": [
+            "Nexus file versions for the latest release day: West Bryson Industries (MAIN): 1.0.2. The creator identifies this mod as intended for the Railroader MoW update. The designation does not establish testing on a specific game patch.",
+            "Nexus changelog summary: Renamed the dirt road to avoid conflicts with other mods.",
+            "The author targets the Maintenance of Way branch. The industrial park requires two scenery files from Autism Locomotive Works Scenery Assets, the Private Owner Reefers pack, and the BMR Vehicle Pack."
+          ]
+        },
+        {
+          "category": "New Mods",
+          "title": "Appalachian Reconstruction and Manufacturing Company (ARMC) - Shortline Railroad",
+          "summary": "ARMC adds a fictional Appalachian shortline with more than 200 kilometres of track across 24 industrial districts.",
+          "date": "2026-12-31",
+          "url": "https://nexusmods.com/railroader/mods/2848",
+          "id": "appalachian-reconstruction-and-manufacturing-company-armc-shortline-752d3390a35f6775",
+          "creator": "CrisTSW",
+          "version": "1.0.0",
+          "image": {
+            "url": "https://staticdelivery.nexusmods.com/mods/5982/images/2848/2848-1798745900-1382940781.jpg",
+            "alt": "Appalachian Reconstruction and Manufacturing Company (ARMC) - Shortline Railroad – mod thumbnail",
+            "credit": "Image via Nexus Mods · Mod by CrisTSW"
+          },
+          "body": [
+            "Nexus file versions for the latest release day: ARMC - Appalachian Industrial Railroad (MAIN): 1.0.0.",
+            "The network connects logging camps, mines, factories, and other industries through freight and passenger services. The author lists Railroader 0.6.3 as the minimum and identifies Sox's Ela Rework as incompatible."
+          ]
+        },
+        {
+          "category": "Mod Updates",
+          "title": "Kootenai Valley Railroad - BETA",
+          "summary": "The Kootenai Valley Railroad beta update adjusts logging freight and adds a road crossing near Meyers.",
+          "date": "2026-12-30",
+          "url": "https://nexusmods.com/railroader/mods/2741",
+          "id": "kootenai-valley-railroad-beta-0dccb93ec5846922",
+          "creator": "Panhandle Modding Group",
+          "version": "0.1.3",
+          "image": {
+            "url": "https://staticdelivery.nexusmods.com/mods/5982/images/2741/2741-1797988441-935285473.jpg",
+            "alt": "Kootenai Valley Railroad - BETA – mod thumbnail",
+            "credit": "Image via Nexus Mods · Mod by Panhandle Modding Group"
+          },
+          "body": [
+            "Nexus file versions for the latest release day: PMG KVRR Version 0.1.3 BETA (MAIN): 0.1.3.",
+            "Nexus changelog summary: The update lengthens the Rock Creek middle spur's industry trigger, fixes a loading issue at Seelover's Spur, lowers its top-tier log output from 6 to 4 cars per day, and halves inbound and outbound traffic at Murphey Sawmill. Track near Meyers was adjusted for a new crossing on County Road 43.",
+            "The standalone Company mode map follows the line from Bonner's Ferry to Porthill and includes logging branches. Some roads, buildings and other scenery are still missing in the beta."
+          ]
+        },
+        {
+          "category": "Mod Updates",
+          "title": "Griz1231 East Whittier Sugarmill (MOW)",
+          "summary": "The East Whittier Sugarmill update removes a conflicting Whittier Industrial Branch wye when both mods are installed.",
+          "date": "2026-12-26",
+          "url": "https://nexusmods.com/railroader/mods/2758",
+          "id": "griz1231-east-whittier-sugarmill-mow-23137d0c394f73ff",
+          "creator": "griz1231a",
+          "version": "1.0.2",
+          "image": {
+            "url": "https://staticdelivery.nexusmods.com/mods/5982/images/2758/2758-1798111088-1488469190.jpg",
+            "alt": "Griz1231 East Whittier Sugarmill (MOW) – mod thumbnail",
+            "credit": "Image via Nexus Mods · Mod by griz1231a"
+          },
+          "body": [
+            "Nexus file versions for the latest release day: Griz1231.East Whittier Sugarmill (MOW) (MAIN): 1.0.2. The creator identifies this mod as intended for the Railroader MoW update. The designation does not establish testing on a specific game patch.",
+            "Nexus changelog summary: Updated the patching script to remove the Whittier Industrial Branch wye that would otherwise run through the mill site.",
+            "The standalone mill sits east of the East Whittier interchange and takes in sugar beets to produce sugar, animal feed, and molasses. It cannot be used with MOW Improvements, which already includes the mill."
+          ]
+        }
+      ],
+      "order": "newest-first"
+    },
+    {
       "date": "2026-12-31",
       "items": [
         {
