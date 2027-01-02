@@ -2,6 +2,212 @@
   "schema_version": 1,
   "editions": [
     {
+      "date": "2027-01-02",
+      "items": [
+        {
+          "category": "Mod Updates",
+          "title": "Tetz's Locomotive Traction",
+          "summary": "Tetz’s Locomotive Traction updates the weight, tractive effort, and top speed of a Union Pacific AC4400CW for Railroader 0.6.",
+          "date": "2027-01-02",
+          "url": "https://nexusmods.com/railroader/mods/1862",
+          "id": "tetz-s-locomotive-traction-51b25984f87ccb64",
+          "creator": "Tetz95",
+          "version": "2.24.4",
+          "image": {
+            "url": "https://staticdelivery.nexusmods.com/mods/5982/images/1862/1862-1792541053-876655643.png",
+            "alt": "Tetz's Locomotive Traction – mod thumbnail",
+            "credit": "Image via Nexus Mods · Mod by Tetz95"
+          },
+          "body": [
+            "Nexus file versions for the latest release day: Tetz's Locomotive Traction (MAIN): 2.24.4.",
+            "Nexus changelog summary: Replaced generic figures with published specifications: 426,000 lb with full fuel and sand, 180,000 lbf starting tractive effort, 145,000 lbf continuous tractive effort, and a 70 mph top speed. No other changes were listed.",
+            "The updated locomotive uses the same published figures as the CSX AC4400CW. The author says the previous generic figures made the Union Pacific model about 41,000 lb too light."
+          ]
+        },
+        {
+          "category": "Mod Updates",
+          "title": "Tetz's Running Orders",
+          "summary": "Tetz's Running Orders fixes an unset speed change that could stop trains and a departure stall when using Realistic Steam and Fuel Use.",
+          "date": "2027-01-02",
+          "url": "https://nexusmods.com/railroader/mods/2461",
+          "id": "tetz-s-running-orders-820f418431f47538",
+          "creator": "Tetz95",
+          "version": "3.5.3",
+          "image": {
+            "url": "https://staticdelivery.nexusmods.com/mods/5982/images/2461/2461-1795818153-363781357.png",
+            "alt": "Tetz's Running Orders – mod thumbnail",
+            "credit": "Image via Nexus Mods · Mod by Tetz95"
+          },
+          "body": [
+            "Nexus file versions for the latest release day: Tetz's Running Orders (MAIN): 3.5.3.",
+            "Nexus changelog summary: Enabling a speed change without choosing a value now defaults to the locomotive's speed, or 35 mph in a saved route. Existing zero settings leave speed unchanged. With Realistic Steam and Fuel Use, the fire is relit before departure, and the train waits for the hand brakes to release.",
+            "The mod queues waypoint orders for the Auto Engineer and lets players save queues as routes. The author targets the Maintenance of Way branch starting with Railroader 0.6.3 and says the mod cannot run alongside PrinceOfPluto's Waypoint Queue."
+          ]
+        },
+        {
+          "category": "Mod Updates",
+          "title": "Fast Forward Replace (MOW)",
+          "summary": "Fast Forward Replace for Railroader’s Maintenance of Way update restores access to the pause menu after a startup warning and improves how settings are saved.",
+          "date": "2027-01-02",
+          "url": "https://nexusmods.com/railroader/mods/2484",
+          "id": "fast-forward-replace-mow-96222ef7bc5f96f0",
+          "creator": "caspergmaing",
+          "version": "2.0.1",
+          "image": {
+            "url": "https://staticdelivery.nexusmods.com/mods/5982/images/2484/2484-1798765359-973221413.png",
+            "alt": "Fast Forward Replace (MOW) – mod thumbnail",
+            "credit": "Image via Nexus Mods · Mod by caspergmaing"
+          },
+          "body": [
+            "Nexus file versions for the latest release day: Fast Forward Replace 2.0.1 (MAIN): 2.0.1. The creator identifies this mod as intended for the Railroader MoW update. The designation does not establish testing on a specific game patch.",
+            "Nexus changelog summary: Esc opens the pause menu again after the startup warning about unavailable mods. Settings are saved more reliably, and typed input is retained when the settings screen redraws or closes.",
+            "The mod replaces the gray fast-forward screen with a picture and an optional live train map. The author lists Railroader 0.6.3 on Windows and DLL mod support as requirements; no separate mod is required."
+          ]
+        },
+        {
+          "category": "Mod Updates",
+          "title": "Nyinxie's Crew Overhaul",
+          "summary": "Nyinxie’s Crew Overhaul moves multiplayer text chat into the crew radio window in its latest Railroader 0.6.x release.",
+          "date": "2027-01-02",
+          "url": "https://nexusmods.com/railroader/mods/2494",
+          "id": "nyinxie-s-crew-overhaul-7f54b6e4e65f7018",
+          "creator": "NyinxDeLune",
+          "version": "0.68.77",
+          "image": {
+            "url": "https://staticdelivery.nexusmods.com/mods/5982/images/2494/2494-1798678472-445027970.png",
+            "alt": "Nyinxie's Crew Overhaul – mod thumbnail",
+            "credit": "Image via Nexus Mods · Mod by NyinxDeLune"
+          },
+          "body": [
+            "Nexus file versions for the latest release day: Nyinxie Crew Overhaul - Phase 5 (MAIN): 0.68.77.",
+            "Nexus changelog summary: The crew radio window gains a text entry field and a Players tab, while messages still reach everyone in the session. Chat color controls move to the Avatar window in Nyinxie’s Custom Characters, and existing color choices are retained.",
+            "Players can read and send messages without using the console, and others in the session still receive them even if they do not have the mod. The author limits the overhaul to the Maintenance of Way branch."
+          ]
+        },
+        {
+          "category": "Mod Updates",
+          "title": "Smart Switch List (MOW",
+          "summary": "Smart Switch List’s MoW update fixes a Go to option that made trains stop where they were meant to pass through.",
+          "date": "2027-01-02",
+          "url": "https://nexusmods.com/railroader/mods/2618",
+          "id": "smart-switch-list-mow-b9fef8f75ee1cc9b",
+          "creator": "caspergmaing",
+          "version": "2.1.1",
+          "image": {
+            "url": "https://staticdelivery.nexusmods.com/mods/5982/images/2618/2618-1798681929-1257507528.png",
+            "alt": "Smart Switch List (MOW – mod thumbnail",
+            "credit": "Image via Nexus Mods · Mod by caspergmaing"
+          },
+          "body": [
+            "Nexus file versions for the latest release day: Smart Switch List 2.1.1 (MAIN): 2.1.1. The creator identifies this mod as intended for the Railroader MoW update. The designation does not establish testing on a specific game patch.",
+            "Nexus changelog summary: With Pass without stopping selected, the train now passes the specified point and continues to the next Go to order.",
+            "Smart Switch List gives each locomotive an order queue. The author labels the mod for Railroader’s MoW update but does not identify a tested patch."
+          ]
+        },
+        {
+          "category": "Mod Updates",
+          "title": "Nyinxie's Achievements and Oddities",
+          "summary": "Nyinxie's Achievements and Oddities now highlights the achievement that turns off demon mode.",
+          "date": "2027-01-02",
+          "url": "https://nexusmods.com/railroader/mods/2693",
+          "id": "nyinxie-s-achievements-and-oddities-eda0e64219b515ea",
+          "creator": "NyinxDeLune",
+          "version": "0.26.14",
+          "image": {
+            "url": "https://staticdelivery.nexusmods.com/mods/5982/images/2693/2693-1797524729-1379174431.gif",
+            "alt": "Nyinxie's Achievements and Oddities – mod thumbnail",
+            "credit": "Image via Nexus Mods · Mod by NyinxDeLune"
+          },
+          "body": [
+            "Nexus file versions for the latest release day: Nyinxie Achievements (MAIN): 0.26.14.",
+            "Nexus changelog summary: While demon mode is active, the board points to the achievement that switches it off and marks the tab where it appears.",
+            "The mod is exclusive to Railroader 0.6.x and requires Nyinxie's Assets. Achievement progress is stored with the save; in multiplayer, the host's game keeps the record."
+          ]
+        },
+        {
+          "category": "Mod Updates",
+          "title": "MOW REPAIR ENGINES",
+          "summary": "The MOW Repair Engines update restores the GP9 and SD7 to the shop when Locomotive Gearing is installed.",
+          "date": "2027-01-02",
+          "url": "https://nexusmods.com/railroader/mods/2763",
+          "id": "mow-repair-engines-0e5d687bc1df6688",
+          "creator": "caspergmaing",
+          "version": "1.2.1",
+          "image": {
+            "url": "https://staticdelivery.nexusmods.com/mods/5982/images/2763/2763-1798159685-113661840.jpg",
+            "alt": "MOW REPAIR ENGINES – mod thumbnail",
+            "credit": "Image via Nexus Mods · Mod by caspergmaing"
+          },
+          "body": [
+            "Nexus file versions for the latest release day: Mow Repair Engines 1.2.1 (MAIN): 1.2.1.",
+            "Nexus changelog summary: The GP9 and SD7 repair engines now appear in the shop alongside the Locomotive Gearing mod.",
+            "The work-train pack requires Railroader 0.6.3 and Rex's Tool Box, which supplies the engines' lights and the GP9 and SD7 control stands."
+          ]
+        },
+        {
+          "category": "New Mods",
+          "title": "GP9 Detail Parts TCT26 (MoW)",
+          "summary": "GP9 Detail Parts TCT26 adds optional details to Railroader's stock GP9, including multiple-unit hoses at both ends.",
+          "date": "2027-01-02",
+          "url": "https://nexusmods.com/railroader/mods/2864",
+          "id": "gp9-detail-parts-tct26-mow-125fc8e310040f5f",
+          "creator": "tct26",
+          "version": "1",
+          "image": {
+            "url": "https://staticdelivery.nexusmods.com/mods/5982/images/2864/2864-1798863620-1750123563.png",
+            "alt": "GP9 Detail Parts TCT26 (MoW) – mod thumbnail",
+            "credit": "Image via Nexus Mods · Mod by tct26"
+          },
+          "body": [
+            "Nexus file versions for the latest release day: GP9 Detail Parts (MAIN): 1. The creator identifies this mod as intended for the Railroader MoW update. The designation does not establish testing on a specific game patch.",
+            "The detail parts can be toggled and recolored to match the locomotive. The mod requires Rex's Tool Box.",
+            "The author targets the experimental Maintenance of Way branch and says the mod was made in Railroader 0.6.3."
+          ]
+        },
+        {
+          "category": "New Mods",
+          "title": "Nyinxie's Custom Characters",
+          "summary": "Nyinxie's Custom Characters is an early-alpha mod that lets players select custom avatars in Railroader or import humanoid VRChat avatars with an included Unity exporter.",
+          "date": "2027-01-02",
+          "url": "https://nexusmods.com/railroader/mods/2865",
+          "id": "nyinxie-s-custom-characters-a83778155f7b44f8",
+          "creator": "NyinxDeLune",
+          "version": "0.1.5",
+          "image": {
+            "url": "https://staticdelivery.nexusmods.com/mods/5982/images/2865/2865-1798868956-47225150.png",
+            "alt": "Nyinxie's Custom Characters – mod thumbnail",
+            "credit": "Image via Nexus Mods · Mod by NyinxDeLune"
+          },
+          "body": [
+            "Nexus file versions for the latest release day: Nyinxie Custom Characters (MAIN): 0.1.5.",
+            "Nexus changelog summary: The exporter now converts VRChat PhysBones so tails, ears, and hair can sway in-game. Previously exported avatars must be exported again to gain this motion.",
+            "The avatar menu offers a preview and lets players adjust colors and styles where the avatar supports them. The mod requires Nyinxie's Assets, which supplies the two included avatars."
+          ]
+        },
+        {
+          "category": "Mod Updates",
+          "title": "Scene Patcher",
+          "summary": "Scene Patcher redesigns its map-editing window so most object changes take effect immediately.",
+          "date": "2027-01-01",
+          "url": "https://nexusmods.com/railroader/mods/2760",
+          "id": "scene-patcher-5db3692a1938b35b",
+          "creator": "CrankyAnt",
+          "version": "1.2.0",
+          "image": {
+            "url": "https://staticdelivery.nexusmods.com/mods/5982/images/2760/2760-1798805418-1887472868.jpg",
+            "alt": "Scene Patcher – mod thumbnail",
+            "credit": "Image via Nexus Mods · Mod by CrankyAnt"
+          },
+          "body": [
+            "Nexus file versions for the latest release day: Scene Patcher (MAIN): 1.2.0.",
+            "Nexus changelog summary: The redesigned window lets editors select and manipulate objects or groups in the scene. Most edits apply immediately, but crossing circuits still need Apply. Older maps keep working, and saving raises the minimum requirement only when the map uses a feature that needs it.",
+            "Scene Patcher edits objects that Railroader's Map Editor cannot, including bridges, signs and crossings. It works independently of RR Editor Tools, and players need it when their map mod requires it."
+          ]
+        }
+      ],
+      "order": "newest-first"
+    },
+    {
       "date": "2027-01-01",
       "items": [
         {
