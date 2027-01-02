@@ -6,6 +6,26 @@
       "items": [
         {
           "category": "Mod Updates",
+          "title": "MH Performance Analyzer",
+          "summary": "MH Performance Analyzer now shows whether Railroader itself or a mod calls the slowest patched game methods, and what share of calls each accounts for.",
+          "date": "2027-01-02",
+          "url": "https://nexusmods.com/railroader/mods/2360",
+          "id": "mh-performance-analyzer-66689fa402a49b84",
+          "creator": "MuerteHorrible",
+          "version": "1.7.0",
+          "image": {
+            "url": "https://staticdelivery.nexusmods.com/mods/5982/images/2360/2360-1795157377-2040890166.png",
+            "alt": "MH Performance Analyzer – mod thumbnail",
+            "credit": "Image via Nexus Mods · Mod by MuerteHorrible"
+          },
+          "body": [
+            "Nexus file versions for the latest release day: MH Performance Analyzer (MAIN): 1.7.0.",
+            "Nexus changelog summary: Added caller attribution and call shares to the Mod time tab, summary and AI report, with a finding when one mod makes most calls. Raised the timing limit from 1,024 to 4,096 methods and added a notice when the limit is exceeded. Updating preserves settings and recordings.",
+            "The analyzer records frame times, stutters and per-mod main-thread timings in an offline report. The author lists Railroader 0.6.3 as the minimum game version."
+          ]
+        },
+        {
+          "category": "Mod Updates",
           "title": "Tetz's Locomotive Traction",
           "summary": "Tetz’s Locomotive Traction updates the weight, tractive effort, and top speed of a Union Pacific AC4400CW for Railroader 0.6.",
           "date": "2027-01-02",
